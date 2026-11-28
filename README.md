@@ -47,7 +47,14 @@ Prices are refreshed every three days by a scheduled job in the Supabase databas
 are stored there and never appear in this repo or the page. Every refresh appends a dated point to
 each card's history, which is what the timeline is drawn from. `grimoire-prices.json` is the
 fallback the page uses while the database can't be reached, so it can be older than what you see
-normally. Cards without matching listings show no price and are counted as "without listings" rather
-than valued at zero. Values are computed on the page; your owned cards stay in your browser unless you sign in to sync.
+normally. Values are computed on the page; your owned cards stay in your browser unless you sign in to sync.
+
+**Estimates.** An L, C, CC, R, RR, SR or UR card without matching listings is given an estimate: the
+median price of that rarity in its own set (when at least three cards there are listed), otherwise in
+the same kind of set. Common and rare parallels have no listings at all, so CC is valued like R and RR
+like SR. Estimates are marked with ≈, are added up separately from listed prices, and give way to a
+real price as soon as one appears. They are left out of the value chart, the most valuable cards and
+the price changes. Other rarities and promos without listings show no price and are counted as
+"without listings" rather than valued at zero.
 
 ---
