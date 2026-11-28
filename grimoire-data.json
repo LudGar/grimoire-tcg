@@ -21781,7 +21781,7 @@
               "nameDe": "Nagusa (Badeanzug)",
               "nameJp": "ナグサ（水着）",
               "descriptionEn": "[Entry] You may choose 1 card from your hand and trash it. If you do, choose 1 of your units on the field with EX. Choose 1 card with Connect and without Trigger from your Trash Zone, activate its Connect effect and equip it to that unit.",
-              "descriptionDe": "[Entry] Du kannst 1 Karte aus deiner Hand wählen und trashen. Tust du das, wähle 1 deiner Einheiten auf dem Feld mit EX. Wähle aus deiner Trash-Zone 1 Karte mit Connect und ohne Trigger, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.",
+              "descriptionDe": "[Entry] Du kannst 1 Karte aus deiner Hand wählen und trashen. Falls du das tust, wähle 1 deiner Einheiten auf dem Feld mit EX. Wähle aus deiner Trash-Zone 1 Karte mit Connect und ohne Trigger, aktiviere ihren Connect-Effekt und rüste sie an die gewählte Einheit aus.",
               "descriptionJp": "【エントリー】自分の手札を1枚選びトラッシュできる。それならフィールドにいるEXを持つ自分のユニットを1枚選ぶ。自分のトラッシュゾーンからコネクトを持ちトリガーを持たないカードを1枚選び、そのカードのコネクト効果を発動してそのユニットに装備する。"
             },
             {
@@ -21806,7 +21806,7 @@
               "nameDe": "Nagusa (Badeanzug)",
               "nameJp": "ナグサ（水着）",
               "descriptionEn": "[Entry] You may choose 1 card from your hand and trash it. If you do, choose 1 of your units on the field with EX. Choose 1 card with Connect and without Trigger from your Trash Zone, activate its Connect effect and equip it to that unit.",
-              "descriptionDe": "[Entry] Du kannst 1 Karte aus deiner Hand wählen und trashen. Tust du das, wähle 1 deiner Einheiten auf dem Feld mit EX. Wähle aus deiner Trash-Zone 1 Karte mit Connect und ohne Trigger, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.",
+              "descriptionDe": "[Entry] Du kannst 1 Karte aus deiner Hand wählen und trashen. Falls du das tust, wähle 1 deiner Einheiten auf dem Feld mit EX. Wähle aus deiner Trash-Zone 1 Karte mit Connect und ohne Trigger, aktiviere ihren Connect-Effekt und rüste sie an die gewählte Einheit aus.",
               "descriptionJp": "【エントリー】自分の手札を1枚選びトラッシュできる。それならフィールドにいるEXを持つ自分のユニットを1枚選ぶ。自分のトラッシュゾーンからコネクトを持ちトリガーを持たないカードを1枚選び、そのカードのコネクト効果を発動してそのユニットに装備する。"
             },
             {
@@ -21831,7 +21831,7 @@
               "nameDe": "Atsuko (Badeanzug)",
               "nameJp": "アツコ（水着）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Main] Choose 1 item with 《Special》 equipped to this unit and return it to its owner's hand. If you do, draw 1 card\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und gib es auf die Hand des Besitzers zurück. Tust du das, ziehe 1 Karte“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und gib es auf die Hand des Besitzers zurück. Falls du das tust, ziehe 1 Karte“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：メイン】このユニットが装備している《スペシャル》を持つアイテムを1枚選び持ち主の手札に戻す。それならカードを1枚ドローする」を得る。"
             },
             {
@@ -21856,7 +21856,7 @@
               "nameDe": "Atsuko (Badeanzug)",
               "nameJp": "アツコ（水着）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Main] Choose 1 item with 《Special》 equipped to this unit and return it to its owner's hand. If you do, draw 1 card\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und gib es auf die Hand des Besitzers zurück. Tust du das, ziehe 1 Karte“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und gib es auf die Hand des Besitzers zurück. Falls du das tust, ziehe 1 Karte“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：メイン】このユニットが装備している《スペシャル》を持つアイテムを1枚選び持ち主の手札に戻す。それならカードを1枚ドローする」を得る。"
             },
             {
@@ -21881,7 +21881,7 @@
               "nameDe": "Hikari",
               "nameJp": "ヒカリ",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 other unit of yours on the field with an Encountering Unit and give it Hit+1 until the end of this turn. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Hit+1 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Treffer+1 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。フィールドにいる対面ユニットがいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+1。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -21906,7 +21906,7 @@
               "nameDe": "Hikari",
               "nameJp": "ヒカリ",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 other unit of yours on the field with an Encountering Unit and give it Hit+1 until the end of this turn. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Hit+1 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Treffer+1 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。フィールドにいる対面ユニットがいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+1。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -22080,8 +22080,8 @@
               "nameEn": "Shun (Swimsuit)",
               "nameDe": "Shun (Badeanzug)",
               "nameJp": "シュン（水着）",
-              "descriptionEn": "[EX: 4] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 4 or more, you may activate this effect. choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit.\n[Passive] If this unit has an item with 《Special》 equipped, it gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) and Hit+1.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "[EX: 4] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 4 oder mehr beträgt, kannst du diesen Effekt aktivieren. wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, erhält sie [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) und Hit+1.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionEn": "[EX: 4] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 4 or more, you may activate this effect. Choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit.\n[Passive] If this unit has an item with 《Special》 equipped, it gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) and Hit+1.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
+              "descriptionDe": "[EX: 4] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 4 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, erhält sie [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) und Treffer+1.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "【EX：4】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が4以上なら、この効果を発動できる。自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、【アタッカー】貫通[1]（このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える）を得て、ヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -22105,8 +22105,8 @@
               "nameEn": "Shun (Swimsuit)",
               "nameDe": "Shun (Badeanzug)",
               "nameJp": "シュン（水着）",
-              "descriptionEn": "[EX: 4] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 4 or more, you may activate this effect. choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit.\n[Passive] If this unit has an item with 《Special》 equipped, it gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) and Hit+1.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "[EX: 4] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 4 oder mehr beträgt, kannst du diesen Effekt aktivieren. wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, erhält sie [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) und Hit+1.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionEn": "[EX: 4] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 4 or more, you may activate this effect. Choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit.\n[Passive] If this unit has an item with 《Special》 equipped, it gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) and Hit+1.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
+              "descriptionDe": "[EX: 4] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 4 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, erhält sie [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) und Treffer+1.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "【EX：4】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が4以上なら、この効果を発動できる。自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、【アタッカー】貫通[1]（このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える）を得て、ヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -22131,7 +22131,7 @@
               "nameDe": "Reijo",
               "nameJp": "レイジョ",
               "descriptionEn": "[Entry] Reveal the top 3 cards of your deck, choose 1 unit card with EX among them and add it to your hand. Trash the rest.",
-              "descriptionDe": "[Entry] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte mit EX darunter und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "[Entry] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte mit EX darunter und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "【エントリー】自分のデッキの上からカードを3枚公開し、その中からEXを持つユニットカードを1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22156,7 +22156,7 @@
               "nameDe": "Reijo",
               "nameJp": "レイジョ",
               "descriptionEn": "[Entry] Reveal the top 3 cards of your deck, choose 1 unit card with EX among them and add it to your hand. Trash the rest.",
-              "descriptionDe": "[Entry] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte mit EX darunter und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "[Entry] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte mit EX darunter und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "【エントリー】自分のデッキの上からカードを3枚公開し、その中からEXを持つユニットカードを1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22181,7 +22181,7 @@
               "nameDe": "Hiyori (Badeanzug)",
               "nameJp": "ヒヨリ（水着）",
               "descriptionEn": "[EX: 3] Depending on this unit's Hit, choose all of the effects below that apply.\n・2 or more: Power+4000 until the end of the opponent's turn.\n・3 or more: Draw 1 card.\n・4 or more: Choose 1 other unit of yours on the field and give it Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "[EX: 3] Wähle je nach Hit dieser Einheit alle zutreffenden Effekte aus den folgenden.\n・2 oder mehr: Stärke+4000 bis zum Ende des gegnerischen Zuges.\n・3 oder mehr: Ziehe 1 Karte.\n・4 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und gib ihr Hit+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionDe": "[EX: 3] Wähle je nach Treffer dieser Einheit alle zutreffenden Effekte aus den folgenden.\n・2 oder mehr: Stärke+4000 bis zum Ende des gegnerischen Zuges.\n・3 oder mehr: Ziehe 1 Karte.\n・4 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und gib ihr Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "【EX：3】このユニットのヒットに応じて、下の効果をすべて選ぶ。\n・2以上：相手のターンが終わるまでパワー+4000。\n・3以上：カードを1枚ドローする。\n・4以上：フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -22206,7 +22206,7 @@
               "nameDe": "Hiyori (Badeanzug)",
               "nameJp": "ヒヨリ（水着）",
               "descriptionEn": "[EX: 3] Depending on this unit's Hit, choose all of the effects below that apply.\n・2 or more: Power+4000 until the end of the opponent's turn.\n・3 or more: Draw 1 card.\n・4 or more: Choose 1 other unit of yours on the field and give it Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "[EX: 3] Wähle je nach Hit dieser Einheit alle zutreffenden Effekte aus den folgenden.\n・2 oder mehr: Stärke+4000 bis zum Ende des gegnerischen Zuges.\n・3 oder mehr: Ziehe 1 Karte.\n・4 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und gib ihr Hit+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionDe": "[EX: 3] Wähle je nach Treffer dieser Einheit alle zutreffenden Effekte aus den folgenden.\n・2 oder mehr: Stärke+4000 bis zum Ende des gegnerischen Zuges.\n・3 oder mehr: Ziehe 1 Karte.\n・4 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und gib ihr Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "【EX：3】このユニットのヒットに応じて、下の効果をすべて選ぶ。\n・2以上：相手のターンが終わるまでパワー+4000。\n・3以上：カードを1枚ドローする。\n・4以上：フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -22231,7 +22231,7 @@
               "nameDe": "Saori (Badeanzug)",
               "nameJp": "サオリ（水着）",
               "descriptionEn": "[EX: 3] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 3 or more, you may activate this effect. Reveal as many cards from the top of your deck as this unit's Hit, choose 1 unit card with EX among them and add it to your hand. Trash the rest.",
-              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Decke so viele Karten von der Oberseite deines Decks auf, wie diese Einheit Hit hat, wähle 1 Einheitenkarte mit EX darunter und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Decke so viele Karten von der Oberseite deines Decks auf, wie diese Einheit Treffer hat, wähle 1 Einheitenkarte mit EX darunter und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "【EX：3】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が3以上なら、この効果を発動できる。このユニットのヒットの数だけ自分のデッキの上からカードを公開し、その中からEXを持つユニットカードを1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22256,7 +22256,7 @@
               "nameDe": "Saori (Badeanzug)",
               "nameJp": "サオリ（水着）",
               "descriptionEn": "[EX: 3] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 3 or more, you may activate this effect. Reveal as many cards from the top of your deck as this unit's Hit, choose 1 unit card with EX among them and add it to your hand. Trash the rest.",
-              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Decke so viele Karten von der Oberseite deines Decks auf, wie diese Einheit Hit hat, wähle 1 Einheitenkarte mit EX darunter und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Decke so viele Karten von der Oberseite deines Decks auf, wie diese Einheit Treffer hat, wähle 1 Einheitenkarte mit EX darunter und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "【EX：3】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が3以上なら、この効果を発動できる。このユニットのヒットの数だけ自分のデッキの上からカードを公開し、その中からEXを持つユニットカードを1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22281,7 +22281,7 @@
               "nameDe": "Subaru",
               "nameJp": "スバル",
               "descriptionEn": "[EX: 3] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 3 or more, you may activate this effect. Choose 1 other unit of yours on the field with an Encountering Unit and give it Hit+2 until the end of this turn. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Hit+2 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Treffer+2 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：3】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が3以上なら、この効果を発動できる。フィールドにいる対面ユニットがいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+2。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -22306,7 +22306,7 @@
               "nameDe": "Subaru",
               "nameJp": "スバル",
               "descriptionEn": "[EX: 3] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 3 or more, you may activate this effect. Choose 1 other unit of yours on the field with an Encountering Unit and give it Hit+2 until the end of this turn. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Hit+2 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 3] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 3 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 andere deiner Einheiten auf dem Feld mit begegnender Einheit und gib ihr Treffer+2 bis zum Ende dieses Zuges. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：3】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が3以上なら、この効果を発動できる。フィールドにいる対面ユニットがいる他の自分のユニットを1枚選び、このターンが終わるまでヒット+2。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -22431,8 +22431,8 @@
               "nameDe": "Wakamo (Badeanzug)",
               "nameJp": "ワカモ（水着）",
               "descriptionEn": "[EX: 8] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 8 or more, you may activate this effect. Until the end of this turn, gain [Attacker] Breakthrough [Cost 4 or less] (opposing units with Cost 4 or less cannot block this unit's attack).\n[Passive] If this unit has an EX with a value of 5 or less, Hit+1.",
-              "descriptionDe": "[EX: 8] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 8 oder mehr beträgt, kannst du diesen Effekt aktivieren. Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbruch [Kosten 4 oder weniger] (gegnerische Einheiten mit Kosten 4 oder weniger können den Angriff dieser Einheit nicht blocken).\n[Passiv] Falls diese Einheit ein EX mit einem Wert von 5 oder weniger hat, Hit+1.",
-              "descriptionJp": "【EX：8】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が8以上なら、この効果を発動できる。このターンが終わるまで【アタッカー】突破[4コスト以下]（4コスト以下の相手ユニットはこのユニットの攻撃を防御できない）を得る。\n【パッシブ】このユニットが値が5以下のEXを持っているなら、ヒット+1。"
+              "descriptionDe": "[EX: 8] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 8 oder mehr beträgt, kannst du diesen Effekt aktivieren. Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbruch [Kosten 4 oder weniger] (gegnerische Einheiten mit Kosten 4 oder weniger können den Angriff dieser Einheit nicht blocken).\n[Passiv] Falls diese Einheit ein EX mit einem Wert von 5 oder weniger hat, Treffer+1.",
+              "descriptionJp": "【EX：8】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が8以上なら、この効果を発動できる。このターンが終わるまで【アタッカー】突破[4コスト以下]（4コスト以下の相手ユニットはこのユニットの攻撃を防御できない）を得る。\n【パッシブ】このユニットが、値が5以下のEXを持っているなら、ヒット+1。"
             },
             {
               "id": "c-531bca694605",
@@ -22456,8 +22456,8 @@
               "nameDe": "Wakamo (Badeanzug)",
               "nameJp": "ワカモ（水着）",
               "descriptionEn": "[EX: 8] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 8 or more, you may activate this effect. Until the end of this turn, gain [Attacker] Breakthrough [Cost 4 or less] (opposing units with Cost 4 or less cannot block this unit's attack).\n[Passive] If this unit has an EX with a value of 5 or less, Hit+1.",
-              "descriptionDe": "[EX: 8] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 8 oder mehr beträgt, kannst du diesen Effekt aktivieren. Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbruch [Kosten 4 oder weniger] (gegnerische Einheiten mit Kosten 4 oder weniger können den Angriff dieser Einheit nicht blocken).\n[Passiv] Falls diese Einheit ein EX mit einem Wert von 5 oder weniger hat, Hit+1.",
-              "descriptionJp": "【EX：8】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が8以上なら、この効果を発動できる。このターンが終わるまで【アタッカー】突破[4コスト以下]（4コスト以下の相手ユニットはこのユニットの攻撃を防御できない）を得る。\n【パッシブ】このユニットが値が5以下のEXを持っているなら、ヒット+1。"
+              "descriptionDe": "[EX: 8] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 8 oder mehr beträgt, kannst du diesen Effekt aktivieren. Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbruch [Kosten 4 oder weniger] (gegnerische Einheiten mit Kosten 4 oder weniger können den Angriff dieser Einheit nicht blocken).\n[Passiv] Falls diese Einheit ein EX mit einem Wert von 5 oder weniger hat, Treffer+1.",
+              "descriptionJp": "【EX：8】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が8以上なら、この効果を発動できる。このターンが終わるまで【アタッカー】突破[4コスト以下]（4コスト以下の相手ユニットはこのユニットの攻撃を防御できない）を得る。\n【パッシブ】このユニットが、値が5以下のEXを持っているなら、ヒット+1。"
             },
             {
               "id": "c-de540c82f4c1",
@@ -22481,8 +22481,8 @@
               "nameDe": "Kisaki (Badeanzug)",
               "nameJp": "キサキ（水着）",
               "descriptionEn": "[EX: 9] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 9 or more, you may activate this effect. Choose 1 opposing unit on the field with lower Power than this unit and trash it.\n[Passive] If this unit has an item with 《Special》 equipped, Power+3000. If this unit has an EX with a value of 6 or less, Hit+1.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Hit+1.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
-              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
+              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが、値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
               "id": "c-2c3fae419aaf",
@@ -22506,8 +22506,8 @@
               "nameDe": "Kisaki (Badeanzug)",
               "nameJp": "キサキ（水着）",
               "descriptionEn": "[EX: 9] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 9 or more, you may activate this effect. Choose 1 opposing unit on the field with lower Power than this unit and trash it.\n[Passive] If this unit has an item with 《Special》 equipped, Power+3000. If this unit has an EX with a value of 6 or less, Hit+1.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Hit+1.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
-              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
+              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが、値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
               "id": "c-88162bf64db9",
@@ -22531,8 +22531,8 @@
               "nameDe": "Kisaki (Badeanzug)",
               "nameJp": "キサキ（水着）",
               "descriptionEn": "[EX: 9] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 9 or more, you may activate this effect. Choose 1 opposing unit on the field with lower Power than this unit and trash it.\n[Passive] If this unit has an item with 《Special》 equipped, Power+3000. If this unit has an EX with a value of 6 or less, Hit+1.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Hit+1.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
-              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
+              "descriptionDe": "[EX: 9] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 9 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld mit niedrigerer Stärke als diese Einheit und trashe sie.\n[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000. Falls diese Einheit ein EX mit einem Wert von 6 oder weniger hat, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionJp": "【EX：9】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が9以上なら、この効果を発動できる。このユニットよりパワーが低い相手ユニットをフィールドから1枚選びトラッシュする。\n【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。このユニットが、値が6以下のEXを持っているなら、ヒット+1。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
               "id": "c-4203bfbfc9f1",
@@ -22656,7 +22656,7 @@
               "nameDe": "Booster an!!!",
               "nameJp": "ブースターオン！！！",
               "descriptionEn": "Choose 1 of your units on the field with Hit 2 or less and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Hit 2 oder weniger und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Treffer 2 oder weniger und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいるヒットが2以下の自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -22681,7 +22681,7 @@
               "nameDe": "Booster an!!!",
               "nameJp": "ブースターオン！！！",
               "descriptionEn": "Choose 1 of your units on the field with Hit 2 or less and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Hit 2 oder weniger und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Treffer 2 oder weniger und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいるヒットが2以下の自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -22706,8 +22706,8 @@
               "nameDe": "Vorhang auf!",
               "nameJp": "公演、開始！",
               "descriptionEn": "Choose 1 of your units on the field that has an EX with an original value of 4 or less and an Encountering Unit, and give it Power+3000 and Hit+1 until the end of this turn. Until the end of this turn, you can only attack with that unit and cannot activate 〈Showtime, Start!〉.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein EX mit einem ursprünglichen Wert von 4 oder weniger und eine begegnende Einheit hat, und gib ihr bis zum Ende dieses Zuges Stärke+3000 und Hit+1. Bis zum Ende dieses Zuges kannst du nur mit dieser Einheit angreifen und 〈Vorhang auf!〉 nicht aktivieren.",
-              "descriptionJp": "フィールドにいる、元の値が4以下のEXと対面ユニットを持つ自分のユニットを1枚選び、このターンが終わるまでパワー+3000、ヒット+1。自分はこのターンが終わるまでそのユニットでのみ攻撃でき、〈公演、開始！〉を発動できない。"
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein EX mit einem ursprünglichen Wert von 4 oder weniger und eine begegnende Einheit hat, und gib ihr bis zum Ende dieses Zuges Stärke+3000 und Treffer+1. Bis zum Ende dieses Zuges kannst du nur mit dieser Einheit angreifen und 〈Vorhang auf!〉 nicht aktivieren.",
+              "descriptionJp": "フィールドにいる、元の値が4以下のEXを持ち対面ユニットがいる自分のユニットを1枚選び、このターンが終わるまでパワー+3000、ヒット+1。自分はこのターンが終わるまでそのユニットでのみ攻撃でき、〈公演、開始！〉を発動できない。"
             },
             {
               "id": "c-a689f1f21fdc",
@@ -22731,8 +22731,8 @@
               "nameDe": "Vorhang auf!",
               "nameJp": "公演、開始！",
               "descriptionEn": "Choose 1 of your units on the field that has an EX with an original value of 4 or less and an Encountering Unit, and give it Power+3000 and Hit+1 until the end of this turn. Until the end of this turn, you can only attack with that unit and cannot activate 〈Showtime, Start!〉.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein EX mit einem ursprünglichen Wert von 4 oder weniger und eine begegnende Einheit hat, und gib ihr bis zum Ende dieses Zuges Stärke+3000 und Hit+1. Bis zum Ende dieses Zuges kannst du nur mit dieser Einheit angreifen und 〈Vorhang auf!〉 nicht aktivieren.",
-              "descriptionJp": "フィールドにいる、元の値が4以下のEXと対面ユニットを持つ自分のユニットを1枚選び、このターンが終わるまでパワー+3000、ヒット+1。自分はこのターンが終わるまでそのユニットでのみ攻撃でき、〈公演、開始！〉を発動できない。"
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein EX mit einem ursprünglichen Wert von 4 oder weniger und eine begegnende Einheit hat, und gib ihr bis zum Ende dieses Zuges Stärke+3000 und Treffer+1. Bis zum Ende dieses Zuges kannst du nur mit dieser Einheit angreifen und 〈Vorhang auf!〉 nicht aktivieren.",
+              "descriptionJp": "フィールドにいる、元の値が4以下のEXを持ち対面ユニットがいる自分のユニットを1枚選び、このターンが終わるまでパワー+3000、ヒット+1。自分はこのターンが終わるまでそのユニットでのみ攻撃でき、〈公演、開始！〉を発動できない。"
             },
             {
               "id": "c-6edf8a41633a",
@@ -22756,7 +22756,7 @@
               "nameDe": "Hand in Hand",
               "nameJp": "手を取り合って",
               "descriptionEn": "Reveal the top 3 cards of your deck, choose 1 of them and add it to your hand. Trash the rest.",
-              "descriptionDe": "Decke die obersten 3 Karten deines Decks auf, wähle 1 davon und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "Decke die obersten 3 Karten deines Decks auf, wähle 1 davon und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "自分のデッキの上からカードを3枚公開し、その中から1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22781,7 +22781,7 @@
               "nameDe": "Hand in Hand",
               "nameJp": "手を取り合って",
               "descriptionEn": "Reveal the top 3 cards of your deck, choose 1 of them and add it to your hand. Trash the rest.",
-              "descriptionDe": "Decke die obersten 3 Karten deines Decks auf, wähle 1 davon und nimm sie auf deine Hand. Trashe den Rest.",
+              "descriptionDe": "Decke die obersten 3 Karten deines Decks auf, wähle 1 davon und lege sie auf deine Hand. Trashe den Rest.",
               "descriptionJp": "自分のデッキの上からカードを3枚公開し、その中から1枚選び手札に加える。残りはすべてトラッシュする。"
             },
             {
@@ -22806,7 +22806,7 @@
               "nameDe": "Ich bin genau hier",
               "nameJp": "わたくしはここにおりますわ",
               "descriptionEn": "Choose 1 of your units on the field with EX. Draw cards equal to that unit's Hit.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit EX. Ziehe so viele Karten, wie diese Einheit Hit hat.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit EX. Ziehe so viele Karten, wie diese Einheit Treffer hat.",
               "descriptionJp": "フィールドにいるEXを持つ自分のユニットを1枚選ぶ。そのユニットのヒットの数だけカードをドローする。"
             },
             {
@@ -22831,7 +22831,7 @@
               "nameDe": "Ich bin genau hier",
               "nameJp": "わたくしはここにおりますわ",
               "descriptionEn": "Choose 1 of your units on the field with EX. Draw cards equal to that unit's Hit.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit EX. Ziehe so viele Karten, wie diese Einheit Hit hat.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit EX. Ziehe so viele Karten, wie diese Einheit Treffer hat.",
               "descriptionJp": "フィールドにいるEXを持つ自分のユニットを1枚選ぶ。そのユニットのヒットの数だけカードをドローする。"
             },
             {
@@ -22856,7 +22856,7 @@
               "nameDe": "Sporthandschuhe",
               "nameJp": "スポーツ用グローブ",
               "descriptionEn": "[Passive] Power+1000 for each Hit this unit has.",
-              "descriptionDe": "[Passiv] Stärke+1000 für jeden Hit dieser Einheit.",
+              "descriptionDe": "[Passiv] Stärke+1000 für jeden Treffer dieser Einheit.",
               "descriptionJp": "【パッシブ】このユニットのヒット1につきパワー+1000。"
             },
             {
@@ -22881,7 +22881,7 @@
               "nameDe": "Sporthandschuhe",
               "nameJp": "スポーツ用グローブ",
               "descriptionEn": "[Passive] Power+1000 for each Hit this unit has.",
-              "descriptionDe": "[Passiv] Stärke+1000 für jeden Hit dieser Einheit.",
+              "descriptionDe": "[Passiv] Stärke+1000 für jeden Treffer dieser Einheit.",
               "descriptionJp": "【パッシブ】このユニットのヒット1につきパワー+1000。"
             },
             {
@@ -22906,7 +22906,7 @@
               "nameDe": "Haar-Scrunchie",
               "nameJp": "ヘアシュシュ",
               "descriptionEn": "[Active: Main] Choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card. This unit cannot equip items until the end of this turn.",
-              "descriptionDe": "[Aktiv: Haupt] Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Tust du das, ziehe 1 Karte. Diese Einheit kann bis zum Ende dieses Zuges keine Items ausrüsten.",
+              "descriptionDe": "[Aktiv: Haupt] Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Falls du das tust, ziehe 1 Karte. Diese Einheit kann bis zum Ende dieses Zuges keine Items ausrüsten.",
               "descriptionJp": "【アクティブ：メイン】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。それならカードを1枚ドローする。このユニットはこのターンが終わるまでアイテムを装備できない。"
             },
             {
@@ -22931,7 +22931,7 @@
               "nameDe": "Haar-Scrunchie",
               "nameJp": "ヘアシュシュ",
               "descriptionEn": "[Active: Main] Choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card. This unit cannot equip items until the end of this turn.",
-              "descriptionDe": "[Aktiv: Haupt] Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Tust du das, ziehe 1 Karte. Diese Einheit kann bis zum Ende dieses Zuges keine Items ausrüsten.",
+              "descriptionDe": "[Aktiv: Haupt] Wähle 1 Karte mit Connect aus deiner Hand, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Falls du das tust, ziehe 1 Karte. Diese Einheit kann bis zum Ende dieses Zuges keine Items ausrüsten.",
               "descriptionJp": "【アクティブ：メイン】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。それならカードを1枚ドローする。このユニットはこのターンが終わるまでアイテムを装備できない。"
             },
             {
@@ -23031,7 +23031,7 @@
               "nameDe": "Momoi",
               "nameJp": "モモイ",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+2000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+2000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23056,7 +23056,7 @@
               "nameDe": "Momoi",
               "nameJp": "モモイ",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+2000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+2000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23081,7 +23081,7 @@
               "nameDe": "Akane",
               "nameJp": "アカネ",
               "descriptionEn": "[Guardian] Barrier [1] (when an opposing unit in an adjacent lane attacks, if you trash 1 card from your hand, block that unit's attack).\n[Defender] Power+3000 until the end of this block.",
-              "descriptionDe": "[Wächter] Barriere [1] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 1 Karte aus deiner Hand trashst).\n[Verteidiger] Stärke+3000 bis zum Ende dieses Blocks.",
+              "descriptionDe": "[Wächter] Barriere [1] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 1 Karte aus deiner Hand trashst).\n[Verteidiger] Stärke+3000 bis zum Ende dieser Verteidigung.",
               "descriptionJp": "【ガーディアン】防壁[1]（隣接するレーンにいる相手ユニットが攻撃する時、自分の手札を1枚トラッシュすれば、そのユニットの攻撃を防御する）。\n【ディフェンダー】この防御が終わるまでパワー+3000。"
             },
             {
@@ -23106,7 +23106,7 @@
               "nameDe": "Akane",
               "nameJp": "アカネ",
               "descriptionEn": "[Guardian] Barrier [1] (when an opposing unit in an adjacent lane attacks, if you trash 1 card from your hand, block that unit's attack).\n[Defender] Power+3000 until the end of this block.",
-              "descriptionDe": "[Wächter] Barriere [1] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 1 Karte aus deiner Hand trashst).\n[Verteidiger] Stärke+3000 bis zum Ende dieses Blocks.",
+              "descriptionDe": "[Wächter] Barriere [1] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 1 Karte aus deiner Hand trashst).\n[Verteidiger] Stärke+3000 bis zum Ende dieser Verteidigung.",
               "descriptionJp": "【ガーディアン】防壁[1]（隣接するレーンにいる相手ユニットが攻撃する時、自分の手札を1枚トラッシュすれば、そのユニットの攻撃を防御する）。\n【ディフェンダー】この防御が終わるまでパワー+3000。"
             },
             {
@@ -23231,7 +23231,7 @@
               "nameDe": "Maki",
               "nameJp": "マキ",
               "descriptionEn": "[Entry] Choose 1 of your units on the field with 《Striker》. Choose up to 2 different cards with Connect from your hand, activate their Connect effects and equip them to that unit.",
-              "descriptionDe": "[Entry] Wähle 1 deiner Einheiten auf dem Feld mit 《Striker》. Wähle bis zu 2 verschiedene Karten mit Connect aus deiner Hand, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.",
+              "descriptionDe": "[Entry] Wähle 1 deiner Einheiten auf dem Feld mit 《Striker》. Wähle bis zu 2 verschiedene Karten mit Connect aus deiner Hand, aktiviere ihre Connect-Effekte und rüste sie an die gewählte Einheit aus.",
               "descriptionJp": "【エントリー】フィールドにいる《ストライカー》を持つ自分のユニットを1枚選ぶ。自分の手札からコネクトを持つカードを2種類まで選び、そのカードのコネクト効果を発動してそのユニットに装備する。"
             },
             {
@@ -23256,7 +23256,7 @@
               "nameDe": "Maki",
               "nameJp": "マキ",
               "descriptionEn": "[Entry] Choose 1 of your units on the field with 《Striker》. Choose up to 2 different cards with Connect from your hand, activate their Connect effects and equip them to that unit.",
-              "descriptionDe": "[Entry] Wähle 1 deiner Einheiten auf dem Feld mit 《Striker》. Wähle bis zu 2 verschiedene Karten mit Connect aus deiner Hand, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.",
+              "descriptionDe": "[Entry] Wähle 1 deiner Einheiten auf dem Feld mit 《Striker》. Wähle bis zu 2 verschiedene Karten mit Connect aus deiner Hand, aktiviere ihre Connect-Effekte und rüste sie an die gewählte Einheit aus.",
               "descriptionJp": "【エントリー】フィールドにいる《ストライカー》を持つ自分のユニットを1枚選ぶ。自分の手札からコネクトを持つカードを2種類まで選び、そのカードのコネクト効果を発動してそのユニットに装備する。"
             },
             {
@@ -23381,7 +23381,7 @@
               "nameDe": "Hare",
               "nameJp": "ハレ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] If 1 or more items equipped to this unit were trashed by an effect this turn, choose 1 card with Connect from your hand and activate its Connect effect. If you do, draw 1 card\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt. Tust du das, ziehe 1 Karte“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt. Falls du das tust, ziehe 1 Karte“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このターン中、このユニットが装備しているアイテムが1枚以上効果でトラッシュされていたら、自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。それならカードを1枚ドローする」を得る。"
             },
             {
@@ -23406,7 +23406,7 @@
               "nameDe": "Hare",
               "nameJp": "ハレ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] If 1 or more items equipped to this unit were trashed by an effect this turn, choose 1 card with Connect from your hand and activate its Connect effect. If you do, draw 1 card\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt. Tust du das, ziehe 1 Karte“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt. Falls du das tust, ziehe 1 Karte“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このターン中、このユニットが装備しているアイテムが1枚以上効果でトラッシュされていたら、自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。それならカードを1枚ドローする」を得る。"
             },
             {
@@ -23431,7 +23431,7 @@
               "nameDe": "Kei",
               "nameJp": "ケイ",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+2000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+2000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23456,7 +23456,7 @@
               "nameDe": "Kei",
               "nameJp": "ケイ",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+2000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+2000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23531,7 +23531,7 @@
               "nameDe": "Chihiro",
               "nameJp": "チヒロ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Main] Choose 1 item with 《Special》 equipped to this unit and trash it. If you do, choose 1 card with 《Special》 and a different card name from the card trashed by this effect from your Trash Zone and add it to your hand\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Tust du das, wähle aus deiner Trash-Zone 1 Karte mit 《Special》, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und lege sie auf deine Hand“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Falls du das tust, wähle aus deiner Trash-Zone 1 Karte mit 《Special》, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und lege sie auf deine Hand“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：メイン】このユニットが装備している《スペシャル》を持つアイテムを1枚選びトラッシュする。それなら自分のトラッシュゾーンから、この効果でトラッシュしたカードとカード名が異なる《スペシャル》を持つカードを1枚選び手札に加える」を得る。"
             },
             {
@@ -23556,7 +23556,7 @@
               "nameDe": "Chihiro",
               "nameJp": "チヒロ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Main] Choose 1 item with 《Special》 equipped to this unit and trash it. If you do, choose 1 card with 《Special》 and a different card name from the card trashed by this effect from your Trash Zone and add it to your hand\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Tust du das, wähle aus deiner Trash-Zone 1 Karte mit 《Special》, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und lege sie auf deine Hand“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Haupt] Wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Falls du das tust, wähle aus deiner Trash-Zone 1 Karte mit 《Special》, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und lege sie auf deine Hand“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：メイン】このユニットが装備している《スペシャル》を持つアイテムを1枚選びトラッシュする。それなら自分のトラッシュゾーンから、この効果でトラッシュしたカードとカード名が異なる《スペシャル》を持つカードを1枚選び手札に加える」を得る。"
             },
             {
@@ -23581,7 +23581,7 @@
               "nameDe": "Eimi (Bewaffnet)",
               "nameJp": "エイミ（臨戦）",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+3000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23606,7 +23606,7 @@
               "nameDe": "Eimi (Bewaffnet)",
               "nameJp": "エイミ（臨戦）",
               "descriptionEn": "[Passive] If this unit has an item with 《Special》 equipped, Power+3000.\n[Entry] You may choose 1 card with Connect from your hand, activate its Connect effect and equip it to this unit. If you do, draw 1 card.",
-              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "[Passiv] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+3000.\n[Entry] Du kannst 1 Karte mit Connect aus deiner Hand wählen, ihren Connect-Effekt aktivieren und sie an diese Einheit ausrüsten. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "【パッシブ】このユニットが《スペシャル》を持つアイテムを装備しているなら、パワー+3000。\n【エントリー】自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備できる。それならカードを1枚ドローする。"
             },
             {
@@ -23631,7 +23631,7 @@
               "nameDe": "Yuuka (Sportkleidung)",
               "nameJp": "ユウカ（体操服）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 card with Connect from your hand and activate its Connect effect.\n[Active: Attack] If this unit has not attacked this turn, choose 1 item with 《Special》 equipped to this unit and trash it. If you do, deal 1 damage to the opponent. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Tust du das, füge dem Gegner 1 Schaden zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Falls du das tust, füge dem Gegner 1 Schaden zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。\n【アクティブ：アタック】このターン中このユニットが攻撃していないなら、このユニットが装備している《スペシャル》を持つアイテムを1枚選びトラッシュする。それなら相手に1ダメージを与える。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -23656,7 +23656,7 @@
               "nameDe": "Yuuka (Sportkleidung)",
               "nameJp": "ユウカ（体操服）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 card with Connect from your hand and activate its Connect effect.\n[Active: Attack] If this unit has not attacked this turn, choose 1 item with 《Special》 equipped to this unit and trash it. If you do, deal 1 damage to the opponent. This unit cannot attack until the end of this turn.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Tust du das, füge dem Gegner 1 Schaden zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte mit Connect aus deiner Hand und aktiviere ihren Connect-Effekt.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 an diese Einheit ausgerüstetes Item mit 《Special》 und trashe es. Falls du das tust, füge dem Gegner 1 Schaden zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札からコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。\n【アクティブ：アタック】このターン中このユニットが攻撃していないなら、このユニットが装備している《スペシャル》を持つアイテムを1枚選びトラッシュする。それなら相手に1ダメージを与える。このユニットはこのターンが終わるまで攻撃できない。"
             },
             {
@@ -23681,7 +23681,7 @@
               "nameDe": "Himari (Bewaffnet)",
               "nameJp": "ヒマリ（臨戦）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] If 1 or more items equipped to this unit were trashed by an effect this turn, choose 1 card from your hand and trash it. If you do, deal 1 damage to the opponent\".\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》, draw 1 card.",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, füge dem Gegner 1 Schaden zu“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, füge dem Gegner 1 Schaden zu“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このターン中、このユニットが装備しているアイテムが1枚以上効果でトラッシュされていたら、自分の手札を1枚選びトラッシュする。それなら相手に1ダメージを与える」を得る。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つなら、カードを1枚ドローする。"
             },
             {
@@ -23706,7 +23706,7 @@
               "nameDe": "Himari (Bewaffnet)",
               "nameJp": "ヒマリ（臨戦）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] If 1 or more items equipped to this unit were trashed by an effect this turn, choose 1 card from your hand and trash it. If you do, deal 1 damage to the opponent\".\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》, draw 1 card.",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, füge dem Gegner 1 Schaden zu“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Falls in diesem Zug 1 oder mehr an diese Einheit ausgerüstete Items durch einen Effekt getrasht wurden, wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, füge dem Gegner 1 Schaden zu“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このターン中、このユニットが装備しているアイテムが1枚以上効果でトラッシュされていたら、自分の手札を1枚選びトラッシュする。それなら相手に1ダメージを与える」を得る。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つなら、カードを1枚ドローする。"
             },
             {
@@ -23731,7 +23731,7 @@
               "nameDe": "Karin (Bunny-Girl)",
               "nameJp": "カリン（バニーガール）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 opposing unit on the field. Until the end of the opponent's turn, that unit gains \"[Attacker] You may choose 1 card from your hand and trash it. If you don't, your opponent chooses 1 Skill card without Trigger from their Trash Zone and adds it to their hand\".",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du kannst 1 Karte aus deiner Hand wählen und trashen. Tust du das nicht, wählt dein Gegner 1 Fähigkeitskarte ohne Trigger aus seiner Trash-Zone und nimmt sie auf die Hand“.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du kannst 1 Karte aus deiner Hand wählen und trashen. Falls du das nicht tust, wählt dein Gegner 1 Fähigkeitskarte ohne Trigger aus seiner Trash-Zone und legt sie auf die Hand“.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。フィールドにいる相手ユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【アタッカー】自分の手札を1枚選びトラッシュできる。そうしないなら、相手はトラッシュゾーンからトリガーを持たないスキルカードを1枚選び手札に加える」を得る。"
             },
             {
@@ -23756,7 +23756,7 @@
               "nameDe": "Karin (Bunny-Girl)",
               "nameJp": "カリン（バニーガール）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 opposing unit on the field. Until the end of the opponent's turn, that unit gains \"[Attacker] You may choose 1 card from your hand and trash it. If you don't, your opponent chooses 1 Skill card without Trigger from their Trash Zone and adds it to their hand\".",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du kannst 1 Karte aus deiner Hand wählen und trashen. Tust du das nicht, wählt dein Gegner 1 Fähigkeitskarte ohne Trigger aus seiner Trash-Zone und nimmt sie auf die Hand“.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du kannst 1 Karte aus deiner Hand wählen und trashen. Falls du das nicht tust, wählt dein Gegner 1 Fähigkeitskarte ohne Trigger aus seiner Trash-Zone und legt sie auf die Hand“.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。フィールドにいる相手ユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【アタッカー】自分の手札を1枚選びトラッシュできる。そうしないなら、相手はトラッシュゾーンからトリガーを持たないスキルカードを1枚選び手札に加える」を得る。"
             },
             {
@@ -23781,7 +23781,7 @@
               "nameDe": "Asuna (Bunny-Girl)",
               "nameJp": "アスナ（バニーガール）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 card from your hand and trash it. If you do, choose 1 opposing unit on the field. Until the end of the opponent's turn, that unit gains \"[Attacker] You take 1 damage\".",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du erleidest 1 Schaden“.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du erleidest 1 Schaden“.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札を1枚選びトラッシュする。それならフィールドにいる相手ユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【アタッカー】自分は1ダメージを受ける」を得る。"
             },
             {
@@ -23806,7 +23806,7 @@
               "nameDe": "Asuna (Bunny-Girl)",
               "nameJp": "アスナ（バニーガール）",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 card from your hand and trash it. If you do, choose 1 opposing unit on the field. Until the end of the opponent's turn, that unit gains \"[Attacker] You take 1 damage\".",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du erleidest 1 Schaden“.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle 1 gegnerische Einheit auf dem Feld. Bis zum Ende des gegnerischen Zuges erhält sie „[Angreifer] Du erleidest 1 Schaden“.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札を1枚選びトラッシュする。それならフィールドにいる相手ユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【アタッカー】自分は1ダメージを受ける」を得る。"
             },
             {
@@ -23831,7 +23831,7 @@
               "nameDe": "Aris (Bewaffnet)",
               "nameJp": "アリス（臨戦）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect on your field, activate its Connect effect and equip it to this unit. If you do, you may draw 1 card.\n[Active: Attack] If this unit has not attacked this turn, choose 1 to 3 items with 《Special》 equipped to this unit and trash them. If you do, deal damage to the opponent equal to the number of items trashed+1. This unit cannot attack until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Tust du das, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Tust du das, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Falls du das tust, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Falls du das tust, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のフィールドのコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。それならカードを1枚ドローできる。\n【アクティブ：アタック】このターン中このユニットが攻撃していないなら、このユニットが装備している《スペシャル》を持つアイテムを1枚から3枚まで選びトラッシュする。それならトラッシュしたアイテムの数+1だけ相手にダメージを与える。このユニットはこのターンが終わるまで攻撃できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -23856,7 +23856,7 @@
               "nameDe": "Aris (Bewaffnet)",
               "nameJp": "アリス（臨戦）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect on your field, activate its Connect effect and equip it to this unit. If you do, you may draw 1 card.\n[Active: Attack] If this unit has not attacked this turn, choose 1 to 3 items with 《Special》 equipped to this unit and trash them. If you do, deal damage to the opponent equal to the number of items trashed+1. This unit cannot attack until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Tust du das, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Tust du das, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Falls du das tust, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Falls du das tust, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のフィールドのコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。それならカードを1枚ドローできる。\n【アクティブ：アタック】このターン中このユニットが攻撃していないなら、このユニットが装備している《スペシャル》を持つアイテムを1枚から3枚まで選びトラッシュする。それならトラッシュしたアイテムの数+1だけ相手にダメージを与える。このユニットはこのターンが終わるまで攻撃できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -23881,7 +23881,7 @@
               "nameDe": "Aris (Bewaffnet)",
               "nameJp": "アリス（臨戦）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect on your field, activate its Connect effect and equip it to this unit. If you do, you may draw 1 card.\n[Active: Attack] If this unit has not attacked this turn, choose 1 to 3 items with 《Special》 equipped to this unit and trash them. If you do, deal damage to the opponent equal to the number of items trashed+1. This unit cannot attack until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Tust du das, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Tust du das, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect auf deinem Feld, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus. Falls du das tust, kannst du 1 Karte ziehen.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug nicht angegriffen hat, wähle 1 bis 3 an diese Einheit ausgerüstete Items mit 《Special》 und trashe sie. Falls du das tust, füge dem Gegner Schaden in Höhe der Anzahl getrashter Items+1 zu. Diese Einheit kann bis zum Ende dieses Zuges nicht angreifen.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のフィールドのコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。それならカードを1枚ドローできる。\n【アクティブ：アタック】このターン中このユニットが攻撃していないなら、このユニットが装備している《スペシャル》を持つアイテムを1枚から3枚まで選びトラッシュする。それならトラッシュしたアイテムの数+1だけ相手にダメージを与える。このユニットはこのターンが終わるまで攻撃できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -23906,7 +23906,7 @@
               "nameDe": "Rio (Bewaffnet)",
               "nameJp": "リオ（臨戦）",
               "descriptionEn": "[EX: 2] Choose 1 item with Connect equipped to this unit and activate that item's Connect effect.\n[Active: Main] Choose up to 3 different cards with Connect from your Trash Zone with a total Cost of 6 or less, activate their Connect effects and equip them to this unit.\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》, draw 1 card.",
-              "descriptionDe": "[EX: 2] Wähle 1 an diese Einheit ausgerüstetes Item mit Connect und aktiviere den Connect-Effekt dieses Items.\n[Aktiv: Haupt] Wähle aus deiner Trash-Zone bis zu 3 verschiedene Karten mit Connect, deren Kostensumme höchstens 6 beträgt, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
+              "descriptionDe": "[EX: 2] Wähle 1 an diese Einheit ausgerüstetes Item mit Connect und aktiviere den Connect-Effekt dieses Items.\n[Aktiv: Haupt] Wähle aus deiner Trash-Zone bis zu 3 verschiedene Karten mit Connect, deren Kostensumme höchstens 6 beträgt, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
               "descriptionJp": "【EX：2】このユニットが装備しているコネクトを持つアイテムを1枚選び、そのアイテムのコネクト効果を発動する。\n【アクティブ：メイン】コストの合計が6以下になるように、自分のトラッシュゾーンからコネクトを持つカードを3種類まで選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つなら、カードを1枚ドローする。"
             },
             {
@@ -23931,7 +23931,7 @@
               "nameDe": "Rio (Bewaffnet)",
               "nameJp": "リオ（臨戦）",
               "descriptionEn": "[EX: 2] Choose 1 item with Connect equipped to this unit and activate that item's Connect effect.\n[Active: Main] Choose up to 3 different cards with Connect from your Trash Zone with a total Cost of 6 or less, activate their Connect effects and equip them to this unit.\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》, draw 1 card.",
-              "descriptionDe": "[EX: 2] Wähle 1 an diese Einheit ausgerüstetes Item mit Connect und aktiviere den Connect-Effekt dieses Items.\n[Aktiv: Haupt] Wähle aus deiner Trash-Zone bis zu 3 verschiedene Karten mit Connect, deren Kostensumme höchstens 6 beträgt, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
+              "descriptionDe": "[EX: 2] Wähle 1 an diese Einheit ausgerüstetes Item mit Connect und aktiviere den Connect-Effekt dieses Items.\n[Aktiv: Haupt] Wähle aus deiner Trash-Zone bis zu 3 verschiedene Karten mit Connect, deren Kostensumme höchstens 6 beträgt, aktiviere ihre Connect-Effekte und rüste sie an diese Einheit aus.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat, ziehe 1 Karte.",
               "descriptionJp": "【EX：2】このユニットが装備しているコネクトを持つアイテムを1枚選び、そのアイテムのコネクト効果を発動する。\n【アクティブ：メイン】コストの合計が6以下になるように、自分のトラッシュゾーンからコネクトを持つカードを3種類まで選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つなら、カードを1枚ドローする。"
             },
             {
@@ -24106,7 +24106,7 @@
               "nameDe": "Ein Herz, das nie aufgibt",
               "nameJp": "諦めない心",
               "descriptionEn": "Choose up to 2 cards with 《Special》 and different card names from your Trash Zone with a total Cost no higher than your Leader Level and add them to your hand. You cannot activate 〈A Heart That Never Gives Up〉 until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle aus deiner Trash-Zone bis zu 2 Karten mit 《Special》 und unterschiedlichen Kartennamen, deren Kostensumme höchstens deinem Anführer-Level entspricht, und lege sie auf deine Hand. Du kannst bis zum Ende dieses Zuges 〈Ein Herz, das nie aufgibt〉 nicht aktivieren.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle aus deiner Trash-Zone bis zu 2 Karten mit 《Special》 und unterschiedlichen Kartennamen, deren Kostensumme höchstens deinem Anführer-Level entspricht, und lege sie auf deine Hand. Du kannst bis zum Ende dieses Zuges 〈Ein Herz, das nie aufgibt〉 nicht aktivieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "コストの合計が自分のリーダーレベル以下になるように、自分のトラッシュゾーンからカード名が異なる《スペシャル》を持つカードを2枚まで選び手札に加える。自分はこのターンが終わるまで〈諦めない心〉を発動できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -24131,7 +24131,7 @@
               "nameDe": "Ein Herz, das nie aufgibt",
               "nameJp": "諦めない心",
               "descriptionEn": "Choose up to 2 cards with 《Special》 and different card names from your Trash Zone with a total Cost no higher than your Leader Level and add them to your hand. You cannot activate 〈A Heart That Never Gives Up〉 until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle aus deiner Trash-Zone bis zu 2 Karten mit 《Special》 und unterschiedlichen Kartennamen, deren Kostensumme höchstens deinem Anführer-Level entspricht, und lege sie auf deine Hand. Du kannst bis zum Ende dieses Zuges 〈Ein Herz, das nie aufgibt〉 nicht aktivieren.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle aus deiner Trash-Zone bis zu 2 Karten mit 《Special》 und unterschiedlichen Kartennamen, deren Kostensumme höchstens deinem Anführer-Level entspricht, und lege sie auf deine Hand. Du kannst bis zum Ende dieses Zuges 〈Ein Herz, das nie aufgibt〉 nicht aktivieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "コストの合計が自分のリーダーレベル以下になるように、自分のトラッシュゾーンからカード名が異なる《スペシャル》を持つカードを2枚まで選び手札に加える。自分はこのターンが終わるまで〈諦めない心〉を発動できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -24256,7 +24256,7 @@
               "nameDe": "Schlichte Kappe",
               "nameJp": "無地のキャップ",
               "descriptionEn": "[Defender] Power+2000 until the end of this block.",
-              "descriptionDe": "[Verteidiger] Stärke+2000 bis zum Ende dieses Blocks.",
+              "descriptionDe": "[Verteidiger] Stärke+2000 bis zum Ende dieser Verteidigung.",
               "descriptionJp": "【ディフェンダー】この防御が終わるまでパワー+2000。"
             },
             {
@@ -24281,7 +24281,7 @@
               "nameDe": "Schlichte Kappe",
               "nameJp": "無地のキャップ",
               "descriptionEn": "[Defender] Power+2000 until the end of this block.",
-              "descriptionDe": "[Verteidiger] Stärke+2000 bis zum Ende dieses Blocks.",
+              "descriptionDe": "[Verteidiger] Stärke+2000 bis zum Ende dieser Verteidigung.",
               "descriptionJp": "【ディフェンダー】この防御が終わるまでパワー+2000。"
             },
             {
@@ -24356,7 +24356,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "Base Side\n[Vow] You may only put Lightning cards in your deck.\n[Awaken] If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n[Active: Main] Choose 1 card from your hand and trash it. If you do, choose 1 card with Connect and a different card name from the card trashed by this effect from your Trash Zone and activate its Connect effect.",
-              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
+              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
               "descriptionJp": "基本面\n【誓約】自分のデッキに雷のカードのみ入れられる。\n【覚醒】自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n【アクティブ：メイン】自分の手札を1枚選びトラッシュする。それならトラッシュゾーンから、この効果でトラッシュしたカードとカード名が異なるコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。"
             },
             {
@@ -24381,7 +24381,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "Base Side\n[Vow] You may only put Lightning cards in your deck.\n[Awaken] If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n[Active: Main] Choose 1 card from your hand and trash it. If you do, choose 1 card with Connect and a different card name from the card trashed by this effect from your Trash Zone and activate its Connect effect.",
-              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
+              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
               "descriptionJp": "基本面\n【誓約】自分のデッキに雷のカードのみ入れられる。\n【覚醒】自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n【アクティブ：メイン】自分の手札を1枚選びトラッシュする。それならトラッシュゾーンから、この効果でトラッシュしたカードとカード名が異なるコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。"
             },
             {
@@ -24406,7 +24406,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "Base Side\n[Vow] You may only put Lightning cards in your deck.\n[Awaken] If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n[Active: Main] Choose 1 card from your hand and trash it. If you do, choose 1 card with Connect and a different card name from the card trashed by this effect from your Trash Zone and activate its Connect effect.",
-              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
+              "descriptionDe": "Grundseite\n[Gelübde] Du darfst nur Blitz-Karten in dein Deck legen.\n[Erwachen] Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n[Aktiv: Haupt] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle aus deiner Trash-Zone 1 Karte mit Connect, deren Kartenname sich von der durch diesen Effekt getrashten Karte unterscheidet, und aktiviere ihren Connect-Effekt.",
               "descriptionJp": "基本面\n【誓約】自分のデッキに雷のカードのみ入れられる。\n【覚醒】自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n【アクティブ：メイン】自分の手札を1枚選びトラッシュする。それならトラッシュゾーンから、この効果でトラッシュしたカードとカード名が異なるコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動する。"
             },
             {
@@ -24481,7 +24481,7 @@
               "nameDe": "Airi",
               "nameJp": "アイリ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Choose 1 unit card without Trigger from your Trash Zone whose Cost is no higher than the total Cost of the items this unit has equipped and add it to your hand. If you do, choose 1 〈Airi〉 equipped to this unit and trash it\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle aus deiner Trash-Zone 1 Einheitenkarte ohne Trigger, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items entsprechen, und lege sie auf deine Hand. Tust du das, wähle 1 an diese Einheit ausgerüstete 〈Airi〉 und trashe sie“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle aus deiner Trash-Zone 1 Einheitenkarte ohne Trigger, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items entsprechen, und lege sie auf deine Hand. Falls du das tust, wähle 1 an diese Einheit ausgerüstete 〈Airi〉 und trashe sie“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】自分のトラッシュゾーンから、コストがこのユニットが装備しているアイテムのコストの合計以下でトリガーを持たないユニットカードを1枚選び手札に加える。それならこのユニットが装備している〈アイリ〉を1枚選びトラッシュする」を得る。"
             },
             {
@@ -24506,7 +24506,7 @@
               "nameDe": "Airi",
               "nameJp": "アイリ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Choose 1 unit card without Trigger from your Trash Zone whose Cost is no higher than the total Cost of the items this unit has equipped and add it to your hand. If you do, choose 1 〈Airi〉 equipped to this unit and trash it\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle aus deiner Trash-Zone 1 Einheitenkarte ohne Trigger, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items entsprechen, und lege sie auf deine Hand. Tust du das, wähle 1 an diese Einheit ausgerüstete 〈Airi〉 und trashe sie“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle aus deiner Trash-Zone 1 Einheitenkarte ohne Trigger, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items entsprechen, und lege sie auf deine Hand. Falls du das tust, wähle 1 an diese Einheit ausgerüstete 〈Airi〉 und trashe sie“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】自分のトラッシュゾーンから、コストがこのユニットが装備しているアイテムのコストの合計以下でトリガーを持たないユニットカードを1枚選び手札に加える。それならこのユニットが装備している〈アイリ〉を1枚選びトラッシュする」を得る。"
             },
             {
@@ -24631,7 +24631,7 @@
               "nameDe": "Ui (Badeanzug)",
               "nameJp": "ウイ（水着）",
               "descriptionEn": "[Entry] You may choose 1 Item card from your hand and place it in your Damage Zone. If you do, choose 1 card from your Damage Zone and trash it.",
-              "descriptionDe": "[Entry] Du kannst 1 Item-Karte aus deiner Hand wählen und in deine Schadenszone legen. Tust du das, wähle 1 Karte aus deiner Schadenszone und trashe sie.",
+              "descriptionDe": "[Entry] Du kannst 1 Item-Karte aus deiner Hand wählen und in deine Schadenszone legen. Falls du das tust, wähle 1 Karte aus deiner Schadenszone und trashe sie.",
               "descriptionJp": "【エントリー】自分の手札からアイテムカードを1枚選びダメージゾーンに置ける。それなら自分のダメージゾーンからカードを1枚選びトラッシュする。"
             },
             {
@@ -24656,7 +24656,7 @@
               "nameDe": "Ui (Badeanzug)",
               "nameJp": "ウイ（水着）",
               "descriptionEn": "[Entry] You may choose 1 Item card from your hand and place it in your Damage Zone. If you do, choose 1 card from your Damage Zone and trash it.",
-              "descriptionDe": "[Entry] Du kannst 1 Item-Karte aus deiner Hand wählen und in deine Schadenszone legen. Tust du das, wähle 1 Karte aus deiner Schadenszone und trashe sie.",
+              "descriptionDe": "[Entry] Du kannst 1 Item-Karte aus deiner Hand wählen und in deine Schadenszone legen. Falls du das tust, wähle 1 Karte aus deiner Schadenszone und trashe sie.",
               "descriptionJp": "【エントリー】自分の手札からアイテムカードを1枚選びダメージゾーンに置ける。それなら自分のダメージゾーンからカードを1枚選びトラッシュする。"
             },
             {
@@ -24681,7 +24681,7 @@
               "nameDe": "Mari",
               "nameJp": "マリー",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Passive] When this unit would be trashed by an opponent's effect, you may choose 1 〈Mari〉 equipped to this unit and trash it. If you do, this unit is not trashed\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Passiv] Wenn diese Einheit durch einen gegnerischen Effekt getrasht würde, kannst du 1 an diese Einheit ausgerüstete 〈Mari〉 wählen und trashen. Tust du das, wird diese Einheit nicht getrasht“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Passiv] Wenn diese Einheit durch einen gegnerischen Effekt getrasht würde, kannst du 1 an diese Einheit ausgerüstete 〈Mari〉 wählen und trashen. Falls du das tust, wird diese Einheit nicht getrasht“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【パッシブ】このユニットが相手の効果でトラッシュされる時、このユニットが装備している〈マリー〉を1枚選びトラッシュできる。それならこのユニットはトラッシュされない」を得る。"
             },
             {
@@ -24706,7 +24706,7 @@
               "nameDe": "Mari",
               "nameJp": "マリー",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Passive] When this unit would be trashed by an opponent's effect, you may choose 1 〈Mari〉 equipped to this unit and trash it. If you do, this unit is not trashed\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Passiv] Wenn diese Einheit durch einen gegnerischen Effekt getrasht würde, kannst du 1 an diese Einheit ausgerüstete 〈Mari〉 wählen und trashen. Tust du das, wird diese Einheit nicht getrasht“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Passiv] Wenn diese Einheit durch einen gegnerischen Effekt getrasht würde, kannst du 1 an diese Einheit ausgerüstete 〈Mari〉 wählen und trashen. Falls du das tust, wird diese Einheit nicht getrasht“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【パッシブ】このユニットが相手の効果でトラッシュされる時、このユニットが装備している〈マリー〉を1枚選びトラッシュできる。それならこのユニットはトラッシュされない」を得る。"
             },
             {
@@ -24731,7 +24731,7 @@
               "nameDe": "Yoshimi",
               "nameJp": "ヨシミ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Reveal the top 3 cards of your deck, choose 1 unit card among them and add it to your hand. Trash the rest\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte darunter und nimm sie auf deine Hand. Trashe den Rest“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte darunter und lege sie auf deine Hand. Trashe den Rest“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】自分のデッキの上からカードを3枚公開し、その中からユニットカードを1枚選び手札に加える。残りはすべてトラッシュする」を得る。"
             },
             {
@@ -24756,7 +24756,7 @@
               "nameDe": "Yoshimi",
               "nameJp": "ヨシミ",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Reveal the top 3 cards of your deck, choose 1 unit card among them and add it to your hand. Trash the rest\".",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte darunter und nimm sie auf deine Hand. Trashe den Rest“.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Decke die obersten 3 Karten deines Decks auf, wähle 1 Einheitenkarte darunter und lege sie auf deine Hand. Trashe den Rest“.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】自分のデッキの上からカードを3枚公開し、その中からユニットカードを1枚選び手札に加える。残りはすべてトラッシュする」を得る。"
             },
             {
@@ -24881,7 +24881,7 @@
               "nameDe": "Seia",
               "nameJp": "セイア",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 Item card from your hand and place it in your Damage Zone. If you do, trash the top 3 cards of your deck, then choose 1 card without Trigger from your Trash Zone and add it to your hand.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Item-Karte aus deiner Hand und lege sie in deine Schadenszone. Tust du das, trashe die obersten 3 Karten deines Decks, wähle dann 1 Karte ohne Trigger aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Item-Karte aus deiner Hand und lege sie in deine Schadenszone. Falls du das tust, trashe die obersten 3 Karten deines Decks, wähle dann 1 Karte ohne Trigger aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札からアイテムカードを1枚選びダメージゾーンに置く。それなら自分のデッキの上からカードを3枚トラッシュし、自分のトラッシュゾーンからトリガーを持たないカードを1枚選び手札に加える。"
             },
             {
@@ -24906,7 +24906,7 @@
               "nameDe": "Seia",
               "nameJp": "セイア",
               "descriptionEn": "[EX: 2] When your Attack Phase begins, if the total of the EX values activated during this Attack Phase is no higher than your Leader Level and the difference is 2 or more, you may activate this effect. Choose 1 Item card from your hand and place it in your Damage Zone. If you do, trash the top 3 cards of your deck, then choose 1 card without Trigger from your Trash Zone and add it to your hand.",
-              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Item-Karte aus deiner Hand und lege sie in deine Schadenszone. Tust du das, trashe die obersten 3 Karten deines Decks, wähle dann 1 Karte ohne Trigger aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "[EX: 2] Wenn deine Angriffsphase beginnt: Falls die Summe der in dieser Angriffsphase aktivierten EX-Werte höchstens deinem Anführer-Level entspricht und die Differenz 2 oder mehr beträgt, kannst du diesen Effekt aktivieren. Wähle 1 Item-Karte aus deiner Hand und lege sie in deine Schadenszone. Falls du das tust, trashe die obersten 3 Karten deines Decks, wähle dann 1 Karte ohne Trigger aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "【EX：2】自分のアタックフェイズが始まる時、このアタックフェイズ中に発動したEXの値の合計が自分のリーダーレベル以下で、その差が2以上なら、この効果を発動できる。自分の手札からアイテムカードを1枚選びダメージゾーンに置く。それなら自分のデッキの上からカードを3枚トラッシュし、自分のトラッシュゾーンからトリガーを持たないカードを1枚選び手札に加える。"
             },
             {
@@ -24931,7 +24931,7 @@
               "nameDe": "Ichika (Badeanzug)",
               "nameJp": "イチカ（水着）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Choose and activate 1 other Active: Attack effect this unit has\".\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》 or is an Item card, draw 1 card.",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle 1 anderen „Aktiv: Angriff“-Effekt dieser Einheit und aktiviere ihn“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle 1 anderen „Aktiv: Angriff“-Effekt dieser Einheit und aktiviere ihn“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このユニットが持つ他の「アクティブ：アタック」効果を1つ選び発動する」を得る。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つかアイテムカードなら、カードを1枚ドローする。"
             },
             {
@@ -24956,7 +24956,7 @@
               "nameDe": "Ichika (Badeanzug)",
               "nameJp": "イチカ（水着）",
               "descriptionEn": "[Connect] 《Striker》 Treat this card as an Item and equip it to one of your units with 《Striker》.\n[Support] The unit equipped with this Item gains \"[Active: Attack] Choose and activate 1 other Active: Attack effect this unit has\".\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》 or is an Item card, draw 1 card.",
-              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle 1 anderen „Aktiv: Angriff“-Effekt dieser Einheit und aktiviere ihn“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
+              "descriptionDe": "[Connect] 《Striker》 Behandle diese Karte als Item und rüste sie an eine deiner Einheiten mit 《Striker》 aus.\n[Support] Die mit diesem Item ausgerüstete Einheit erhält „[Aktiv: Angriff] Wähle 1 anderen „Aktiv: Angriff“-Effekt dieser Einheit und aktiviere ihn“.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
               "descriptionJp": "【コネクト】《ストライカー》このカードをアイテムとして扱い、《ストライカー》を持つ自分のユニットに装備する。\n【サポート】このアイテムを装備したユニットは「【アクティブ：アタック】このユニットが持つ他の「アクティブ：アタック」効果を1つ選び発動する」を得る。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つかアイテムカードなら、カードを1枚ドローする。"
             },
             {
@@ -25081,7 +25081,7 @@
               "nameDe": "Sakurako (Idol)",
               "nameJp": "サクラコ（アイドル）",
               "descriptionEn": "[Passive] During your turn, Power+1000 for each Item card in your Damage Zone.\n[Passive] During your turn, if 1 or more Item cards have left your Damage Zone, Hit+1.",
-              "descriptionDe": "[Passiv] Während deines Zuges Stärke+1000 für jede Item-Karte in deiner Schadenszone.\n[Passiv] Während deines Zuges: Falls 1 oder mehr Item-Karten deine Schadenszone verlassen haben, Hit+1.",
+              "descriptionDe": "[Passiv] Während deines Zuges Stärke+1000 für jede Item-Karte in deiner Schadenszone.\n[Passiv] Während deines Zuges: Falls 1 oder mehr Item-Karten deine Schadenszone verlassen haben, Treffer+1.",
               "descriptionJp": "【パッシブ】自分のターン中、自分のダメージゾーンのアイテムカード1枚につきパワー+1000。\n【パッシブ】自分のターン中、自分のダメージゾーンを離れたアイテムカードが1枚以上なら、ヒット+1。"
             },
             {
@@ -25106,7 +25106,7 @@
               "nameDe": "Sakurako (Idol)",
               "nameJp": "サクラコ（アイドル）",
               "descriptionEn": "[Passive] During your turn, Power+1000 for each Item card in your Damage Zone.\n[Passive] During your turn, if 1 or more Item cards have left your Damage Zone, Hit+1.",
-              "descriptionDe": "[Passiv] Während deines Zuges Stärke+1000 für jede Item-Karte in deiner Schadenszone.\n[Passiv] Während deines Zuges: Falls 1 oder mehr Item-Karten deine Schadenszone verlassen haben, Hit+1.",
+              "descriptionDe": "[Passiv] Während deines Zuges Stärke+1000 für jede Item-Karte in deiner Schadenszone.\n[Passiv] Während deines Zuges: Falls 1 oder mehr Item-Karten deine Schadenszone verlassen haben, Treffer+1.",
               "descriptionJp": "【パッシブ】自分のターン中、自分のダメージゾーンのアイテムカード1枚につきパワー+1000。\n【パッシブ】自分のターン中、自分のダメージゾーンを離れたアイテムカードが1枚以上なら、ヒット+1。"
             },
             {
@@ -25181,7 +25181,7 @@
               "nameDe": "Azusa",
               "nameJp": "アズサ",
               "descriptionEn": "[EX: 4] Until the end of this turn, gain [Attacker] Piercing [X: the number of items with 《Special》 equipped to this unit].\n[Active: Attack] If this unit has an item with 《Special》 equipped, Power+2000 and Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》 or is an Item card, draw 1 card.",
-              "descriptionDe": "[EX: 4] Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbohren [X: Anzahl der an diese Einheit ausgerüsteten Items mit 《Special》].\n[Aktiv: Angriff] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000 und Hit+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
+              "descriptionDe": "[EX: 4] Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbohren [X: Anzahl der an diese Einheit ausgerüsteten Items mit 《Special》].\n[Aktiv: Angriff] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000 und Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
               "descriptionJp": "【EX：4】このターンが終わるまで【アタッカー】貫通[X：このユニットが装備している《スペシャル》を持つアイテムの数]を得る。\n【アクティブ：アタック】このユニットが《スペシャル》を持つアイテムを装備しているなら、このターンが終わるまでパワー+2000、ヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つかアイテムカードなら、カードを1枚ドローする。"
             },
             {
@@ -25206,7 +25206,7 @@
               "nameDe": "Azusa",
               "nameJp": "アズサ",
               "descriptionEn": "[EX: 4] Until the end of this turn, gain [Attacker] Piercing [X: the number of items with 《Special》 equipped to this unit].\n[Active: Attack] If this unit has an item with 《Special》 equipped, Power+2000 and Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Reveal 1 card from the top of your deck and add it to your hand. If that card has 《Special》 or is an Item card, draw 1 card.",
-              "descriptionDe": "[EX: 4] Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbohren [X: Anzahl der an diese Einheit ausgerüsteten Items mit 《Special》].\n[Aktiv: Angriff] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000 und Hit+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und nimm sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
+              "descriptionDe": "[EX: 4] Erhalte bis zum Ende dieses Zuges [Angreifer] Durchbohren [X: Anzahl der an diese Einheit ausgerüsteten Items mit 《Special》].\n[Aktiv: Angriff] Falls diese Einheit ein Item mit 《Special》 ausgerüstet hat, Stärke+2000 und Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Decke 1 Karte von der Oberseite deines Decks auf und lege sie auf deine Hand. Falls diese Karte 《Special》 hat oder eine Item-Karte ist, ziehe 1 Karte.",
               "descriptionJp": "【EX：4】このターンが終わるまで【アタッカー】貫通[X：このユニットが装備している《スペシャル》を持つアイテムの数]を得る。\n【アクティブ：アタック】このユニットが《スペシャル》を持つアイテムを装備しているなら、このターンが終わるまでパワー+2000、ヒット+1。\n\n\nトリガー／このカードをトラッシュする。自分のデッキの上からカードを1枚公開して手札に加える。そのカードが《スペシャル》を持つかアイテムカードなら、カードを1枚ドローする。"
             },
             {
@@ -25231,7 +25231,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect from your Trash Zone, activate its Connect effect and equip it to this unit.\n[Active: Attack] Choose 1 card from your hand and trash it. If you do, choose 1 opposing unit on the field whose Cost is no higher than the total Cost of the items with 《Special》 this unit has equipped. That unit cannot block attacks until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Diese Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Die gewählte Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のトラッシュゾーンからコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n【アクティブ：アタック】自分の手札を1枚選びトラッシュする。それならコストがこのユニットが装備している《スペシャル》を持つアイテムのコストの合計以下の相手ユニットをフィールドから1枚選ぶ。そのユニットはこのターンが終わるまで攻撃を防御できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25256,7 +25256,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect from your Trash Zone, activate its Connect effect and equip it to this unit.\n[Active: Attack] Choose 1 card from your hand and trash it. If you do, choose 1 opposing unit on the field whose Cost is no higher than the total Cost of the items with 《Special》 this unit has equipped. That unit cannot block attacks until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Diese Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Die gewählte Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のトラッシュゾーンからコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n【アクティブ：アタック】自分の手札を1枚選びトラッシュする。それならコストがこのユニットが装備している《スペシャル》を持つアイテムのコストの合計以下の相手ユニットをフィールドから1枚選ぶ。そのユニットはこのターンが終わるまで攻撃を防御できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25281,7 +25281,7 @@
               "nameDe": "Mika (Badeanzug)",
               "nameJp": "ミカ（水着）",
               "descriptionEn": "[EX: 4] Choose 1 card with Connect from your Trash Zone, activate its Connect effect and equip it to this unit.\n[Active: Attack] Choose 1 card from your hand and trash it. If you do, choose 1 opposing unit on the field whose Cost is no higher than the total Cost of the items with 《Special》 this unit has equipped. That unit cannot block attacks until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Tust du das, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Diese Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 4] Wähle 1 Karte mit Connect aus deiner Trash-Zone, aktiviere ihren Connect-Effekt und rüste sie an diese Einheit aus.\n[Aktiv: Angriff] Wähle 1 Karte aus deiner Hand und trashe sie. Falls du das tust, wähle 1 gegnerische Einheit auf dem Feld, deren Kosten höchstens der Kostensumme der von dieser Einheit ausgerüsteten Items mit 《Special》 entsprechen. Die gewählte Einheit kann bis zum Ende dieses Zuges keine Angriffe blocken.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：4】自分のトラッシュゾーンからコネクトを持つカードを1枚選び、そのカードのコネクト効果を発動してこのユニットに装備する。\n【アクティブ：アタック】自分の手札を1枚選びトラッシュする。それならコストがこのユニットが装備している《スペシャル》を持つアイテムのコストの合計以下の相手ユニットをフィールドから1枚選ぶ。そのユニットはこのターンが終わるまで攻撃を防御できない。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25306,7 +25306,7 @@
               "nameDe": "Hasumi (Badeanzug)",
               "nameJp": "ハスミ（水着）",
               "descriptionEn": "[EX: 3] If you have 4 or more Item cards in your Damage Zone, choose 1 of them and equip it, ignoring Size. You cannot activate EX effects until the end of this turn.\n[Active: Attack] If this unit has equipped 1 or more Item cards by an effect this turn, trash all Item cards this unit has equipped. If this effect trashed 2 or more cards, deal 1 damage to the opponent.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：3】自分のダメージゾーンのアイテムカードが4枚以上なら、その中から1枚選びサイズを無視して装備する。自分はこのターンが終わるまでEX効果を発動できない。\n【アクティブ：アタック】このターン中、このユニットが効果で装備したアイテムカードが1枚以上なら、このユニットが装備しているアイテムカードをすべてトラッシュする。この効果でトラッシュしたカードが2枚以上なら、相手に1ダメージを与える。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25331,7 +25331,7 @@
               "nameDe": "Hasumi (Badeanzug)",
               "nameJp": "ハスミ（水着）",
               "descriptionEn": "[EX: 3] If you have 4 or more Item cards in your Damage Zone, choose 1 of them and equip it, ignoring Size. You cannot activate EX effects until the end of this turn.\n[Active: Attack] If this unit has equipped 1 or more Item cards by an effect this turn, trash all Item cards this unit has equipped. If this effect trashed 2 or more cards, deal 1 damage to the opponent.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：3】自分のダメージゾーンのアイテムカードが4枚以上なら、その中から1枚選びサイズを無視して装備する。自分はこのターンが終わるまでEX効果を発動できない。\n【アクティブ：アタック】このターン中、このユニットが効果で装備したアイテムカードが1枚以上なら、このユニットが装備しているアイテムカードをすべてトラッシュする。この効果でトラッシュしたカードが2枚以上なら、相手に1ダメージを与える。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25456,7 +25456,7 @@
               "nameDe": "Mittsommer-Aufrichtigkeit",
               "nameJp": "真夏の誠実さ",
               "descriptionEn": "Choose 1 of your units on the field equipped with an item with 《Special》 and trash it. If you do, draw cards equal to the number of items that unit had equipped.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein Item mit 《Special》 ausgerüstet hat, und trashe sie. Tust du das, ziehe so viele Karten, wie diese Einheit Items ausgerüstet hatte.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein Item mit 《Special》 ausgerüstet hat, und trashe sie. Falls du das tust, ziehe so viele Karten, wie diese Einheit Items ausgerüstet hatte.",
               "descriptionJp": "フィールドにいる《スペシャル》を持つアイテムを装備した自分のユニットを1枚選びトラッシュする。それならそのユニットが装備していたアイテムの数だけカードをドローする。"
             },
             {
@@ -25481,7 +25481,7 @@
               "nameDe": "Mittsommer-Aufrichtigkeit",
               "nameJp": "真夏の誠実さ",
               "descriptionEn": "Choose 1 of your units on the field equipped with an item with 《Special》 and trash it. If you do, draw cards equal to the number of items that unit had equipped.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein Item mit 《Special》 ausgerüstet hat, und trashe sie. Tust du das, ziehe so viele Karten, wie diese Einheit Items ausgerüstet hatte.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, die ein Item mit 《Special》 ausgerüstet hat, und trashe sie. Falls du das tust, ziehe so viele Karten, wie diese Einheit Items ausgerüstet hatte.",
               "descriptionJp": "フィールドにいる《スペシャル》を持つアイテムを装備した自分のユニットを1枚選びトラッシュする。それならそのユニットが装備していたアイテムの数だけカードをドローする。"
             },
             {

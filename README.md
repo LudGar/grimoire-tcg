@@ -20,6 +20,7 @@ Designed for collectors who want full control over their game definitions, expan
 - **Import / Export** — Export your collection progress as JSON, or import it on another device. Expansion card lists can also be exported/imported independently.
 - **Image Hosting** — Point expansions to a custom image base URL (e.g., GitHub Pages) with automatic fallback to original sources. Includes a Python helper script to batch-download card art.
 - **eBay Prices & Collection Value** — Card tiles and the detail view show the median asking price of active eBay listings for every printing; the stats bar shows what your copies of the current expansion are worth, and Home shows your total collection value, value per expansion and a value-over-time chart. See [eBay Prices](#ebay-prices).
+- **Add to Home Screen** — On a phone, use the browser's *Add to Home screen* to open Grimoire from its own icon, without the browser bars. It still needs a connection.
 - **Static-First** — Runs entirely in the browser with `localStorage` persistence. Optionally backed by a lightweight Python server (`server.py` + SQLite) for local development.
 
 ---

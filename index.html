@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grimoire — Collector</title>
+<!-- add to home screen: opens from its own icon, without the browser bars -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="app-icons/icon-192.png">
+<link rel="apple-touch-icon" href="app-icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Grimoire">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <script src="./support.js"></script>
 <script src="./grimoire-sync.js"></script>
 </head>
@@ -1474,6 +1483,8 @@ class Component extends DCLogic {
     const th=Component.THEMES[id]||Component.THEMES.ledger;
     const rs=document.documentElement.style;
     Object.keys(th.vars).forEach(k=>rs.setProperty(k,th.vars[k]));
+    // the phone's status bar follows the theme
+    const bar=document.querySelector('meta[name="theme-color"]'); if(bar) bar.content=th.vars['--bg'];
   }
   setTheme(id){
     this.setState({theme:id});
