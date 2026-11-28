@@ -7621,7 +7621,7 @@
               "nameDe": "Leviathan",
               "nameJp": "リヴァイアサン",
               "descriptionEn": "This unit cannot be equipped with items by any method other than its own effect, and cannot be equipped with 2 or more items of the same name.\n You may choose up to 2 Item cards from your Trash Zone and equip them, ignoring Size. All items equipped to this unit have their Cost become 0 until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Diese Einheit kann nicht durch andere Mittel als ihren eigenen Effekt mit Items ausgerüstet werden, und kann nicht mit 2 oder mehr Items desselben Namens ausgerüstet werden.\n Du kannst bis zu 2 Item-Karten aus deiner Trash-Zone wählen und ignorierend der Größe ausrüsten. Alle an dieser Einheit ausgerüsteten Items erhalten Kosten 0 bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Diese Einheit kann nicht durch andere Mittel als ihren eigenen Effekt mit Items ausgerüstet werden, und kann nicht mit 2 oder mehr Items desselben Namens ausgerüstet werden.\n Du kannst bis zu 2 Item-Karten aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe ausrüsten. Alle an dieser Einheit ausgerüsteten Items erhalten Kosten 0 bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "このユニットは自分の効果以外の方法でアイテムを装備できず、名前が同じアイテムを2枚以上装備できない。\n 自分のトラッシュゾーンからアイテムカードを2枚まで選び、サイズを無視して装備できる。このユニットが装備しているすべてのアイテムは、このターンが終わるまで0コストになる。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -7646,7 +7646,7 @@
               "nameDe": "Leviathan",
               "nameJp": "リヴァイアサン",
               "descriptionEn": "This unit cannot be equipped with items by any method other than its own effect, and cannot be equipped with 2 or more items of the same name.\n You may choose up to 2 Item cards from your Trash Zone and equip them, ignoring Size. All items equipped to this unit have their Cost become 0 until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Diese Einheit kann nicht durch andere Mittel als ihren eigenen Effekt mit Items ausgerüstet werden, und kann nicht mit 2 oder mehr Items desselben Namens ausgerüstet werden.\n Du kannst bis zu 2 Item-Karten aus deiner Trash-Zone wählen und ignorierend der Größe ausrüsten. Alle an dieser Einheit ausgerüsteten Items erhalten Kosten 0 bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Diese Einheit kann nicht durch andere Mittel als ihren eigenen Effekt mit Items ausgerüstet werden, und kann nicht mit 2 oder mehr Items desselben Namens ausgerüstet werden.\n Du kannst bis zu 2 Item-Karten aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe ausrüsten. Alle an dieser Einheit ausgerüsteten Items erhalten Kosten 0 bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "このユニットは自分の効果以外の方法でアイテムを装備できず、名前が同じアイテムを2枚以上装備できない。\n 自分のトラッシュゾーンからアイテムカードを2枚まで選び、サイズを無視して装備できる。このユニットが装備しているすべてのアイテムは、このターンが終わるまで0コストになる。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -10421,7 +10421,7 @@
               "nameDe": "Teufelsantrieb",
               "nameJp": "デビルドライブ",
               "descriptionEn": "If none of your Unit Zones have a unit, choose 3 unit cards from your Trash Zone with 《Homunculus》and different card names. Then deploy all chosen cards to empty Unit Zones of yours, ignoring Size. All units deployed by this effect are trashed at the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Homunculus》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Falls keine deiner Einheitenzonen eine Einheit hat, wähle 3 Einheitenkarten aus deiner Trash-Zone mit 《Homunkulus》und unterschiedlichen Kartennamen. Platziere dann alle gewählten Karten ignorierend der Größe in leere Einheitenzonen von dir. Alle durch diesen Effekt platzierten Einheiten werden am Ende dieses Zuges getrasht.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Falls keine deiner Einheitenzonen eine Einheit hat, wähle 3 Einheitenkarten aus deiner Trash-Zone mit 《Homunkulus》und unterschiedlichen Kartennamen. Platziere dann alle gewählten Karten ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Alle durch diesen Effekt platzierten Einheiten werden am Ende dieses Zuges getrasht.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のすべてのユニットゾーンにユニットがいないなら、自分のトラッシュゾーンから《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選ぶ。そうしたら、空いている自分のユニットゾーンにサイズを無視して選んだカードをすべて配置する。この効果で配置したすべてのユニットは、このターンが終わる時にトラッシュされる。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つユニットカードを1枚選び手札に加える。"
             },
             {
@@ -10446,7 +10446,7 @@
               "nameDe": "Teufelsantrieb",
               "nameJp": "デビルドライブ",
               "descriptionEn": "If none of your Unit Zones have a unit, choose 3 unit cards from your Trash Zone with 《Homunculus》and different card names. Then deploy all chosen cards to empty Unit Zones of yours, ignoring Size. All units deployed by this effect are trashed at the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Homunculus》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Falls keine deiner Einheitenzonen eine Einheit hat, wähle 3 Einheitenkarten aus deiner Trash-Zone mit 《Homunkulus》und unterschiedlichen Kartennamen. Platziere dann alle gewählten Karten ignorierend der Größe in leere Einheitenzonen von dir. Alle durch diesen Effekt platzierten Einheiten werden am Ende dieses Zuges getrasht.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Falls keine deiner Einheitenzonen eine Einheit hat, wähle 3 Einheitenkarten aus deiner Trash-Zone mit 《Homunkulus》und unterschiedlichen Kartennamen. Platziere dann alle gewählten Karten ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Alle durch diesen Effekt platzierten Einheiten werden am Ende dieses Zuges getrasht.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のすべてのユニットゾーンにユニットがいないなら、自分のトラッシュゾーンから《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選ぶ。そうしたら、空いている自分のユニットゾーンにサイズを無視して選んだカードをすべて配置する。この効果で配置したすべてのユニットは、このターンが終わる時にトラッシュされる。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つユニットカードを1枚選び手札に加える。"
             },
             {
@@ -11346,7 +11346,7 @@
               "nameDe": "Fröhliches Fest",
               "nameJp": "楽しい祭り",
               "descriptionEn": "Choose 1 of your units on the field and put it on the bottom of the owner's deck. Then choose 1 unit card from your hand with Cost equal to or less than that unit's Cost+3, and deploy it to the Unit Zone that unit was in, ignoring Size.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Wähle dann 1 Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als Kosten dieser Einheit+3, und platziere sie ignorierend der Größe in die Einheitenzone, in der sich diese Einheit befand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Wähle dann 1 Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als Kosten dieser Einheit+3, und platziere sie ohne Rücksicht auf die Größe in die Einheitenzone, in der sich diese Einheit befand.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主のデッキの一番下に置く。それなら自分の手札からそのユニットのコスト+3以下のユニットカードを1枚選び、そのユニットがいたユニットゾーンにサイズを無視して配置する。"
             },
             {
@@ -11371,7 +11371,7 @@
               "nameDe": "Feuerwerk",
               "nameJp": "花火",
               "descriptionEn": "Choose 1 of your units on the field and put it on the bottom of the owner's deck. Reveal 3 cards from the top of your deck, choose 1 unit card among them and deploy it to an empty Unit Zone of yours, ignoring Size. If that unit's Cost is equal to or less than your Leader Level, this Skill's Cost becomes 0 until the end of this turn. Trash the rest.\n\n\nTrigger / You may trash this card. If not, your Leader Level+1.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Decke 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, werden die Kosten dieser Fähigkeit bis zum Ende dieses Zuges 0. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Decke 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, werden die Kosten dieser Fähigkeit bis zum Ende dieses Zuges 0. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主のデッキの一番下に置く。自分のデッキの一番上からカードを3枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットのコストが自分のリーダーレベル以下なら、このスキルはこのターンが終わるまでコスト0になる。残りはすべてトラッシュする。\n\n\nトリガー / このカードをトラッシュすることができる。そうしないなら自分のリーダーレベル+1。"
             },
             {
@@ -11396,7 +11396,7 @@
               "nameDe": "Feuerwerk",
               "nameJp": "花火",
               "descriptionEn": "Choose 1 of your units on the field and put it on the bottom of the owner's deck. Reveal 3 cards from the top of your deck, choose 1 unit card among them and deploy it to an empty Unit Zone of yours, ignoring Size. If that unit's Cost is equal to or less than your Leader Level, this Skill's Cost becomes 0 until the end of this turn. Trash the rest.\n\n\nTrigger / You may trash this card. If not, your Leader Level+1.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Decke 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, werden die Kosten dieser Fähigkeit bis zum Ende dieses Zuges 0. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und lege sie unter das Deck des Besitzers. Decke 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, werden die Kosten dieser Fähigkeit bis zum Ende dieses Zuges 0. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主のデッキの一番下に置く。自分のデッキの一番上からカードを3枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットのコストが自分のリーダーレベル以下なら、このスキルはこのターンが終わるまでコスト0になる。残りはすべてトラッシュする。\n\n\nトリガー / このカードをトラッシュすることができる。そうしないなら自分のリーダーレベル+1。"
             },
             {
@@ -11646,7 +11646,7 @@
               "nameDe": "Pokerface-Bunny Abigail",
               "nameJp": "ポーカーフェイスバニー・アビゲイル",
               "descriptionEn": "If your field has a card other than Storm, Power+2000.\n If your field has a card other than Storm, choose 1 unit card without [Trigger] and Cost 2 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Sturm hat, Stärke+2000.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Sturm hat, Stärke+2000.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のフィールドに嵐以外のカードがあるならパワー+2000。\n 自分のフィールドに嵐以外のカードがあるなら、自分のトラッシュゾーンから【トリガー】を持たず2コスト以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。"
             },
             {
@@ -11696,7 +11696,7 @@
               "nameDe": "Perfekter-Schuss-Bunny Leo",
               "nameJp": "パーフェクトショットバニー・リオ",
               "descriptionEn": "You may choose 1 unit card from your Trash Zone with [Exit] and without [Trigger], choose 1 of its effects with [Exit], and activate it. If you do, put that card on the bottom of your deck.\n If your field has a card other than Storm, choose 1 unit card without [Trigger] and Cost 2 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit [Exit] und ohne [Trigger] wählen, einen ihrer Effekte mit [Exit] wählen und aktivieren. Falls du das tust, lege diese Karte unter dein Deck.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit [Exit] und ohne [Trigger] wählen, einen ihrer Effekte mit [Exit] wählen und aktivieren. Falls du das tust, lege diese Karte unter dein Deck.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のトラッシュゾーンから【エグジット】を持ち、【トリガー】を持たないユニットカードを1枚選び、そのカードが持つ【エグジット】効果を1つ選び発動できる。そうすればそのカードをデッキの一番下に置く。\n 自分のフィールドに嵐以外のカードがあるなら、自分のトラッシュゾーンから【トリガー】を持たず2コスト以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。"
             },
             {
@@ -11721,7 +11721,7 @@
               "nameDe": "Perfekter-Schuss-Bunny Leo",
               "nameJp": "パーフェクトショットバニー・リオ",
               "descriptionEn": "You may choose 1 unit card from your Trash Zone with [Exit] and without [Trigger], choose 1 of its effects with [Exit], and activate it. If you do, put that card on the bottom of your deck.\n If your field has a card other than Storm, choose 1 unit card without [Trigger] and Cost 2 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit [Exit] und ohne [Trigger] wählen, einen ihrer Effekte mit [Exit] wählen und aktivieren. Falls du das tust, lege diese Karte unter dein Deck.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit [Exit] und ohne [Trigger] wählen, einen ihrer Effekte mit [Exit] wählen und aktivieren. Falls du das tust, lege diese Karte unter dein Deck.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のトラッシュゾーンから【エグジット】を持ち、【トリガー】を持たないユニットカードを1枚選び、そのカードが持つ【エグジット】効果を1つ選び発動できる。そうすればそのカードをデッキの一番下に置く。\n 自分のフィールドに嵐以外のカードがあるなら、自分のトラッシュゾーンから【トリガー】を持たず2コスト以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。"
             },
             {
@@ -12446,7 +12446,7 @@
               "nameDe": "Offiziersanwärterin Aya",
               "nameJp": "士官候補生 アヤ",
               "descriptionEn": "Base Side\n You must put Lightning cards in your deck. All cards other than Lightning must share the same attribute.\n If your Leader Level is 5 or higher, flip this card. If your field has a card other than Lightning, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then you may choose 1 Item card with a different card name than the card trashed by this effect from your Trash Zone, and equip it to a unit of yours on the field, ignoring Size.",
-              "descriptionDe": "Grundseite\n Du musst Blitz-Karten in dein Deck legen. Alle Karten außer Blitz müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Blitz hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann kannst du 1 Item-Karte mit einem anderen Kartennamen als die durch diesen Effekt getrashte Karte aus deiner Trash-Zone wählen und ignorierend der Größe an eine deiner Einheiten auf dem Feld ausrüsten.",
+              "descriptionDe": "Grundseite\n Du musst Blitz-Karten in dein Deck legen. Alle Karten außer Blitz müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Blitz hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann kannst du 1 Item-Karte mit einem anderen Kartennamen als die durch diesen Effekt getrashte Karte aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe an eine deiner Einheiten auf dem Feld ausrüsten.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードを入れなければならない。雷以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが5以上なら、このカードを反転する。自分のフィールドに雷以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のトラッシュゾーンからこの効果でトラッシュしたカードとカード名が異なるアイテムカードを1枚選び、フィールドにいる自分のユニットにサイズを無視して装備できる。"
             },
             {
@@ -12471,7 +12471,7 @@
               "nameDe": "Offiziersanwärterin Aya",
               "nameJp": "士官候補生 アヤ",
               "descriptionEn": "Base Side\n You must put Lightning cards in your deck. All cards other than Lightning must share the same attribute.\n If your Leader Level is 5 or higher, flip this card. If your field has a card other than Lightning, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then you may choose 1 Item card with a different card name than the card trashed by this effect from your Trash Zone, and equip it to a unit of yours on the field, ignoring Size.",
-              "descriptionDe": "Grundseite\n Du musst Blitz-Karten in dein Deck legen. Alle Karten außer Blitz müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Blitz hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann kannst du 1 Item-Karte mit einem anderen Kartennamen als die durch diesen Effekt getrashte Karte aus deiner Trash-Zone wählen und ignorierend der Größe an eine deiner Einheiten auf dem Feld ausrüsten.",
+              "descriptionDe": "Grundseite\n Du musst Blitz-Karten in dein Deck legen. Alle Karten außer Blitz müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Blitz hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann kannst du 1 Item-Karte mit einem anderen Kartennamen als die durch diesen Effekt getrashte Karte aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe an eine deiner Einheiten auf dem Feld ausrüsten.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードを入れなければならない。雷以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが5以上なら、このカードを反転する。自分のフィールドに雷以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のトラッシュゾーンからこの効果でトラッシュしたカードとカード名が異なるアイテムカードを1枚選び、フィールドにいる自分のユニットにサイズを無視して装備できる。"
             },
             {
@@ -12921,7 +12921,7 @@
               "nameDe": "Geheimagentin",
               "nameJp": "諜報員",
               "descriptionEn": "Choose 1 Item card from your Trash Zone and equip it to a unit of yours on the field, ignoring Size. If your field has a card other than Lightning, trash this card.",
-              "descriptionDe": "Wähle 1 Item-Karte aus deiner Trash-Zone und rüste sie ignorierend der Größe an einer deiner Einheiten auf dem Feld aus. Falls dein Feld eine Karte außer Blitz hat, trashe diese Karte.",
+              "descriptionDe": "Wähle 1 Item-Karte aus deiner Trash-Zone und rüste sie ohne Rücksicht auf die Größe an einer deiner Einheiten auf dem Feld aus. Falls dein Feld eine Karte außer Blitz hat, trashe diese Karte.",
               "descriptionJp": "自分のトラッシュゾーンからアイテムカードを1枚選び、フィールドにいる自分ユニットにサイズを無視して装着する。自分のフィールドに雷以外のカードがあるなら、このカードをトラッシュする。"
             },
             {
@@ -16146,7 +16146,7 @@
               "nameDe": "Ältester Ureinwohner",
               "nameJp": "エルダーネイティブ",
               "descriptionEn": "If this unit was trashed by an effect of a unit of yours, that unit's Hit+1. Then you may choose 1 unit card from your hand with Cost 4 or less and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 4 oder weniger wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.",
+              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 4 oder weniger wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.",
               "descriptionJp": "自分ユニットの効果でトラッシュされたなら、このユニットをトラッシュしたユニットのヒット+1。そうしたら、自分の手札からコスト4以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。"
             },
             {
@@ -16271,7 +16271,7 @@
               "nameDe": "Abaddon",
               "nameJp": "アバドン",
               "descriptionEn": "If this unit was trashed by an effect of a unit of yours, that unit's Hit+1. Then you may choose 1 unit card from your hand with Cost 5 or less and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 5 oder weniger wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.",
+              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 5 oder weniger wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.",
               "descriptionJp": "自分ユニットの効果でトラッシュされたなら、このユニットをトラッシュしたユニットのヒット+1。そうしたら、自分の手札からコスト5以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。"
             },
             {
@@ -16396,7 +16396,7 @@
               "nameDe": "Unbekannter Ureinwohner",
               "nameJp": "正体不明のネイティブ",
               "descriptionEn": "If this unit was trashed by an effect of a unit of yours, that unit's Hit+1. Then you may choose 1 unit card from your hand with Cost 6 or less and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 6 oder weniger wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.",
+              "descriptionDe": "Falls diese Einheit durch den Effekt einer deiner Einheiten getrasht wurde, Treffer+1 für diese Einheit. Dann kannst du 1 Einheitenkarte aus deiner Hand mit Kosten 6 oder weniger wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.",
               "descriptionJp": "自分ユニットの効果でトラッシュされたなら、このユニットをトラッシュしたユニットのヒット+1。そうしたら、自分の手札からコスト6以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。"
             },
             {
@@ -16921,7 +16921,7 @@
               "nameDe": "Raven - Purpurfeder",
               "nameJp": "レイヴン-赤羽",
               "descriptionEn": "Choose 1 unit of yours in an adjacent lane, trash it, and move to the Unit Zone it was in. Based on that unit's Hit, choose all of the effects below.\n・1 or more: Draw 1 card. Your Size+3 until the end of this turn.\n・2 or more: Choose 1 unit card other than 〈Raven - Crimson Feather〉from your Trash Zone with Cost lower than the unit trashed by this effect, and deploy it to an empty Unit Zone of yours, ignoring Size.\n・3 or more: Choose 1 opposing unit on the field and trash it.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war. Basierend auf dem Treffer dieser Einheit, wähle alle folgenden Effekte.\n・1 oder mehr: Ziehe 1 Karte. Deine Größe+3 bis zum Ende dieses Zuges.\n・2 oder mehr: Wähle 1 andere Einheitenkarte als 〈Raven - Purpurfeder〉aus deiner Trash-Zone mit niedrigeren Kosten als die durch diesen Effekt getrashte Einheit, und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.\n・3 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war. Basierend auf dem Treffer dieser Einheit, wähle alle folgenden Effekte.\n・1 oder mehr: Ziehe 1 Karte. Deine Größe+3 bis zum Ende dieses Zuges.\n・2 oder mehr: Wähle 1 andere Einheitenkarte als 〈Raven - Purpurfeder〉aus deiner Trash-Zone mit niedrigeren Kosten als die durch diesen Effekt getrashte Einheit, und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.\n・3 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "隣接するレーンにいる自分ユニットを1枚選びトラッシュし、そのユニットがいたユニットゾーンへ移動する。そのユニットのヒットに応じて、以下の効果をすべて選ぶ。\n・1以上:カードを1枚ドローする。このターン終了時まで自分のサイズ+3。\n・2以上:自分のトラッシュゾーンからこの効果でトラッシュしたユニットよりコストが低い〈レイヴン-赤羽〉以外のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。\n・3以上:フィールドにいる相手ユニットを1枚選びトラッシュする。\n\n\nトリガー/このカードを自分の手札に加える。"
             },
             {
@@ -16946,7 +16946,7 @@
               "nameDe": "Raven - Purpurfeder",
               "nameJp": "レイヴン-赤羽",
               "descriptionEn": "Choose 1 unit of yours in an adjacent lane, trash it, and move to the Unit Zone it was in. Based on that unit's Hit, choose all of the effects below.\n・1 or more: Draw 1 card. Your Size+3 until the end of this turn.\n・2 or more: Choose 1 unit card other than 〈Raven - Crimson Feather〉from your Trash Zone with Cost lower than the unit trashed by this effect, and deploy it to an empty Unit Zone of yours, ignoring Size.\n・3 or more: Choose 1 opposing unit on the field and trash it.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war. Basierend auf dem Treffer dieser Einheit, wähle alle folgenden Effekte.\n・1 oder mehr: Ziehe 1 Karte. Deine Größe+3 bis zum Ende dieses Zuges.\n・2 oder mehr: Wähle 1 andere Einheitenkarte als 〈Raven - Purpurfeder〉aus deiner Trash-Zone mit niedrigeren Kosten als die durch diesen Effekt getrashte Einheit, und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.\n・3 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war. Basierend auf dem Treffer dieser Einheit, wähle alle folgenden Effekte.\n・1 oder mehr: Ziehe 1 Karte. Deine Größe+3 bis zum Ende dieses Zuges.\n・2 oder mehr: Wähle 1 andere Einheitenkarte als 〈Raven - Purpurfeder〉aus deiner Trash-Zone mit niedrigeren Kosten als die durch diesen Effekt getrashte Einheit, und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.\n・3 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "隣接するレーンにいる自分ユニットを1枚選びトラッシュし、そのユニットがいたユニットゾーンへ移動する。そのユニットのヒットに応じて、以下の効果をすべて選ぶ。\n・1以上:カードを1枚ドローする。このターン終了時まで自分のサイズ+3。\n・2以上:自分のトラッシュゾーンからこの効果でトラッシュしたユニットよりコストが低い〈レイヴン-赤羽〉以外のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。\n・3以上:フィールドにいる相手ユニットを1枚選びトラッシュする。\n\n\nトリガー/このカードを自分の手札に加える。"
             },
             {
@@ -17446,7 +17446,7 @@
               "nameDe": "Eve - Neurolink-Anzug",
               "nameJp": "イヴ-ニューロリンクスーツ",
               "descriptionEn": "This card's card name is also treated as 〈Eve〉.\n If the Encountering Unit has Cost 2 or more, draw 1 card.\n 〈Eve〉If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
-              "descriptionDe": "Der Kartenname dieser Karte wird auch als 〈Eve〉behandelt.\n Falls die begegnende Einheit Kosten 2 oder mehr hat, ziehe 1 Karte.\n 〈Eve〉Wenn diese Einheit von 〈Eve〉aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Du kannst diese Karte ignorierend der Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
+              "descriptionDe": "Der Kartenname dieser Karte wird auch als 〈Eve〉behandelt.\n Falls die begegnende Einheit Kosten 2 oder mehr hat, ziehe 1 Karte.\n 〈Eve〉Wenn diese Einheit von 〈Eve〉aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
               "descriptionJp": "このカードのカード名は〈イブ〉としても扱う。\n 対面ユニットがコスト2以上なら、カードを1枚ドローする。\n 〈イブ〉このユニットが〈イブ〉からアップグレードされたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。\n\n\nトリガー/空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにある〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。"
             },
             {
@@ -17546,7 +17546,7 @@
               "nameDe": "Lily - Kybernetische Fesselung",
               "nameJp": "リリィ-サイバネティックボンディジ",
               "descriptionEn": "If in the Side Unit Zone, you may choose 5 cards without [Trigger] from your Trash Zone and put them on the bottom of your deck in any order. If you do, choose 1 〈Eve〉from your Trash Zone and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size and Cost.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte auf.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte auf.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のトラッシュゾーンから【トリガー】を持たないカードを5枚選び、デッキの一番下に好きな順序で置ける。そうしたら、自分のトラッシュゾーンから〈イブ〉を1枚選び、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してそのカードにアップグレードする。"
             },
             {
@@ -17571,7 +17571,7 @@
               "nameDe": "Lily",
               "nameJp": "リリィ",
               "descriptionEn": "If in the Side Unit Zone, when 〈Eve〉on your field is trashed, you may trash this unit. If you do, choose 1 〈Eve〉from your hand and deploy it to an empty Unit Zone of yours, ignoring Size. That unit is treated as having been upgraded from 〈Eve〉.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉がトラッシュされたら、このユニットをトラッシュできる。そうしたら、自分の手札から〈イブ〉を1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは〈イブ〉からアップグレードされたものとして扱う。"
             },
             {
@@ -17596,7 +17596,7 @@
               "nameDe": "Eve",
               "nameJp": "イヴ",
               "descriptionEn": "〈Eve〉 If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand. You may choose 1 Unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Position: Side], and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉 in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
-              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ignorierend der Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ignorierend der Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
+              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
               "descriptionJp": "〈イブ〉このユニットが〈イブ〉からアップグレードされていたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。自分のトラッシュゾーンからコストが自分のリーダーレベル以下で【ポジション：サイド】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。\n\n\nトリガー／空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。"
             },
             {
@@ -18246,7 +18246,7 @@
               "nameDe": "Konterkette",
               "nameJp": "カウンターチェイン",
               "descriptionEn": "You cannot activate 〈Counter Chain〉until the end of this turn. Choose 1 〈Eve〉from your hand with Cost equal to or less than your Leader Level, and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size.",
-              "descriptionDe": "Du kannst bis zum Ende dieses Zuges 〈Konterkette〉nicht aktivieren. Wähle 1 〈Eve〉aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level, und werte eine 〈Eve〉in deiner Einheitenzone ignorierend der Größe zu dieser Karte auf.",
+              "descriptionDe": "Du kannst bis zum Ende dieses Zuges 〈Konterkette〉nicht aktivieren. Wähle 1 〈Eve〉aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level, und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf die Größe zu dieser Karte auf.",
               "descriptionJp": "自分はこのターン終了時まで〈カウンターチェイン〉を発動できない。自分の手札からコストが自分のリーダーレベル以下の〈イブ〉を1枚選び、自分のユニットゾーンにある〈イブ〉をサイズを無視してそのカードにアップグレードする。"
             },
             {
@@ -18871,7 +18871,7 @@
               "nameDe": "Rapi: Rotkäppchen - Strahlendes Licht",
               "nameJp": "ラピ:レッドフード-シャインライト",
               "descriptionEn": "Berserker (this unit must attack if able).\n Choose 1 card with Cost 2 or less from your hand and trash it. Then choose 1 of your other units on the field with Hit 1 and Berserker. If there is an Encountering Unit, attack with the chosen unit.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Wähle 1 Karte mit Kosten 2 oder weniger aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit Hit 1 und Berserker. Falls es eine begegnende Einheit gibt, greife mit der gewählten Einheit an.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Wähle 1 Karte mit Kosten 2 oder weniger aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit Treffer 1 und Berserker. Falls es eine begegnende Einheit gibt, greife mit der gewählten Einheit an.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。\n 自分の手札から2コスト以下のカードを1枚選びトラッシュする。それならフィールドにいるヒットが1で狂戦士を持つ他の自分のユニットを1枚選ぶ。対面ユニットがいるなら、選んだユニットで攻撃する。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -18896,7 +18896,7 @@
               "nameDe": "Rapi: Rotkäppchen - Strahlendes Licht",
               "nameJp": "ラピ:レッドフード-シャインライト",
               "descriptionEn": "Berserker (this unit must attack if able).\n Choose 1 card with Cost 2 or less from your hand and trash it. Then choose 1 of your other units on the field with Hit 1 and Berserker. If there is an Encountering Unit, attack with the chosen unit.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Wähle 1 Karte mit Kosten 2 oder weniger aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit Hit 1 und Berserker. Falls es eine begegnende Einheit gibt, greife mit der gewählten Einheit an.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Wähle 1 Karte mit Kosten 2 oder weniger aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit Treffer 1 und Berserker. Falls es eine begegnende Einheit gibt, greife mit der gewählten Einheit an.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。\n 自分の手札から2コスト以下のカードを1枚選びトラッシュする。それならフィールドにいるヒットが1で狂戦士を持つ他の自分のユニットを1枚選ぶ。対面ユニットがいるなら、選んだユニットで攻撃する。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -18946,7 +18946,7 @@
               "nameDe": "Neon: Visionsauge",
               "nameJp": "ネオン:ビジョンアイ",
               "descriptionEn": "Berserker (this unit must attack if able).\n Whenever one of your units on the field with Berserker attacks, Power+2000 until the end of this turn.\n If your units with Berserker have attacked 4 or more times this turn, Hit+1.",
-              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Jedes Mal, wenn eine deiner Einheiten auf dem Feld mit Berserker angreift, Stärke+2000 bis zum Ende dieses Zuges.\n Falls deine Einheiten mit Berserker in diesem Zug 4-mal oder öfter angegriffen haben, Hit+1.",
+              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).\n Jedes Mal, wenn eine deiner Einheiten auf dem Feld mit Berserker angreift, Stärke+2000 bis zum Ende dieses Zuges.\n Falls deine Einheiten mit Berserker in diesem Zug 4-mal oder öfter angegriffen haben, Treffer+1.",
               "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。\n フィールドにいる狂戦士を持つ自分のユニットが攻撃するたび、このターンが終わるまでパワー+2000。\n このターン中に狂戦士を持つ自分のユニットが攻撃した回数が4回以上なら、ヒット+1。"
             },
             {
@@ -19221,7 +19221,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Base Side\n You may only put Earth cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Level Link].\n\nAwakened Side\n You cannot deploy units with [Level Link].\n Choose 1 of your units on the field with Hit 1 or less and return it to its owner's hand. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.",
-              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Hit 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Treffer 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【レベルリンク】を持つユニットを配置できない。\n\n覚醒面\n 自分は【レベルリンク】を持つユニットを配置できない。\n フィールドにいるヒットが1以下の自分のユニットを1枚選び、持ち主の手札に戻す。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -19246,7 +19246,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Base Side\n You may only put Earth cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Level Link].\n\nAwakened Side\n You cannot deploy units with [Level Link].\n Choose 1 of your units on the field with Hit 1 or less and return it to its owner's hand. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.",
-              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Hit 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Treffer 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【レベルリンク】を持つユニットを配置できない。\n\n覚醒面\n 自分は【レベルリンク】を持つユニットを配置できない。\n フィールドにいるヒットが1以下の自分のユニットを1枚選び、持ち主の手札に戻す。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -19271,7 +19271,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Base Side\n You may only put Earth cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Level Link].\n\nAwakened Side\n You cannot deploy units with [Level Link].\n Choose 1 of your units on the field with Hit 1 or less and return it to its owner's hand. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.",
-              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Hit 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Treffer 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【レベルリンク】を持つユニットを配置できない。\n\n覚醒面\n 自分は【レベルリンク】を持つユニットを配置できない。\n フィールドにいるヒットが1以下の自分のユニットを1枚選び、持ち主の手札に戻す。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -19296,7 +19296,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Base Side\n You may only put Earth cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Level Link].\n\nAwakened Side\n You cannot deploy units with [Level Link].\n Choose 1 of your units on the field with Hit 1 or less and return it to its owner's hand. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.",
-              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Hit 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Grundseite\n Du darfst nur Erde-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Level-Link] platzieren.\n Wähle 1 deiner Einheiten auf dem Feld mit Treffer 1 oder weniger und gib sie auf die Hand des Besitzers zurück. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【レベルリンク】を持つユニットを配置できない。\n\n覚醒面\n 自分は【レベルリンク】を持つユニットを配置できない。\n フィールドにいるヒットが1以下の自分のユニットを1枚選び、持ち主の手札に戻す。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -19396,7 +19396,7 @@
               "nameDe": "Guilty - Disbelief Wave",
               "nameJp": "ギルティ-ディスビリーフウェイブ",
               "descriptionEn": "You may choose 1 of your units on the field and return it to its owner's hand. If you do, this gets Hit +1 until the end of this turn. Until the end of this turn, you cannot place a unit with the same card name and the same original cost as the unit returned by this effect.",
-              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Hit +1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Treffer+1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻すことができる。それならこのターンが終わるまでヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -19496,7 +19496,7 @@
               "nameDe": "Tia - Meeresgrat",
               "nameJp": "ティア-シーリッジ",
               "descriptionEn": "When another of your units on the field returns to its owner's hand, choose 1 of your units on the field and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, wähle 1 deiner Einheiten auf dem Feld und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, wähle 1 deiner Einheiten auf dem Feld und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいる他の自分のユニットが持ち主の手札に戻ったら、フィールドにいる自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -19521,7 +19521,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Once during each of your turns, when another of your units on the field returns to its owner's hand, this unit gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to your opponent) until the end of this turn.\n You may choose 1 of your units on the field and return it to its owner's hand. If you do, Power+2000 and Hit+1 until the end of the opponent's turn. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "Einmal in jedem deiner Züge: Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, erhält diese Einheit bis zum Ende dieses Zuges [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n Du kannst 1 deiner Einheiten auf dem Feld wählen und auf die Hand des Besitzers zurückgeben. Tust du das, Stärke+2000 und Hit+1 bis zum Ende des gegnerischen Zuges. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionDe": "Einmal in jedem deiner Züge: Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, erhält diese Einheit bis zum Ende dieses Zuges [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n Du kannst 1 deiner Einheiten auf dem Feld wählen und auf die Hand des Besitzers zurückgeben. Tust du das, Stärke+2000 und Treffer+1 bis zum Ende des gegnerischen Zuges. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "自分のターンごとに1回、フィールドにいる他の自分のユニットが持ち主の手札に戻ったら、このターンが終わるまで【アタッカー】貫通[1](このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える)を得る。\n フィールドにいる自分のユニットを1枚選び持ち主の手札に戻せる。それなら相手のターンが終わるまでパワー+2000、ヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -19546,7 +19546,7 @@
               "nameDe": "Marciana: Meeresstudie",
               "nameJp": "マルチャーナ:マリンスタディ",
               "descriptionEn": "Once during each of your turns, when another of your units on the field returns to its owner's hand, this unit gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to your opponent) until the end of this turn.\n You may choose 1 of your units on the field and return it to its owner's hand. If you do, Power+2000 and Hit+1 until the end of the opponent's turn. Until the end of this turn, you cannot deploy a unit with the same original Cost and card name as the unit returned to hand by this effect.\n\n\nTrigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "Einmal in jedem deiner Züge: Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, erhält diese Einheit bis zum Ende dieses Zuges [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n Du kannst 1 deiner Einheiten auf dem Feld wählen und auf die Hand des Besitzers zurückgeben. Tust du das, Stärke+2000 und Hit+1 bis zum Ende des gegnerischen Zuges. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
+              "descriptionDe": "Einmal in jedem deiner Züge: Wenn eine andere deiner Einheiten auf dem Feld auf die Hand des Besitzers zurückkehrt, erhält diese Einheit bis zum Ende dieses Zuges [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n Du kannst 1 deiner Einheiten auf dem Feld wählen und auf die Hand des Besitzers zurückgeben. Tust du das, Stärke+2000 und Treffer+1 bis zum Ende des gegnerischen Zuges. Bis zum Ende dieses Zuges kannst du keine Einheit mit denselben ursprünglichen Kosten und demselben Kartennamen wie die durch diesen Effekt zurückgegebene Einheit platzieren.\n\n\nTrigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "自分のターンごとに1回、フィールドにいる他の自分のユニットが持ち主の手札に戻ったら、このターンが終わるまで【アタッカー】貫通[1](このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える)を得る。\n フィールドにいる自分のユニットを1枚選び持ち主の手札に戻せる。それなら相手のターンが終わるまでパワー+2000、ヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。\n\n\nトリガー／このカードをトラッシュする。自分のリーダーレベル+1。"
             },
             {
@@ -19671,7 +19671,7 @@
               "nameDe": "Askese",
               "nameJp": "苦行",
               "descriptionEn": "Choose 1 of your units on the field and return it to its owner's hand. Then you may choose 1 unit card from your hand with a lower Cost than that unit and deploy it to your empty Unit Zone, ignoring Size.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und gib sie auf die Hand des Besitzers zurück. Dann kannst du 1 Einheitenkarte aus deiner Hand mit niedrigeren Kosten als diese Einheit wählen und ignorierend der Größe in deine leere Einheitenzone platzieren.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und gib sie auf die Hand des Besitzers zurück. Dann kannst du 1 Einheitenkarte aus deiner Hand mit niedrigeren Kosten als diese Einheit wählen und ohne Rücksicht auf die Größe in deine leere Einheitenzone platzieren.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻す。それなら自分の手札からそのユニットよりコストが低いユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。"
             },
             {
@@ -19696,7 +19696,7 @@
               "nameDe": "Abschlussreise",
               "nameJp": "卒業旅行",
               "descriptionEn": "Choose 1 of your units on the field with 《Base》. Until the end of the opponent's turn, it gets Power+1000 for each Hit it has. Draw cards equal to that unit's Hit.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit 《Base》. Bis zum Ende des gegnerischen Zuges erhält sie Stärke+1000 für jeden ihrer Hits. Ziehe so viele Karten, wie diese Einheit Hit hat.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit 《Base》. Bis zum Ende des gegnerischen Zuges erhält sie Stärke+1000 für jeden ihrer Treffer. Ziehe so viele Karten, wie diese Einheit Treffer hat.",
               "descriptionJp": "フィールドにいる《ベース》を持つ自分のユニットを1枚選ぶ。相手のターンが終わるまで、そのユニットのヒット1につきパワー+1000。そのユニットのヒットの数だけカードをドローする。"
             },
             {
@@ -19771,7 +19771,7 @@
               "nameDe": "Atlas-Muster-Gamasche",
               "nameJp": "アトラスパターン・ゲイター",
               "descriptionEn": "You may choose up to 2 cards from your hand and trash them. If you do, choose a number of different effects below equal to the cards trashed+1 and gain them until the end of this attack.\n・Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to your opponent).\n・Duelist (this unit's Encountering Unit must block if able).\n・Hit+1.",
-              "descriptionDe": "Du kannst bis zu 2 Karten aus deiner Hand wählen und trashen. Tust du das, wähle so viele verschiedene der folgenden Effekte wie getrashte Karten+1 und erhalte sie bis zum Ende dieses Angriffs.\n・Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n・Duellant (die begegnende Einheit dieser Einheit muss blocken, falls möglich).\n・Hit+1.",
+              "descriptionDe": "Du kannst bis zu 2 Karten aus deiner Hand wählen und trashen. Tust du das, wähle so viele verschiedene der folgenden Effekte wie getrashte Karten+1 und erhalte sie bis zum Ende dieses Angriffs.\n・Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).\n・Duellant (die begegnende Einheit dieser Einheit muss blocken, falls möglich).\n・Treffer+1.",
               "descriptionJp": "自分の手札を2枚まで選びトラッシュできる。それならトラッシュした手札の枚数+1だけ、下の効果から1種類ずつ選び、この攻撃が終わるまで得る。\n・貫通[1](このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える)。\n・デュエリスト（このユニットの対面ユニットは可能なら必ず防御しなければならない）。\n・ヒット+1。"
             },
             {
@@ -19796,7 +19796,7 @@
               "nameDe": "Liberalio - Träumender See",
               "nameJp": "リベレリオ-ドリーミングレイク",
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n You cannot deploy units with [Entry].\n\nAwakened Side\n You cannot deploy units with [Entry]. Once during each of your and your opponent's turns, when one of your units on the field is trashed by an effect, you may choose 1 unit card with [Defender] Finisher from your hand whose Cost is no higher than that unit's Cost and deploy it to your empty Unit Zone, ignoring Size. If you do, draw 1 card.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ignorierend der Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ohne Rücksicht auf die Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n 自分は【エントリー】を持つユニットを配置できない。\n\n覚醒面\n 自分は【エントリー】を持つユニットを配置できない。自分と相手のターンごとに1回、フィールドにいる自分のユニットが効果でトラッシュされたら、自分の手札からコストがそのユニットのコスト以下で【ディフェンダー】終結を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。それならカードを1枚ドローする。"
             },
             {
@@ -19821,7 +19821,7 @@
               "nameDe": "Liberalio - Träumender See",
               "nameJp": "リベレリオ-ドリーミングレイク",
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n You cannot deploy units with [Entry].\n\nAwakened Side\n You cannot deploy units with [Entry]. Once during each of your and your opponent's turns, when one of your units on the field is trashed by an effect, you may choose 1 unit card with [Defender] Finisher from your hand whose Cost is no higher than that unit's Cost and deploy it to your empty Unit Zone, ignoring Size. If you do, draw 1 card.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ignorierend der Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ohne Rücksicht auf die Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n 自分は【エントリー】を持つユニットを配置できない。\n\n覚醒面\n 自分は【エントリー】を持つユニットを配置できない。自分と相手のターンごとに1回、フィールドにいる自分のユニットが効果でトラッシュされたら、自分の手札からコストがそのユニットのコスト以下で【ディフェンダー】終結を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。それならカードを1枚ドローする。"
             },
             {
@@ -19846,7 +19846,7 @@
               "nameDe": "Liberalio - Träumender See",
               "nameJp": "リベレリオ-ドリーミングレイク",
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n You cannot deploy units with [Entry].\n\nAwakened Side\n You cannot deploy units with [Entry]. Once during each of your and your opponent's turns, when one of your units on the field is trashed by an effect, you may choose 1 unit card with [Defender] Finisher from your hand whose Cost is no higher than that unit's Cost and deploy it to your empty Unit Zone, ignoring Size. If you do, draw 1 card.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ignorierend der Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ohne Rücksicht auf die Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n 自分は【エントリー】を持つユニットを配置できない。\n\n覚醒面\n 自分は【エントリー】を持つユニットを配置できない。自分と相手のターンごとに1回、フィールドにいる自分のユニットが効果でトラッシュされたら、自分の手札からコストがそのユニットのコスト以下で【ディフェンダー】終結を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。それならカードを1枚ドローする。"
             },
             {
@@ -19871,7 +19871,7 @@
               "nameDe": "Liberalio - Träumender See",
               "nameJp": "リベレリオ-ドリーミングレイク",
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n You cannot deploy units with [Entry].\n\nAwakened Side\n You cannot deploy units with [Entry]. Once during each of your and your opponent's turns, when one of your units on the field is trashed by an effect, you may choose 1 unit card with [Defender] Finisher from your hand whose Cost is no higher than that unit's Cost and deploy it to your empty Unit Zone, ignoring Size. If you do, draw 1 card.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ignorierend der Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
+              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Entry] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Entry] platzieren. Einmal in jedem deiner und der gegnerischen Züge: Wenn eine deiner Einheiten auf dem Feld durch einen Effekt getrasht wird, kannst du 1 Einheitenkarte mit [Verteidiger] Finisher aus deiner Hand wählen, deren Kosten höchstens den Kosten jener Einheit entsprechen, und ohne Rücksicht auf die Größe in deine leere Einheitenzone platzieren. Tust du das, ziehe 1 Karte.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n 自分は【エントリー】を持つユニットを配置できない。\n\n覚醒面\n 自分は【エントリー】を持つユニットを配置できない。自分と相手のターンごとに1回、フィールドにいる自分のユニットが効果でトラッシュされたら、自分の手札からコストがそのユニットのコスト以下で【ディフェンダー】終結を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。それならカードを1枚ドローする。"
             },
             {
@@ -20696,7 +20696,7 @@
               "nameDe": "Mast: Romantisches Dienstmädchen - Teeservice",
               "nameJp": "マスト:ロマンティックメイド-ティーサービス",
               "descriptionEn": "Power+1000 for each card in your hand. If you have 8 or more cards in hand, also Hit+1.\n Barrier [2] (when an opposing unit in an adjacent lane attacks, if you trash 2 cards from your hand, block that unit's attack).\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Stärke+1000 für jede Karte in deiner Hand. Falls du 8 oder mehr Handkarten hast, zusätzlich Hit+1.\n Barriere [2] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 2 Karten aus deiner Hand trashst).\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Stärke+1000 für jede Karte in deiner Hand. Falls du 8 oder mehr Handkarten hast, zusätzlich Treffer+1.\n Barriere [2] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 2 Karten aus deiner Hand trashst).\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "自分の手札1枚につきパワー+1000。手札が8枚以上なら、追加でヒット+1。\n 防壁[2]（隣接するレーンにいる相手ユニットが攻撃する時、自分の手札を2枚トラッシュすれば、そのユニットの攻撃を防御する）。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -20721,7 +20721,7 @@
               "nameDe": "Mast: Romantisches Dienstmädchen - Teeservice",
               "nameJp": "マスト:ロマンティックメイド-ティーサービス",
               "descriptionEn": "Power+1000 for each card in your hand. If you have 8 or more cards in hand, also Hit+1.\n Barrier [2] (when an opposing unit in an adjacent lane attacks, if you trash 2 cards from your hand, block that unit's attack).\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Stärke+1000 für jede Karte in deiner Hand. Falls du 8 oder mehr Handkarten hast, zusätzlich Hit+1.\n Barriere [2] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 2 Karten aus deiner Hand trashst).\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Stärke+1000 für jede Karte in deiner Hand. Falls du 8 oder mehr Handkarten hast, zusätzlich Treffer+1.\n Barriere [2] (wenn eine gegnerische Einheit in einer angrenzenden Lane angreift, blocke deren Angriff, falls du 2 Karten aus deiner Hand trashst).\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "自分の手札1枚につきパワー+1000。手札が8枚以上なら、追加でヒット+1。\n 防壁[2]（隣接するレーンにいる相手ユニットが攻撃する時、自分の手札を2枚トラッシュすれば、そのユニットの攻撃を防御する）。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -20946,7 +20946,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Base Side\n You may only put Lightning cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Armed].\n\nAwakened Side\n You cannot deploy units with [Armed]. When your Main Phase ends, you may choose 1 Item card with Cost 0 from your Trash Zone and add it to your hand. If you do, choose 1 of your units on the field equipped with an item of the same card name and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【アームド】を持つユニットを配置できない。\n\n覚醒面\n 自分は【アームド】を持つユニットを配置できない。自分のメインフェイズが終わる時、自分のトラッシュゾーンから0コストのアイテムカードを1枚選び手札に加えられる。それならフィールドにいるそのカードと同じカード名のアイテムを装備した自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -20971,7 +20971,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Base Side\n You may only put Lightning cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Armed].\n\nAwakened Side\n You cannot deploy units with [Armed]. When your Main Phase ends, you may choose 1 Item card with Cost 0 from your Trash Zone and add it to your hand. If you do, choose 1 of your units on the field equipped with an item of the same card name and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【アームド】を持つユニットを配置できない。\n\n覚醒面\n 自分は【アームド】を持つユニットを配置できない。自分のメインフェイズが終わる時、自分のトラッシュゾーンから0コストのアイテムカードを1枚選び手札に加えられる。それならフィールドにいるそのカードと同じカード名のアイテムを装備した自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -20996,7 +20996,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Base Side\n You may only put Lightning cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Armed].\n\nAwakened Side\n You cannot deploy units with [Armed]. When your Main Phase ends, you may choose 1 Item card with Cost 0 from your Trash Zone and add it to your hand. If you do, choose 1 of your units on the field equipped with an item of the same card name and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【アームド】を持つユニットを配置できない。\n\n覚醒面\n 自分は【アームド】を持つユニットを配置できない。自分のメインフェイズが終わる時、自分のトラッシュゾーンから0コストのアイテムカードを1枚選び手札に加えられる。それならフィールドにいるそのカードと同じカード名のアイテムを装備した自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -21021,7 +21021,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Base Side\n You may only put Lightning cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n You cannot deploy units with [Armed].\n\nAwakened Side\n You cannot deploy units with [Armed]. When your Main Phase ends, you may choose 1 Item card with Cost 0 from your Trash Zone and add it to your hand. If you do, choose 1 of your units on the field equipped with an item of the same card name and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Hit+1 bis zum Ende dieses Zuges.",
+              "descriptionDe": "Grundseite\n Du darfst nur Blitz-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n Du kannst keine Einheiten mit [Bewaffnet] platzieren.\n\nErwachte Seite\n Du kannst keine Einheiten mit [Bewaffnet] platzieren. Wenn deine Hauptphase endet, kannst du 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone wählen und auf deine Hand legen. Tust du das, wähle 1 deiner Einheiten auf dem Feld, die ein Item mit demselben Kartennamen ausgerüstet hat, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに雷のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n 自分は【アームド】を持つユニットを配置できない。\n\n覚醒面\n 自分は【アームド】を持つユニットを配置できない。自分のメインフェイズが終わる時、自分のトラッシュゾーンから0コストのアイテムカードを1枚選び手札に加えられる。それならフィールドにいるそのカードと同じカード名のアイテムを装備した自分のユニットを1枚選び、このターンが終わるまでヒット+1。"
             },
             {
@@ -21096,7 +21096,7 @@
               "nameDe": "Ileg: Boom und Schock",
               "nameJp": "イレグ : ブーム・アンド・ショック",
               "descriptionEn": "You may choose 1 Item card with Cost 1 or less from your Trash Zone and equip it to another of your units on the field, ignoring Size.",
-              "descriptionDe": "Du kannst 1 Item-Karte mit Kosten 1 oder weniger aus deiner Trash-Zone wählen und ignorierend der Größe an eine andere deiner Einheiten auf dem Feld ausrüsten.",
+              "descriptionDe": "Du kannst 1 Item-Karte mit Kosten 1 oder weniger aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe an eine andere deiner Einheiten auf dem Feld ausrüsten.",
               "descriptionJp": "自分のトラッシュゾーンから1コスト以下のアイテムカードを1枚選び、フィールドにいる他の自分のユニットにサイズを無視して装備できる。"
             },
             {
@@ -21246,7 +21246,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Choose 1 opposing unit on the field. Choose items with Cost 0 equipped to this unit equal to that unit's Hit and trash them. Then trash that unit.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld. Wähle so viele an dieser Einheit ausgerüstete Items mit Kosten 0, wie jene Einheit Hit hat, und trashe sie. Trashe dann jene Einheit.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld. Wähle so viele an dieser Einheit ausgerüstete Items mit Kosten 0, wie jene Einheit Treffer hat, und trashe sie. Trashe dann jene Einheit.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる相手ユニットを1枚選ぶ。そのユニットのヒットの数だけ、このユニットが装備している0コストのアイテムを選びトラッシュする。それならそのユニットをトラッシュする。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -21271,7 +21271,7 @@
               "nameDe": "Ziz",
               "nameJp": "ジズ",
               "descriptionEn": "Choose 1 opposing unit on the field. Choose items with Cost 0 equipped to this unit equal to that unit's Hit and trash them. Then trash that unit.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld. Wähle so viele an dieser Einheit ausgerüstete Items mit Kosten 0, wie jene Einheit Hit hat, und trashe sie. Trashe dann jene Einheit.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld. Wähle so viele an dieser Einheit ausgerüstete Items mit Kosten 0, wie jene Einheit Treffer hat, und trashe sie. Trashe dann jene Einheit.\n\n\nTrigger / Nimm diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる相手ユニットを1枚選ぶ。そのユニットのヒットの数だけ、このユニットが装備している0コストのアイテムを選びトラッシュする。それならそのユニットをトラッシュする。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -21371,7 +21371,7 @@
               "nameDe": "Nackter kleiner König",
               "nameJp": "ネイキッドリトルキング",
               "descriptionEn": "Choose 1 of your units on the field equipped with a Cost 0 item and give it Hit+1 until the end of this turn. If it has 2 or more items equipped, choose 1 Cost 0 Item card from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit ausgerüstetem Item mit Kosten 0 und gib ihr Hit+1 bis zum Ende dieses Zuges. Falls sie 2 oder mehr Items ausgerüstet hat, wähle 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit ausgerüstetem Item mit Kosten 0 und gib ihr Treffer+1 bis zum Ende dieses Zuges. Falls sie 2 oder mehr Items ausgerüstet hat, wähle 1 Item-Karte mit Kosten 0 aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "フィールドにいる0コストのアイテムを装備した自分のユニットを1枚選び、このターンが終わるまでヒット+1。そのユニットが装備しているアイテムが2枚以上なら、自分のトラッシュゾーンから0コストのアイテムカードを1枚選び手札に加える。"
             },
             {
@@ -22556,7 +22556,7 @@
               "nameDe": "Erklärung: Heute geschlossen",
               "nameJp": "宣言：本日休業",
               "descriptionEn": "Choose 1 card with 《Special》 from your hand and deploy it to your empty Unit Zone, ignoring Size. If you have 3 or more cards with 《Special》 on your field, draw 1 card.",
-              "descriptionDe": "Wähle 1 Karte mit 《Special》 aus deiner Hand und platziere sie ignorierend der Größe in deine leere Einheitenzone. Falls du 3 oder mehr Karten mit 《Special》 auf deinem Feld hast, ziehe 1 Karte.",
+              "descriptionDe": "Wähle 1 Karte mit 《Special》 aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in deine leere Einheitenzone. Falls du 3 oder mehr Karten mit 《Special》 auf deinem Feld hast, ziehe 1 Karte.",
               "descriptionJp": "自分の手札から《スペシャル》を持つカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。自分のフィールドの《スペシャル》を持つカードが3枚以上なら、カードを1枚ドローする。"
             },
             {
@@ -22581,7 +22581,7 @@
               "nameDe": "Erklärung: Heute geschlossen",
               "nameJp": "宣言：本日休業",
               "descriptionEn": "Choose 1 card with 《Special》 from your hand and deploy it to your empty Unit Zone, ignoring Size. If you have 3 or more cards with 《Special》 on your field, draw 1 card.",
-              "descriptionDe": "Wähle 1 Karte mit 《Special》 aus deiner Hand und platziere sie ignorierend der Größe in deine leere Einheitenzone. Falls du 3 oder mehr Karten mit 《Special》 auf deinem Feld hast, ziehe 1 Karte.",
+              "descriptionDe": "Wähle 1 Karte mit 《Special》 aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in deine leere Einheitenzone. Falls du 3 oder mehr Karten mit 《Special》 auf deinem Feld hast, ziehe 1 Karte.",
               "descriptionJp": "自分の手札から《スペシャル》を持つカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。自分のフィールドの《スペシャル》を持つカードが3枚以上なら、カードを1枚ドローする。"
             },
             {
@@ -25306,7 +25306,7 @@
               "nameDe": "Hasumi (Badeanzug)",
               "nameJp": "ハスミ（水着）",
               "descriptionEn": "[EX: 3] If you have 4 or more Item cards in your Damage Zone, choose 1 of them and equip it, ignoring Size. You cannot activate EX effects until the end of this turn.\n[Active: Attack] If this unit has equipped 1 or more Item cards by an effect this turn, trash all Item cards this unit has equipped. If this effect trashed 2 or more cards, deal 1 damage to the opponent.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ohne Rücksicht auf die Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：3】自分のダメージゾーンのアイテムカードが4枚以上なら、その中から1枚選びサイズを無視して装備する。自分はこのターンが終わるまでEX効果を発動できない。\n【アクティブ：アタック】このターン中、このユニットが効果で装備したアイテムカードが1枚以上なら、このユニットが装備しているアイテムカードをすべてトラッシュする。この効果でトラッシュしたカードが2枚以上なら、相手に1ダメージを与える。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -25331,7 +25331,7 @@
               "nameDe": "Hasumi (Badeanzug)",
               "nameJp": "ハスミ（水着）",
               "descriptionEn": "[EX: 3] If you have 4 or more Item cards in your Damage Zone, choose 1 of them and equip it, ignoring Size. You cannot activate EX effects until the end of this turn.\n[Active: Attack] If this unit has equipped 1 or more Item cards by an effect this turn, trash all Item cards this unit has equipped. If this effect trashed 2 or more cards, deal 1 damage to the opponent.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ignorierend der Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "[EX: 3] Falls du 4 oder mehr Item-Karten in deiner Schadenszone hast, wähle 1 davon und rüste sie ohne Rücksicht auf die Größe aus. Du kannst bis zum Ende dieses Zuges keine EX-Effekte aktivieren.\n[Aktiv: Angriff] Falls diese Einheit in diesem Zug 1 oder mehr Item-Karten durch einen Effekt ausgerüstet hat, trashe alle von dieser Einheit ausgerüsteten Item-Karten. Falls durch diesen Effekt 2 oder mehr Karten getrasht wurden, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "【EX：3】自分のダメージゾーンのアイテムカードが4枚以上なら、その中から1枚選びサイズを無視して装備する。自分はこのターンが終わるまでEX効果を発動できない。\n【アクティブ：アタック】このターン中、このユニットが効果で装備したアイテムカードが1枚以上なら、このユニットが装備しているアイテムカードをすべてトラッシュする。この効果でトラッシュしたカードが2枚以上なら、相手に1ダメージを与える。\n\n\nトリガー／このカードを自分の手札に加える。"
             },
             {
@@ -27019,7 +27019,7 @@
               "nameDe": "Schmerzfresser",
               "nameJp": "ペインイーター",
               "descriptionEn": "Choose 1 unit card with Cost 2 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size. That unit gains \"[Passive] When this unit is trashed, choose 1 〈Pain Eater〉from your Skill Zone and trash it\" until the end of this turn.",
-              "descriptionDe": "Wähle 1 Einheitenkarte mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit erhält „[Passiv] Wenn diese Einheit getrasht wird, wähle 1 〈Schmerzfresser〉aus deiner Fähigkeitenzone und trashe es“ bis zum Ende dieses Zuges.",
+              "descriptionDe": "Wähle 1 Einheitenkarte mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit erhält „[Passiv] Wenn diese Einheit getrasht wird, wähle 1 〈Schmerzfresser〉aus deiner Fähigkeitenzone und trashe es“ bis zum Ende dieses Zuges.",
               "descriptionJp": "自分のトラッシュゾーンから2コスト以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットはこのターン終了時まで「【パッシブ】このユニットがトラッシュされたら、自分のスキルゾーンから〈ペインイーター〉を1枚選びトラッシュする」を得る。",
               "sortIndex": 48
             },
@@ -27773,7 +27773,7 @@
               "nameDe": "Ileg: Boom und Schock",
               "nameJp": "イレグ : ブーム・アンド・ショック",
               "descriptionEn": "Choose Item cards from your Trash Zone and hand equal to the number of your units on the field, and equip 1 to each of your units on the field, ignoring Size.\n If you have 3 or more units on the field with an equipped item, Power+2000, Hit+1.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle Item-Karten aus deiner Trash-Zone und Hand in Höhe der Anzahl deiner Einheiten auf dem Feld, und rüste jeweils 1 an jeder deiner Einheiten auf dem Feld ignorierend der Größe aus.\n Falls du 3 oder mehr Einheiten auf dem Feld mit ausgerüstetem Item hast, Stärke+2000, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle Item-Karten aus deiner Trash-Zone und Hand in Höhe der Anzahl deiner Einheiten auf dem Feld, und rüste jeweils 1 an jeder deiner Einheiten auf dem Feld ohne Rücksicht auf die Größe aus.\n Falls du 3 oder mehr Einheiten auf dem Feld mit ausgerüstetem Item hast, Stärke+2000, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる自分のユニットの数だけ、自分のトラッシュゾーンと手札からアイテムカードを選び、フィールドにいる自分のユニットにサイズを無視して1枚ずつ装着する。\n フィールドにいるアイテムを装着した自分のユニットが3枚以上なら、パワー+2000、ヒット+1。\n\n\nトリガー / このカードを自分の手札に加える。",
               "sortIndex": 77
             },
@@ -27799,7 +27799,7 @@
               "nameDe": "Ileg: Boom und Schock",
               "nameJp": "イレグ : ブーム・アンド・ショック",
               "descriptionEn": "Choose Item cards from your Trash Zone and hand equal to the number of your units on the field, and equip 1 to each of your units on the field, ignoring Size.\n If you have 3 or more units on the field with an equipped item, Power+2000, Hit+1.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle Item-Karten aus deiner Trash-Zone und Hand in Höhe der Anzahl deiner Einheiten auf dem Feld, und rüste jeweils 1 an jeder deiner Einheiten auf dem Feld ignorierend der Größe aus.\n Falls du 3 oder mehr Einheiten auf dem Feld mit ausgerüstetem Item hast, Stärke+2000, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle Item-Karten aus deiner Trash-Zone und Hand in Höhe der Anzahl deiner Einheiten auf dem Feld, und rüste jeweils 1 an jeder deiner Einheiten auf dem Feld ohne Rücksicht auf die Größe aus.\n Falls du 3 oder mehr Einheiten auf dem Feld mit ausgerüstetem Item hast, Stärke+2000, Treffer+1.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる自分のユニットの数だけ、自分のトラッシュゾーンと手札からアイテムカードを選び、フィールドにいる自分のユニットにサイズを無視して1枚ずつ装着する。\n フィールドにいるアイテムを装着した自分のユニットが3枚以上なら、パワー+2000、ヒット+1。\n\n\nトリガー / このカードを自分の手札に加える。",
               "sortIndex": 78
             },
@@ -28500,7 +28500,7 @@
               "nameDe": "1st Anniversary Sua",
               "nameJp": "1st Anniversary スア",
               "descriptionEn": "If your Leader Level is 6 or higher, all other units of yours on the field get Power+2000.\n If your Leader Level is 8 or higher, when your Main Phase begins, put this unit on the bottom of the owner's deck. Then reveal 3 cards from the top of your deck, choose 1 unit card among them and deploy it to an empty Unit Zone of yours, ignoring Size. That unit's Cost becomes 0 and gets Power+5000, Hit+1 until the end of this turn. Trash the rest.\n\n\nTrigger / You may trash this card. If not, your Leader Level+1.",
-              "descriptionDe": "Falls dein Anführer-Level 6 oder höher ist, erhalten alle anderen deiner Einheiten auf dem Feld Stärke+2000.\n Falls dein Anführer-Level 8 oder höher ist, wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Decke dann 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Die Kosten dieser Einheit werden 0 und sie erhält Stärke+5000, Treffer+1 bis zum Ende dieses Zuges. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
+              "descriptionDe": "Falls dein Anführer-Level 6 oder höher ist, erhalten alle anderen deiner Einheiten auf dem Feld Stärke+2000.\n Falls dein Anführer-Level 8 oder höher ist, wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Decke dann 3 Karten von der Oberseite deines Decks auf, wähle 1 Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Die Kosten dieser Einheit werden 0 und sie erhält Stärke+5000, Treffer+1 bis zum Ende dieses Zuges. Trashe den Rest.\n\n\nTrigger / Du kannst diese Karte trashen. Andernfalls, dein Anführer-Level+1.",
               "descriptionJp": "自分のリーダーレベルが6以上なら、フィールドにいる他のすべての自分ユニットのパワー+2000。\n 自分のリーダーレベルが8以上なら、自分のメインフェイズが始まる時、このユニットを持ち主のデッキの下に置く。そうしたら、自分のデッキの上からカードを3枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは、このターン終了時までコスト0になり、パワー+5000、ヒット+1。残りはすべてトラッシュする。\n\n\nトリガー/このカードをトラッシュできる。そうでなければ、自分のリーダーレベル+1。",
               "sortIndex": 19
             },
@@ -28942,7 +28942,7 @@
               "nameDe": "Jetzt ist meine Zeit gekommen.",
               "nameJp": "我が時間到来なり。",
               "descriptionEn": "Choose up to 2 unit cards with Cost 3 or less from your hand and deploy them to empty Unit Zones of yours, ignoring Size. If your field has a card other than Earth and 2 or more units were deployed by this effect, draw 1 card, and all units deployed by this effect get Power+2000, Hit+1 until the end of the opponent's turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle bis zu 2 Einheitenkarten mit Kosten 3 oder weniger aus deiner Hand und platziere sie ignorierend der Größe in leere Einheitenzonen von dir. Falls dein Feld eine Karte außer Erde hat und 2 oder mehr Einheiten durch diesen Effekt platziert wurden, ziehe 1 Karte, und alle durch diesen Effekt platzierten Einheiten erhalten Stärke+2000, Treffer+1 bis zum Ende des gegnerischen Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle bis zu 2 Einheitenkarten mit Kosten 3 oder weniger aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Falls dein Feld eine Karte außer Erde hat und 2 oder mehr Einheiten durch diesen Effekt platziert wurden, ziehe 1 Karte, und alle durch diesen Effekt platzierten Einheiten erhalten Stärke+2000, Treffer+1 bis zum Ende des gegnerischen Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "自分の手札から3コスト以下のユニットカードを2枚まで選び、空いている自分のユニットゾーンにサイズを無視して配置する。自分のフィールドに大地以外のカードがあり、この効果で配置したユニットが2枚以上なら、カードを1枚ドローし、相手のターン終了時までこの効果で配置した全てのユニットのパワー+2000、ヒット+1。\n\n\nトリガー/このカードを自分の手札に加える。",
               "sortIndex": 36
             },
@@ -29072,7 +29072,7 @@
               "nameDe": "Pokerface-Bunny Abigail",
               "nameJp": "ポーカーフェイスバニー・アビゲイル",
               "descriptionEn": "If your field has a card other than Storm, Power+2000.\n If your field has a card other than Storm, choose 1 unit card without [Trigger] and Cost 2 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Sturm hat, Stärke+2000.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Sturm hat, Stärke+2000.\n Falls dein Feld eine Karte außer Sturm hat, wähle 1 Einheitenkarte ohne [Trigger] mit Kosten 2 oder weniger aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のフィールドに嵐以外のカードがあるならパワー+2000。\n 自分のフィールドに嵐以外のカードがあるなら、自分のトラッシュゾーンから【トリガー】を持たず2コスト以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。",
               "sortIndex": 41
             },
@@ -29748,7 +29748,7 @@
               "nameDe": "Sommerparty-Magierin Emma",
               "nameJp": "サマーパーティーマジシャン エマ",
               "descriptionEn": "If your field has a card other than Wave, at the end of the opponent's Attack Declaration Step, you may put this unit on the bottom of the owner's deck. If you do, end this attack.\n If your field has a card other than Wave, you may choose 1 unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Escape], and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, kannst du am Ende des gegnerischen Angriffsdeklarationsschritts diese Einheit unter das Deck des Besitzers legen. Falls du das tust, beende diesen Angriff.\n Falls dein Feld eine Karte außer Welle hat, kannst du 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape] wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, kannst du am Ende des gegnerischen Angriffsdeklarationsschritts diese Einheit unter das Deck des Besitzers legen. Falls du das tust, beende diesen Angriff.\n Falls dein Feld eine Karte außer Welle hat, kannst du 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape] wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.",
               "descriptionJp": "自分のフィールドに波以外のカードがあるなら、相手の攻撃宣言ステップが終わる時、このユニットを持ち主のデッキの一番下に置くことができる。そうすれば今回の攻撃を終了する。\n 自分のフィールドに波以外のカードがあるなら、コストが自分のリーダーレベル以下で【エスケープ】を持つユニットカードを自分のトラッシュゾーンから1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。",
               "sortIndex": 67
             },
@@ -29826,7 +29826,7 @@
               "nameDe": "Strand-Sua",
               "nameJp": "浜辺のスア",
               "descriptionEn": "If your field has a card other than Wave, all other units of yours on the field with [Escape] get Hit+1.\n When your Main Phase begins, put this unit on the bottom of the owner's deck. Choose 1 unit card from your Trash Zone or hand with Cost equal to or less than your Leader Level and with [Escape], and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalten alle anderen deiner Einheiten auf dem Feld mit [Escape] Treffer+1.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Wähle 1 Einheitenkarte aus deiner Trash-Zone oder Hand mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape], und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalten alle anderen deiner Einheiten auf dem Feld mit [Escape] Treffer+1.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Wähle 1 Einheitenkarte aus deiner Trash-Zone oder Hand mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape], und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のフィールドに波以外のカードがあるなら、フィールドにいる【エスケープ】を持つ他の全ての自分ユニットのヒット+1。\n 自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。自分のトラッシュゾーンか手札からコストが自分のリーダーレベル以下で【エスケープ】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。",
               "sortIndex": 70
             },
@@ -29852,7 +29852,7 @@
               "nameDe": "Strand-Sua",
               "nameJp": "浜辺のスア",
               "descriptionEn": "If your field has a card other than Wave, all other units of yours on the field with [Escape] get Hit+1.\n When your Main Phase begins, put this unit on the bottom of the owner's deck. Choose 1 unit card from your Trash Zone or hand with Cost equal to or less than your Leader Level and with [Escape], and deploy it to an empty Unit Zone of yours, ignoring Size.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalten alle anderen deiner Einheiten auf dem Feld mit [Escape] Treffer+1.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Wähle 1 Einheitenkarte aus deiner Trash-Zone oder Hand mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape], und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalten alle anderen deiner Einheiten auf dem Feld mit [Escape] Treffer+1.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Wähle 1 Einheitenkarte aus deiner Trash-Zone oder Hand mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Escape], und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir.",
               "descriptionJp": "自分のフィールドに波以外のカードがあるなら、フィールドにいる【エスケープ】を持つ他の全ての自分ユニットのヒット+1。\n 自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。自分のトラッシュゾーンか手札からコストが自分のリーダーレベル以下で【エスケープ】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。",
               "sortIndex": 71
             },
@@ -29878,7 +29878,7 @@
               "nameDe": "Funkelnde Zwillinge Debi & Marlene",
               "nameJp": "スパークリングツインズ デビ&マルレーヌ",
               "descriptionEn": "Choose 1 of your units on the field other than 〈Sparkling Twins Debi & Marlene〉with [Escape]. Choose 1 of its effects with [Escape] and activate it.\n If 2 or more of your units were put on the bottom of your deck from the field this turn, you may choose 1 opposing unit with Cost 4 or more in an adjacent lane and return that unit and all items it has equipped to the owner's hand. Additionally, you may choose 1 Wave unit card from your hand with Cost equal to or less than your Leader Level and a different card name than this unit, and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld außer 〈Sparkling Twins Debi & Marlene〉mit [Escape]. Wähle einen ihrer Effekte mit [Escape] und aktiviere ihn.\n Falls diesen Zug 2 oder mehr deiner Einheiten vom Feld unter dein Deck gelegt wurden, kannst du 1 gegnerische Einheit mit Kosten 4 oder mehr in einer angrenzenden Lane wählen und diese Einheit und alle von ihr ausgerüsteten Items auf die Hand des Besitzers zurückgeben. Zusätzlich kannst du 1 Welle-Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level und einem anderen Kartennamen als diese Einheit wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld außer 〈Sparkling Twins Debi & Marlene〉mit [Escape]. Wähle einen ihrer Effekte mit [Escape] und aktiviere ihn.\n Falls diesen Zug 2 oder mehr deiner Einheiten vom Feld unter dein Deck gelegt wurden, kannst du 1 gegnerische Einheit mit Kosten 4 oder mehr in einer angrenzenden Lane wählen und diese Einheit und alle von ihr ausgerüsteten Items auf die Hand des Besitzers zurückgeben. Zusätzlich kannst du 1 Welle-Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level und einem anderen Kartennamen als diese Einheit wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる〈スパークリングツインズ デビー&マルレーン〉以外の【エスケープ】を持つ自分のユニットを1枚選ぶ。そのユニットが持つ【エスケープ】効果を1つ選び発動する。\n このターン中、フィールドから自分のデッキの一番下に置かれたユニットが2枚以上いるなら、隣接したレーンにいるコスト4以上の相手ユニットを1枚選び、そのユニットとそのユニットが装着したアイテムをすべて持ち主の手札に戻すことができる。さらにコストが自分のリーダーレベル以下で、このユニットとカード名が異なる波のユニットカードを手札から1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。\n\n\nトリガー / このカードを自分の手札に加える。",
               "sortIndex": 72
             },
@@ -29904,7 +29904,7 @@
               "nameDe": "Funkelnde Zwillinge Debi & Marlene",
               "nameJp": "スパークリングツインズ デビ&マルレーヌ",
               "descriptionEn": "Choose 1 of your units on the field other than 〈Sparkling Twins Debi & Marlene〉with [Escape]. Choose 1 of its effects with [Escape] and activate it.\n If 2 or more of your units were put on the bottom of your deck from the field this turn, you may choose 1 opposing unit with Cost 4 or more in an adjacent lane and return that unit and all items it has equipped to the owner's hand. Additionally, you may choose 1 Wave unit card from your hand with Cost equal to or less than your Leader Level and a different card name than this unit, and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld außer 〈Sparkling Twins Debi & Marlene〉mit [Escape]. Wähle einen ihrer Effekte mit [Escape] und aktiviere ihn.\n Falls diesen Zug 2 oder mehr deiner Einheiten vom Feld unter dein Deck gelegt wurden, kannst du 1 gegnerische Einheit mit Kosten 4 oder mehr in einer angrenzenden Lane wählen und diese Einheit und alle von ihr ausgerüsteten Items auf die Hand des Besitzers zurückgeben. Zusätzlich kannst du 1 Welle-Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level und einem anderen Kartennamen als diese Einheit wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld außer 〈Sparkling Twins Debi & Marlene〉mit [Escape]. Wähle einen ihrer Effekte mit [Escape] und aktiviere ihn.\n Falls diesen Zug 2 oder mehr deiner Einheiten vom Feld unter dein Deck gelegt wurden, kannst du 1 gegnerische Einheit mit Kosten 4 oder mehr in einer angrenzenden Lane wählen und diese Einheit und alle von ihr ausgerüsteten Items auf die Hand des Besitzers zurückgeben. Zusätzlich kannst du 1 Welle-Einheitenkarte aus deiner Hand mit Kosten gleich oder niedriger als dein Anführer-Level und einem anderen Kartennamen als diese Einheit wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "フィールドにいる〈スパークリングツインズ デビー&マルレーン〉以外の【エスケープ】を持つ自分のユニットを1枚選ぶ。そのユニットが持つ【エスケープ】効果を1つ選び発動する。\n このターン中、フィールドから自分のデッキの一番下に置かれたユニットが2枚以上いるなら、隣接したレーンにいるコスト4以上の相手ユニットを1枚選び、そのユニットとそのユニットが装着したアイテムをすべて持ち主の手札に戻すことができる。さらにコストが自分のリーダーレベル以下で、このユニットとカード名が異なる波のユニットカードを手札から1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。\n\n\nトリガー / このカードを自分の手札に加える。",
               "sortIndex": 73
             },
@@ -30216,7 +30216,7 @@
               "nameDe": "Verstohlenes Streifenhörnchen-Zofe Tia",
               "nameJp": "こっそりリスメイド ティア",
               "descriptionEn": "If your field has a card other than Lightning, choose up to 2 Item cards from your Damage Zone and equip them to 1 other unit of yours on the field, ignoring Size. Then choose that many cards without [Trigger] from your Trash Zone or hand and place them in your Damage Zone. A unit equipped with items by this effect cannot be equipped with items until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Blitz hat, wähle bis zu 2 Item-Karten aus deiner Schadenszone und rüste sie ignorierend der Größe an 1 anderer deiner Einheiten auf dem Feld aus. Wähle dann so viele Karten ohne [Trigger] aus deiner Trash-Zone oder Hand und lege sie in deine Schadenszone. Eine durch diesen Effekt mit Items ausgerüstete Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Blitz hat, wähle bis zu 2 Item-Karten aus deiner Schadenszone und rüste sie ohne Rücksicht auf die Größe an 1 anderer deiner Einheiten auf dem Feld aus. Wähle dann so viele Karten ohne [Trigger] aus deiner Trash-Zone oder Hand und lege sie in deine Schadenszone. Eine durch diesen Effekt mit Items ausgerüstete Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "自分のフィールドに雷以外のカードがあるなら、自分のダメージゾーンからアイテムカードを2枚まで選び、フィールドにいる他の自分ユニット1枚にサイズを無視して装着する。そうすればこの効果で装着したアイテムの数だけ自分のトラッシュゾーンか手札から【トリガー】を持たないカードを選び、ダメージゾーンに置く。この効果でアイテムを装着したユニットはこのターン終了時までアイテムを装着できない。\n\n\nトリガー/このカードを自分の手札に加える。",
               "sortIndex": 85
             },
@@ -30242,7 +30242,7 @@
               "nameDe": "Verstohlenes Streifenhörnchen-Zofe Tia",
               "nameJp": "こっそりリスメイド ティア",
               "descriptionEn": "If your field has a card other than Lightning, choose up to 2 Item cards from your Damage Zone and equip them to 1 other unit of yours on the field, ignoring Size. Then choose that many cards without [Trigger] from your Trash Zone or hand and place them in your Damage Zone. A unit equipped with items by this effect cannot be equipped with items until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Falls dein Feld eine Karte außer Blitz hat, wähle bis zu 2 Item-Karten aus deiner Schadenszone und rüste sie ignorierend der Größe an 1 anderer deiner Einheiten auf dem Feld aus. Wähle dann so viele Karten ohne [Trigger] aus deiner Trash-Zone oder Hand und lege sie in deine Schadenszone. Eine durch diesen Effekt mit Items ausgerüstete Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
+              "descriptionDe": "Falls dein Feld eine Karte außer Blitz hat, wähle bis zu 2 Item-Karten aus deiner Schadenszone und rüste sie ohne Rücksicht auf die Größe an 1 anderer deiner Einheiten auf dem Feld aus. Wähle dann so viele Karten ohne [Trigger] aus deiner Trash-Zone oder Hand und lege sie in deine Schadenszone. Eine durch diesen Effekt mit Items ausgerüstete Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "自分のフィールドに雷以外のカードがあるなら、自分のダメージゾーンからアイテムカードを2枚まで選び、フィールドにいる他の自分ユニット1枚にサイズを無視して装着する。そうすればこの効果で装着したアイテムの数だけ自分のトラッシュゾーンか手札から【トリガー】を持たないカードを選び、ダメージゾーンに置く。この効果でアイテムを装着したユニットはこのターン終了時までアイテムを装着できない。\n\n\nトリガー/このカードを自分の手札に加える。",
               "sortIndex": 86
             },
@@ -30268,7 +30268,7 @@
               "nameDe": "Tollpatschige Miez-Zofe Hyejin",
               "nameJp": "ドジっ子にゃんにゃんメイド ヘジン",
               "descriptionEn": "Choose up to 2 Item cards with different card names from your Trash Zone and equip them to 1 of your units on the field with [Armed], ignoring Size.",
-              "descriptionDe": "Wähle bis zu 2 Item-Karten mit unterschiedlichen Kartennamen aus deiner Trash-Zone und rüste sie ignorierend der Größe an 1 deiner Einheiten auf dem Feld mit [Bewaffnet] aus.",
+              "descriptionDe": "Wähle bis zu 2 Item-Karten mit unterschiedlichen Kartennamen aus deiner Trash-Zone und rüste sie ohne Rücksicht auf die Größe an 1 deiner Einheiten auf dem Feld mit [Bewaffnet] aus.",
               "descriptionJp": "自分のトラッシュゾーンからカード名が異なるアイテムカードを2枚まで選び、フィールドにいる【アームド】を持つ自分ユニット1枚にサイズを無視して装着する。",
               "sortIndex": 87
             },
@@ -30450,7 +30450,7 @@
               "nameDe": "High Noon",
               "nameJp": "ハイヌーン",
               "descriptionEn": "Choose 1 Item card other than 〈High Noon〉from your Damage Zone and equip it to this unit, ignoring Size. Then choose 1 equipped 〈High Noon〉and place it in your Damage Zone. This unit cannot be equipped with items until the end of this turn.",
-              "descriptionDe": "Wähle 1 andere Item-Karte als 〈High Noon〉aus deiner Schadenszone und rüste sie ignorierend der Größe an dieser Einheit aus. Wähle dann 1 ausgerüstetes 〈High Noon〉und lege es in deine Schadenszone. Diese Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.",
+              "descriptionDe": "Wähle 1 andere Item-Karte als 〈High Noon〉aus deiner Schadenszone und rüste sie ohne Rücksicht auf die Größe an dieser Einheit aus. Wähle dann 1 ausgerüstetes 〈High Noon〉und lege es in deine Schadenszone. Diese Einheit kann bis zum Ende dieses Zuges nicht mit Items ausgerüstet werden.",
               "descriptionJp": "自分のダメージゾーンから〈ハイヌーン〉以外のアイテムカードを1枚選び、このユニットにサイズを無視して装備する。そうしたら、このユニットが装備している〈ハイヌーン〉を1枚選びダメージゾーンに置く。このユニットは、このターン終了時までアイテムを装備できない。",
               "sortIndex": 94
             }
@@ -30526,7 +30526,7 @@
               "nameDe": "Guilty - Disbelief Wave",
               "nameJp": "ギルティ-ディスビリーフウェイブ",
               "descriptionEn": "You may choose 1 of your units on the field and return it to its owner's hand. If you do, this gets Hit +1 until the end of this turn. Until the end of this turn, you cannot place a unit with the same card name and the same original cost as the unit returned by this effect.",
-              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Hit +1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Treffer+1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻すことができる。それならこのターンが終わるまでヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -30676,7 +30676,7 @@
               "nameDe": "Schulkrankenschwester Yulha",
               "nameJp": "保健教師 ユラ",
               "descriptionEn": "Choose 1 other unit of yours on the field, and give it Power+3000 until the end of this turn. You may choose 1 of its effects with [Active: Main] and activate it.\n Based on this unit's Power, choose 1 of the effects below.\n・6000 or more: Choose 1 opposing unit on the field and give it Power-3000 until the end of this turn.\n・9000 or more: Choose 1 other unit of yours on the field and trash it. If you do, choose 1 unit card from your Trash Zone with a different card name than that unit and other than 〈School Nurse Yulha〉with 《Natalon Academy》, and deploy it to an empty Unit Zone of yours, ignoring Size. That unit gets Power+3000, Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Natalon Academy》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・6000 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende dieses Zuges.\n・9000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und trashe sie. Falls du das tust, wähle 1 Einheitenkarte aus deiner Trash-Zone mit einem anderen Kartennamen als diese Einheit und außer 〈Schulkrankenschwester Yulha〉mit 《Natalon-Akademie》, und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit erhält Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Natalon-Akademie》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・6000 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende dieses Zuges.\n・9000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und trashe sie. Falls du das tust, wähle 1 Einheitenkarte aus deiner Trash-Zone mit einem anderen Kartennamen als diese Einheit und außer 〈Schulkrankenschwester Yulha〉mit 《Natalon-Akademie》, und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit erhält Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Natalon-Akademie》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選び発動することができる。\n このユニットのパワーに応じて、以下の効果の中から1つを選ぶ。\n・6000以上:フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-3000。\n・9000以上:フィールドにいる他の自分のユニットを1枚選びトラッシュする。それなら自分のトラッシュゾーンからそのユニットとカード名が異なり〈保健医ユルハ〉以外の《ナタロン学園》を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットはこのターンが終わるまでパワー+3000、ヒット+1。\n\n\nトリガー / このカードをトラッシュする。自分のトラッシュゾーンから《ナタロン学園》を持つユニットカードを1枚選び手札に加える。"
             },
             {
@@ -30901,7 +30901,7 @@
               "nameDe": "Hekate",
               "nameJp": "ヘカテー",
               "descriptionEn": "If trashed by an effect, you may choose 1 unit card with Cost 3 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size. If it is your turn, you may additionally choose 2 cards from your hand and trash them. If you do, process this effect 1 more time.",
-              "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
+              "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
               "descriptionJp": "効果でトラッシュされたなら、自分のトラッシュゾーンからコスト3以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。自分のターンなら、さらに手札を2枚選びトラッシュすることができる。それならこの効果をもう1回だけ処理する。"
             },
             {
@@ -30926,7 +30926,7 @@
               "nameDe": "Wiege des Lebens",
               "nameJp": "命の揺り籠",
               "descriptionEn": "Reveal 4 cards from the top of your deck. Choose 3 unit cards among them with 《Homunculus》and different card names, and deploy them to empty Unit Zones of yours, ignoring Size. Trash the rest. All units deployed by this effect gain \"[Passive] Power+1000 for each 1 Hit this unit has. Trash this unit at the end of this turn\" until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 Skill card with 《Homunculus》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ignorierend der Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のデッキの上からカードを4枚公開する。その中から《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。この効果で配置したすべてのユニットは、このターン終了時まで「【パッシブ】このユニットのヒット1につきパワー+1000。このターンが終わる時、このユニットをトラッシュする」を得る。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つスキルカードを1枚選び手札に加える。"
             },
             {
@@ -30951,7 +30951,7 @@
               "nameDe": "Alabastron",
               "nameJp": "アラバストロン",
               "descriptionEn": "Choose 1 unit card with [Attacker] from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size, and give it Power+2000 until the end of this turn. Trash that unit at the end of this turn. If you do, draw 1 card.",
-              "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
+              "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "自分のトラッシュゾーンから【アタッカー】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置し、このターン終了時までパワー+2000。このターンが終わる時、そのユニットをトラッシュする。そうすればカードを1枚ドローする。"
             },
             {
@@ -31001,7 +31001,7 @@
               "nameDe": "Lily - Kybernetische Fesselung",
               "nameJp": "リリィ-サイバネティックボンディジ",
               "descriptionEn": "If in the Side Unit Zone, you may choose 5 cards without [Trigger] from your Trash Zone and put them on the bottom of your deck in any order. If you do, choose 1 〈Eve〉from your Trash Zone and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size and Cost.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte auf.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte auf.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のトラッシュゾーンから【トリガー】を持たないカードを5枚選び、デッキの一番下に好きな順序で置ける。そうしたら、自分のトラッシュゾーンから〈イブ〉を1枚選び、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してそのカードにアップグレードする。"
             },
             {
@@ -31126,7 +31126,7 @@
               "nameDe": "Lily",
               "nameJp": "リリィ",
               "descriptionEn": "If in the Side Unit Zone, when 〈Eve〉on your field is trashed, you may trash this unit. If you do, choose 1 〈Eve〉from your hand and deploy it to an empty Unit Zone of yours, ignoring Size. That unit is treated as having been upgraded from 〈Eve〉.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉がトラッシュされたら、このユニットをトラッシュできる。そうしたら、自分の手札から〈イブ〉を1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは〈イブ〉からアップグレードされたものとして扱う。"
             },
             {
@@ -31151,7 +31151,7 @@
               "nameDe": "Eve",
               "nameJp": "イヴ",
               "descriptionEn": "〈Eve〉 If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand. You may choose 1 Unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Position: Side], and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉 in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
-              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ignorierend der Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ignorierend der Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
+              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
               "descriptionJp": "〈イブ〉このユニットが〈イブ〉からアップグレードされていたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。自分のトラッシュゾーンからコストが自分のリーダーレベル以下で【ポジション：サイド】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。\n\n\nトリガー／空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。"
             },
             {
@@ -31676,7 +31676,7 @@
               "nameDe": "Willst du was trinken gehen?",
               "nameJp": "一緒に一杯どう?",
               "descriptionEn": "Reveal 1 card from the top of your deck, choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
+              "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
               "descriptionJp": "自分のデッキの上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。"
             },
             {
@@ -31776,7 +31776,7 @@
               "nameDe": "1st Anniversary Sua",
               "nameJp": "1st Anniversary スア",
               "descriptionEn": "Base Side\n You must put Earth cards in your deck. All cards other than Earth must share the same attribute.\n If your Leader Level is 7 or higher, flip this card. If your field has a card other than Earth, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then reveal 1 card from the top of your deck, and you may choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
+              "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードを入れなければならない。大地以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが7以上なら、このカードを反転する。自分のフィールドに大地以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のデッキの一番上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。残りはすべてトラッシュする。"
             },
             {
@@ -32451,7 +32451,7 @@
               "nameDe": "Guilty - Disbelief Wave",
               "nameJp": "ギルティ-ディスビリーフウェイブ",
               "descriptionEn": "You may choose 1 of your units on the field and return it to its owner's hand. If you do, this gets Hit +1 until the end of this turn. Until the end of this turn, you cannot place a unit with the same card name and the same original cost as the unit returned by this effect.",
-              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Hit +1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
+              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Treffer+1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻すことができる。それならこのターンが終わるまでヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。"
             },
             {
@@ -32601,7 +32601,7 @@
               "nameDe": "Schulkrankenschwester Yulha",
               "nameJp": "保健教師 ユラ",
               "descriptionEn": "Choose 1 other unit of yours on the field, and give it Power+3000 until the end of this turn. You may choose 1 of its effects with [Active: Main] and activate it.\n Based on this unit's Power, choose 1 of the effects below.\n・6000 or more: Choose 1 opposing unit on the field and give it Power-3000 until the end of this turn.\n・9000 or more: Choose 1 other unit of yours on the field and trash it. If you do, choose 1 unit card from your Trash Zone with a different card name than that unit and other than 〈School Nurse Yulha〉with 《Natalon Academy》, and deploy it to an empty Unit Zone of yours, ignoring Size. That unit gets Power+3000, Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Natalon Academy》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・6000 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende dieses Zuges.\n・9000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und trashe sie. Falls du das tust, wähle 1 Einheitenkarte aus deiner Trash-Zone mit einem anderen Kartennamen als diese Einheit und außer 〈Schulkrankenschwester Yulha〉mit 《Natalon-Akademie》, und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit erhält Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Natalon-Akademie》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・6000 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende dieses Zuges.\n・9000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und trashe sie. Falls du das tust, wähle 1 Einheitenkarte aus deiner Trash-Zone mit einem anderen Kartennamen als diese Einheit und außer 〈Schulkrankenschwester Yulha〉mit 《Natalon-Akademie》, und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit erhält Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Natalon-Akademie》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選び発動することができる。\n このユニットのパワーに応じて、以下の効果の中から1つを選ぶ。\n・6000以上:フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-3000。\n・9000以上:フィールドにいる他の自分のユニットを1枚選びトラッシュする。それなら自分のトラッシュゾーンからそのユニットとカード名が異なり〈保健医ユルハ〉以外の《ナタロン学園》を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットはこのターンが終わるまでパワー+3000、ヒット+1。\n\n\nトリガー / このカードをトラッシュする。自分のトラッシュゾーンから《ナタロン学園》を持つユニットカードを1枚選び手札に加える。"
             },
             {
@@ -32826,7 +32826,7 @@
               "nameDe": "Hekate",
               "nameJp": "ヘカテー",
               "descriptionEn": "If trashed by an effect, you may choose 1 unit card with Cost 3 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size. If it is your turn, you may additionally choose 2 cards from your hand and trash them. If you do, process this effect 1 more time.",
-              "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
+              "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
               "descriptionJp": "効果でトラッシュされたなら、自分のトラッシュゾーンからコスト3以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。自分のターンなら、さらに手札を2枚選びトラッシュすることができる。それならこの効果をもう1回だけ処理する。"
             },
             {
@@ -32851,7 +32851,7 @@
               "nameDe": "Wiege des Lebens",
               "nameJp": "命の揺り籠",
               "descriptionEn": "Reveal 4 cards from the top of your deck. Choose 3 unit cards among them with 《Homunculus》and different card names, and deploy them to empty Unit Zones of yours, ignoring Size. Trash the rest. All units deployed by this effect gain \"[Passive] Power+1000 for each 1 Hit this unit has. Trash this unit at the end of this turn\" until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 Skill card with 《Homunculus》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ignorierend der Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
+              "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のデッキの上からカードを4枚公開する。その中から《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。この効果で配置したすべてのユニットは、このターン終了時まで「【パッシブ】このユニットのヒット1につきパワー+1000。このターンが終わる時、このユニットをトラッシュする」を得る。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つスキルカードを1枚選び手札に加える。"
             },
             {
@@ -32876,7 +32876,7 @@
               "nameDe": "Alabastron",
               "nameJp": "アラバストロン",
               "descriptionEn": "Choose 1 unit card with [Attacker] from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size, and give it Power+2000 until the end of this turn. Trash that unit at the end of this turn. If you do, draw 1 card.",
-              "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
+              "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "自分のトラッシュゾーンから【アタッカー】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置し、このターン終了時までパワー+2000。このターンが終わる時、そのユニットをトラッシュする。そうすればカードを1枚ドローする。"
             },
             {
@@ -32926,7 +32926,7 @@
               "nameDe": "Lily - Kybernetische Fesselung",
               "nameJp": "リリィ-サイバネティックボンディジ",
               "descriptionEn": "If in the Side Unit Zone, you may choose 5 cards without [Trigger] from your Trash Zone and put them on the bottom of your deck in any order. If you do, choose 1 〈Eve〉from your Trash Zone and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size and Cost.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte auf.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte auf.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のトラッシュゾーンから【トリガー】を持たないカードを5枚選び、デッキの一番下に好きな順序で置ける。そうしたら、自分のトラッシュゾーンから〈イブ〉を1枚選び、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してそのカードにアップグレードする。"
             },
             {
@@ -33051,7 +33051,7 @@
               "nameDe": "Lily",
               "nameJp": "リリィ",
               "descriptionEn": "If in the Side Unit Zone, when 〈Eve〉on your field is trashed, you may trash this unit. If you do, choose 1 〈Eve〉from your hand and deploy it to an empty Unit Zone of yours, ignoring Size. That unit is treated as having been upgraded from 〈Eve〉.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
+              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉がトラッシュされたら、このユニットをトラッシュできる。そうしたら、自分の手札から〈イブ〉を1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは〈イブ〉からアップグレードされたものとして扱う。"
             },
             {
@@ -33076,7 +33076,7 @@
               "nameDe": "Eve",
               "nameJp": "イヴ",
               "descriptionEn": "〈Eve〉 If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand. You may choose 1 Unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Position: Side], and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉 in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
-              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ignorierend der Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ignorierend der Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ignorierend Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
+              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
               "descriptionJp": "〈イブ〉このユニットが〈イブ〉からアップグレードされていたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。自分のトラッシュゾーンからコストが自分のリーダーレベル以下で【ポジション：サイド】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。\n\n\nトリガー／空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。"
             },
             {
@@ -33601,7 +33601,7 @@
               "nameDe": "Willst du was trinken gehen?",
               "nameJp": "一緒に一杯どう?",
               "descriptionEn": "Reveal 1 card from the top of your deck, choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ignorierend der Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
+              "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
               "descriptionJp": "自分のデッキの上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。"
             },
             {
@@ -33701,7 +33701,7 @@
               "nameDe": "1st Anniversary Sua",
               "nameJp": "1st Anniversary スア",
               "descriptionEn": "Base Side\n You must put Earth cards in your deck. All cards other than Earth must share the same attribute.\n If your Leader Level is 7 or higher, flip this card. If your field has a card other than Earth, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then reveal 1 card from the top of your deck, and you may choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ignorierend der Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
+              "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードを入れなければならない。大地以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが7以上なら、このカードを反転する。自分のフィールドに大地以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のデッキの一番上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。残りはすべてトラッシュする。"
             },
             {
