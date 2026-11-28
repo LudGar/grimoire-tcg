@@ -10,8 +10,8 @@ Designed for collectors who want full control over their game definitions, expan
 - **Custom TCG Systems** — Define your own rarities, colors, pull rates, and stat fields (Attack, Defense, Cost, etc.).
 - **Expansion Management** — Organize sets with abbreviations, release dates, series/IP grouping, and custom sections (Booster, Starter, Special, Promo).
 - **Card Catalog** — Add cards with names, numbers, types (Leader/Unit/Skill/Item), elements, images, and effect text. Drag-and-drop reordering.
-- **Collection Tracking** — Mark cards as owned, set quantities, and track duplicates.
-- **Visual Checklists** — Grid view and realistic **Binder view** with ring-bound pages, pocket sizes (4/9/12/16), and cover/divider designer. Click a card in a set's card list to turn to its page and open it.
+- **Collection Tracking** — Mark cards as owned, set quantities, and track duplicates. You change them in the grid view, where each tickmark shows how many you own; the binder and storage box only show them.
+- **Visual Checklists** — Grid view and realistic **Binder view** with ring-bound pages, pocket sizes (4/9/12/16), and cover/divider designer. Click a card in a set's card list to turn to its page and open it; stepping to the next or previous card turns the pages with you.
 - **Storage Box** — Your spare copies (everything beyond the first) stand in a box as edges colored by element, sorted behind rarity dividers. Move across them to flip through and see each card, click to open a card, and copy the whole list as text for trading.
 - **Pull Rate Analytics** — Per-rarity completion bars, theoretical odds, and booster/box counters calculated automatically from your tracked cards.
 - **Search with Quick Add** — Find any card by name (in any of the four languages), number (`bt09 27`) or rarity across all sets, and count it into your collection right there. Press `/` to open it.
@@ -38,7 +38,7 @@ Designed for collectors who want full control over their game definitions, expan
 
 ## eBay Prices
 
-Card tiles (hover a variant tick or the card) and the card detail view show the median asking price
+Card tiles (hover the card, or a variant tick in the grid view) and the card detail view show the median asking price
 of active eBay Buy It Now listings for each printing. Your collection's value - owned copies x that
 median, per expansion and in total - is shown in the expansion stats bar and on Home, along with a
 value-over-time chart.
