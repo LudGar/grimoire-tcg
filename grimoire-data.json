@@ -990,7 +990,7 @@
               "element": "화염",
               "rarityId": "r-mtao4tlf40st",
               "number": "BT01-020",
-              "description": "필드에 있는 를 가진 유닛을 1장 고른다. 이 턴이 끝날 때까지 그 유닛은  관통[1](이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.",
+              "description": "필드에 있는 를 가진 자신 유닛을 1장 고른다. 이 턴이 끝날 때까지 그 유닛은  관통[1](이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.",
               "image": "nivel/CARDS/BT01/5abf82a892f0549c26939bd53be4bda8_fGuS2kPV_36739e7802db00e8ef3560907e710fa97550cbf2.webp",
               "stats": {
                 "f-mtao4tlgdbbn": 1,
@@ -1003,9 +1003,9 @@
               "nameEn": "Wild Tooth",
               "nameDe": "Wilder Zahn",
               "nameJp": "ワイルドトゥース",
-              "descriptionEn": "Choose 1 unit on the field with [Attacker]. Until the end of this turn, that unit gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent).",
-              "descriptionDe": "Wähle 1 Einheit auf dem Feld mit [Angreifer]. Bis zum Ende dieses Zuges erhält diese Einheit [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).",
-              "descriptionJp": "フィールドにいる【アタッカー】を持つユニットを1枚選ぶ。このターンが終わるまでそのユニットは【アタッカー】貫通[1](このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える)を得る。"
+              "descriptionEn": "Choose 1 of your units on the field with [Attacker]. Until the end of this turn, that unit gains [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent).",
+              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit [Angreifer]. Bis zum Ende dieses Zuges erhält diese Einheit [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu).",
+              "descriptionJp": "フィールドにいる【アタッカー】を持つ自分ユニットを1枚選ぶ。このターンが終わるまでそのユニットは【アタッカー】貫通[1](このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える)を得る。"
             },
             {
               "id": "c-mtao4tlg5wwo",
