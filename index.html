@@ -221,6 +221,11 @@
   .nav-tab .nav-cur{ color:var(--accent-ink); font-weight:700; letter-spacing:.04em; }
   .nav-tab .nav-chev{ font-size:9px; color:var(--ink3); }
   .nav-search{ display:none; }
+  /* the open set's name, IP and date: right of the tabs, on their own line when there is no room */
+  .nav-row{ flex-wrap:wrap; }
+  .set-title{ display:flex; align-items:center; gap:10px; min-width:0; }
+  .nav-title{ margin-left:auto; min-height:44px; white-space:nowrap; }
+  .bar-title{ display:none; }
   .nav-back{ position:fixed; inset:0; z-index:39; background:rgba(0,0,0,.35); }
   .nav-panel{ position:absolute; left:0; right:0; top:100%; max-height:calc(100vh - 130px); overflow-y:auto; background:var(--panel);
     border-bottom:1px solid var(--line2); box-shadow:0 22px 40px rgba(0,0,0,.45); animation:navDrop .18s ease; }
@@ -252,6 +257,44 @@
   /* ================= the open set: title and filters, third header row ================= */
   .set-bar{ position:relative; z-index:1; border-top:1px solid var(--line); }
   .set-tools{ max-width:1600px; margin:0 auto; padding:8px 24px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+
+  .binder-page{ container-type:inline-size; }
+  @container (max-width:460px){
+    .divider-page{ padding:14px 8px !important; }
+    .divider-page > :first-child > :first-child{ font-size:17px !important; }
+    .divider-page > :first-child > :nth-child(2){ margin-top:6px !important; }
+    .divider-page > :nth-child(2){ margin-top:10px !important; gap:5px !important; }
+    .divider-page > :nth-child(2) > div > div:first-child > :first-child, .divider-page .dl-row > :first-child{ width:4px !important; }
+    .divider-page > :nth-child(2) > div > div:first-child > :nth-child(2), .divider-page .dl-row > :nth-child(2){ flex-basis:46px !important; padding-left:3px !important; padding-right:1px !important; font-size:8px !important; }
+    .divider-page > :nth-child(2) > div > div:first-child > :nth-child(3){ padding-left:3px !important; overflow:hidden; white-space:nowrap; }
+    .divider-page .dl-row > :nth-child(3){ min-width:0; padding-left:3px !important; padding-right:2px !important; font-size:9px !important; letter-spacing:-.02em; }
+  }
+
+  @container (max-width:320px){
+    .divider-page > :nth-child(2){ flex-direction:column !important; }
+    .divider-page > :nth-child(2) > div{ flex:none !important; }
+  }
+
+  .binder-tools{ flex:1 1 auto; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px; }
+
+  /* binder: one shape for every pocket size, as wide as the window allows but never taller than the
+     room between the header and the bottom bar; its pages never grow with what is on them */
+  .app-main:has(.binder-frame){ padding-top:14px !important; }
+  .binder-frame{ --binder-h:max(300px, 100vh - var(--head-h, 220px) - var(--foot-h, 137px) - 90px);
+    width:min(100%, var(--binder-h) * 1.56); aspect-ratio:1.56; min-height:0; margin:0 auto; }
+  .binder-page{ position:relative; flex:1 1 0; min-width:0; min-height:0; overflow:hidden; }
+  .binder-page > *{ position:absolute; inset:0; box-sizing:border-box; width:auto !important; height:auto !important; min-height:0 !important; }
+  .page-fill{ display:flex; align-items:stretch; gap:1.8%; padding:2.4%; }
+  .pocket-area{ flex:1; min-width:0; min-height:0; container-type:size; display:flex; align-items:center; justify-content:center; }
+  .pocket-grid{ flex:none; }
+  .pocket-grid .tile-card > div{ container-type:inline-size; }
+  @container (max-width:150px){
+    .pocket-grid .tile-overlay{ padding:16px 6px 6px !important; }
+    .pocket-grid .tile-overlay > :nth-child(n+3){ display:none !important; }
+    .pocket-grid .tile-overlay > :first-child{ font-size:10.5px !important; margin-bottom:2px !important; }
+    .pocket-grid .tile-overlay > :nth-child(2) > :first-child{ font-size:9px !important; white-space:nowrap; }
+    .pocket-grid .tile-overlay > :nth-child(2) > :last-child > :last-child{ display:none; }
+  }
 
   /* list view: one row per card number */
   .list-view{ display:grid; gap:8px 14px; align-items:start; }
@@ -299,6 +342,10 @@
     .app-header::before{ display:none; }
     .set-bar{ margin-top:-12px; margin-bottom:12px; z-index:auto; }
     .set-tools{ padding:10px 12px; gap:8px; }
+    .nav-title{ display:none; }
+    .bar-title{ display:flex; flex-basis:100%; flex-wrap:wrap; gap:8px; }
+    .set-tools > span[style="flex:1"]{ display:none; }
+    .binder-tools{ flex-basis:100%; justify-content:flex-start; gap:8px; }
     .list-view{ grid-template-columns:minmax(0,1fr) !important; }
     .list-row{ flex-direction:column; align-items:flex-start; gap:8px; padding:10px; }
     .list-text{ flex:none; }
@@ -325,9 +372,11 @@
     .card-grid{ grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:10px !important; }
 
     .binder-frame{ flex-direction:column !important; gap:8px !important; }
-    .binder-page{ flex:none !important; width:100%; max-width:none !important; border-radius:12px !important; }
-    .binder-page:has(.pocket-grid){ padding:8px !important; }
-    .pocket-grid{ gap:6px !important; }
+    /* on a phone the two pages stand under each other, each as wide as the screen */
+    .binder-frame{ width:100%; aspect-ratio:auto; }
+    .binder-page{ flex:none !important; width:100%; min-height:200px; border-radius:12px !important; }
+    .binder-page:has(> *){ aspect-ratio:0.78; min-height:0; }
+    .page-fill{ padding:8px; }
     .binder-rings{ display:none !important; }
 
     .set-footer{ position:static !important; margin-top:18px; padding:12px !important; border:1px solid var(--line) !important; border-radius:12px; backdrop-filter:none !important; }
@@ -567,6 +616,20 @@
           <sc-for list="{{ navGroups }}" as="g" hint-placeholder-count="2">
             <button class="nav-tab nav-group {{ g.cls }}" onClick="{{ g.onToggle }}" aria-haspopup="true" aria-expanded="{{ g.expanded }}"><span>{{ g.label }}</span><span class="nav-cur">{{ g.current }}</span><i class="nav-chev {{ g.chevron }}"></i></button>
           </sc-for>
+          <sc-if value="{{ collectorHasExp }}" hint-placeholder-val="{{ false }}">
+            <div class="set-title nav-title">
+            <span style="font-family:var(--display);font-size:15px;font-weight:600;color:var(--accent-ink)">{{ collectorExpName }}</span>
+            <sc-if value="{{ collectorExpHasIP }}" hint-placeholder-val="{{ true }}">
+              <span style="font-size:10px;font-weight:700;letter-spacing:.05em;color:{{ collectorExpIPColor }};background:color-mix(in srgb,{{ collectorExpIPColor }} 16%,transparent);padding:3px 9px;border-radius:5px;margin-right:4px">{{ collectorExpIP }}</span>
+            </sc-if>
+            <sc-if value="{{ collectorExpSoon }}" hint-placeholder-val="{{ false }}">
+              <span style="font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-accent);background:var(--accent);padding:3px 9px;border-radius:5px;margin-right:4px">{{ collectorExpSoonLabel }}</span>
+            </sc-if>
+            <sc-if value="{{ collectorExpReleased }}" hint-placeholder-val="{{ false }}">
+              <span class="set-released" style="font-size:11px;color:var(--ink3);white-space:nowrap;margin-right:4px"><i class="fa-regular fa-calendar" style="margin-right:5px"></i>{{ collectorExpReleasedLabel }}</span>
+            </sc-if>
+            </div>
+          </sc-if>
           <button class="nav-search" onClick="{{ openSearch }}" aria-label="{{ L.searchW }}"><i class="fa-solid fa-magnifying-glass"></i></button>
         </div>
         <sc-if value="{{ navPanelOpen }}" hint-placeholder-val="{{ false }}">
@@ -588,6 +651,7 @@
     <sc-if value="{{ collectorHasExp }}" hint-placeholder-val="{{ false }}">
       <div class="set-bar">
           <div class="set-tools">
+            <div class="set-title bar-title">
             <span style="font-family:var(--display);font-size:15px;font-weight:600;color:var(--accent-ink)">{{ collectorExpName }}</span>
             <sc-if value="{{ collectorExpHasIP }}" hint-placeholder-val="{{ true }}">
               <span style="font-size:10px;font-weight:700;letter-spacing:.05em;color:{{ collectorExpIPColor }};background:color-mix(in srgb,{{ collectorExpIPColor }} 16%,transparent);padding:3px 9px;border-radius:5px;margin-right:4px">{{ collectorExpIP }}</span>
@@ -598,6 +662,7 @@
             <sc-if value="{{ collectorExpReleased }}" hint-placeholder-val="{{ false }}">
               <span class="set-released" style="font-size:11px;color:var(--ink3);white-space:nowrap;margin-right:4px"><i class="fa-regular fa-calendar" style="margin-right:5px"></i>{{ collectorExpReleasedLabel }}</span>
             </sc-if>
+            </div>
             <div class="rar-wrap">
               <button class="rar-btn {{ rarityBtnClass }}" onClick="{{ toggleRarityMenu }}" aria-haspopup="true" aria-expanded="{{ rarityMenuExpanded }}" title="{{ rarityFilterTitle }}">
                 <span class="rar-label">{{ rarityFilterLabel }}</span>
@@ -625,9 +690,9 @@
             <sc-for list="{{ ownFilters }}" as="f" hint-placeholder-count="4">
               <button onClick="{{ f.onClick }}" style="{{ f.style }}">{{ f.name }}<span style="opacity:.6;margin-left:6px">{{ f.count }}</span></button>
             </sc-for>
-            <sc-if value="{{ noCardSize }}" hint-placeholder-val="{{ false }}"><span style="margin-left:auto"></span></sc-if>
+            <span style="flex:1"></span>
             <sc-if value="{{ hasCardSize }}" hint-placeholder-val="{{ true }}">
-            <div class="size-ctl" style="margin-left:auto;display:flex;align-items:center;gap:8px" title="{{ L.cardSize }}">
+            <div class="size-ctl" style="display:flex;align-items:center;gap:8px" title="{{ L.cardSize }}">
               <i class="fa-solid fa-up-right-and-down-left-from-center" style="font-size:11px;color:var(--ink2);opacity:.7"></i>
               <input type="range" min="0" max="100" step="10" list="cardSizeTicks" value="{{ cardSizeValue }}" onChange="{{ onCardSizeChange }}" style="width:110px;accent-color:var(--accent);cursor:pointer">
               <datalist id="cardSizeTicks">
@@ -636,6 +701,17 @@
               <span style="font-size:12px;color:var(--ink3);font-weight:600;min-width:44px">{{ cardSizeLabel }}</span>
             </div>
             </sc-if>
+            <sc-if value="{{ hasCardSize }}" hint-placeholder-val="{{ true }}">
+              <button onClick="{{ toggleHoloTiles }}" title="{{ L.holoViewW }}" style="{{ holoTilesStyle }}"><i class="fa-solid fa-wand-magic-sparkles"></i></button>
+            </sc-if>
+            <div style="display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:3px">
+              <button onClick="{{ setGridView }}" title="Grid view" style="{{ gridViewBtnStyle }}"><i class="fa-solid fa-table-cells-large"></i></button>
+              <button onClick="{{ setListView }}" title="{{ L.listViewW }}" aria-label="{{ L.listViewW }}" style="{{ listViewBtnStyle }}"><i class="fa-solid fa-list"></i></button>
+              <button onClick="{{ setBinderView }}" title="Binder view" style="{{ binderViewBtnStyle }}"><i class="fa-solid fa-book-open"></i></button>
+              <button onClick="{{ setBoxView }}" title="{{ L.boxViewW }}" aria-label="{{ L.boxViewW }}" style="{{ boxViewBtnStyle }}"><i class="fa-solid fa-box-archive"></i></button>
+            </div>
+            <sc-if value="{{ isBinder }}" hint-placeholder-val="{{ false }}">
+            <div class="binder-tools">
             <sc-if value="{{ isBinder }}" hint-placeholder-val="{{ false }}">
               <div class="pocket-sizes" style="display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:3px">
                 <sc-for list="{{ pocketOptions }}" as="p" hint-placeholder-count="4">
@@ -646,7 +722,7 @@
             <sc-if value="{{ isBinder }}" hint-placeholder-val="{{ false }}">
               <button onClick="{{ toggleCoverView }}" title="{{ L.viewCover }}" style="{{ coverToggleStyle }}"><i class="fa-solid fa-bookmark"></i></button>
             </sc-if>
-            <sc-if value="{{ hasCardSize }}" hint-placeholder-val="{{ true }}">
+            <sc-if value="{{ isBinder }}" hint-placeholder-val="{{ false }}">
               <button onClick="{{ toggleHoloTiles }}" title="{{ L.holoViewW }}" style="{{ holoTilesStyle }}"><i class="fa-solid fa-wand-magic-sparkles"></i></button>
             </sc-if>
             <sc-if value="{{ isBinder }}" hint-placeholder-val="{{ false }}">
@@ -659,12 +735,8 @@
                 </div>
               </sc-if>
             </sc-if>
-            <div style="display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:3px">
-              <button onClick="{{ setGridView }}" title="Grid view" style="{{ gridViewBtnStyle }}"><i class="fa-solid fa-table-cells-large"></i></button>
-              <button onClick="{{ setListView }}" title="{{ L.listViewW }}" aria-label="{{ L.listViewW }}" style="{{ listViewBtnStyle }}"><i class="fa-solid fa-list"></i></button>
-              <button onClick="{{ setBinderView }}" title="Binder view" style="{{ binderViewBtnStyle }}"><i class="fa-solid fa-book-open"></i></button>
-              <button onClick="{{ setBoxView }}" title="{{ L.boxViewW }}" aria-label="{{ L.boxViewW }}" style="{{ boxViewBtnStyle }}"><i class="fa-solid fa-box-archive"></i></button>
             </div>
+            </sc-if>
           </div>
       </div>
     </sc-if>
@@ -779,7 +851,7 @@
                   <div style="width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ coverInsideBg }}"></div>
                 </sc-if>
                 <sc-if value="{{ showDivider }}" hint-placeholder-val="{{ false }}">
-                  <div style="width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ dividerPage.bg }};display:flex;flex-direction:column;align-items:center;justify-content:{{ dividerPage.containerJustify }};text-align:center;padding:24px 20px;overflow-y:{{ dividerPage.containerOverflow }}">
+                  <div class="divider-page" style="width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ dividerPage.bg }};display:flex;flex-direction:column;align-items:center;justify-content:{{ dividerPage.containerJustify }};text-align:center;padding:24px 20px;overflow-y:{{ dividerPage.containerOverflow }}">
                     <div style="flex-shrink:0">
                       <div style="font-family:var(--display);font-weight:700;font-size:26px;color:{{ dividerPage.textColor }};line-height:1.3">{{ dividerPage.title }}</div>
                       <sc-if value="{{ dividerPage.hasSubtitle }}" hint-placeholder-val="{{ true }}">
@@ -821,8 +893,9 @@
                   </div>
                 </sc-if>
                 <sc-if value="{{ hasLeftPage }}" hint-placeholder-val="{{ false }}">
-                  <div style="display:flex;gap:16px;align-items:stretch">
-                  <div class="pocket-grid" style="display:grid;grid-template-columns:{{ gridCols }};gap:{{ gridGap }};align-items:start;flex:1;min-width:0">
+                  <div class="page-fill">
+                  <div class="pocket-area">
+                  <div class="pocket-grid" style="display:grid;grid-template-columns:{{ gridCols }};gap:{{ gridGap }};align-items:start">
                     <sc-for list="{{ leftGridTiles }}" as="t" hint-placeholder-count="9">
                       <sc-if value="{{ t.empty }}" hint-placeholder-val="{{ false }}">
                         <div style="position:relative;aspect-ratio:5/7;border-radius:14px;border:1.5px dashed var(--line2);background:var(--inset);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;opacity:.5">
@@ -859,6 +932,7 @@
                       </sc-if>
                     </sc-for>
                   </div>
+                  </div>
                   <div class="binder-rings" style="display:flex;flex-direction:column;justify-content:space-around;padding:20px 0;flex-shrink:0">
                     <sc-for list="{{ binderRings }}" as="r" hint-placeholder-count="3">
                       <div style="width:13px;height:13px;border-radius:50%;background:var(--bg);border:1px solid var(--line2);box-shadow:inset 0 2px 3px rgba(0,0,0,.6)"></div>
@@ -879,13 +953,14 @@
                   </div>
                 </sc-if>
                 <sc-if value="{{ hasRightPage }}" hint-placeholder-val="{{ true }}">
-                  <div style="display:flex;gap:16px;align-items:stretch">
+                  <div class="page-fill">
                   <div class="binder-rings" style="display:flex;flex-direction:column;justify-content:space-around;padding:20px 0;flex-shrink:0">
                     <sc-for list="{{ binderRings }}" as="r" hint-placeholder-count="3">
                       <div style="width:13px;height:13px;border-radius:50%;background:var(--bg);border:1px solid var(--line2);box-shadow:inset 0 2px 3px rgba(0,0,0,.6)"></div>
                     </sc-for>
                   </div>
-                  <div class="pocket-grid" style="display:grid;grid-template-columns:{{ gridCols }};gap:{{ gridGap }};align-items:start;flex:1;min-width:0">
+                  <div class="pocket-area">
+                  <div class="pocket-grid" style="display:grid;grid-template-columns:{{ gridCols }};gap:{{ gridGap }};align-items:start">
                     <sc-for list="{{ rightGridTiles }}" as="t" hint-placeholder-count="9">
                       <sc-if value="{{ t.empty }}" hint-placeholder-val="{{ false }}">
                         <div style="position:relative;aspect-ratio:5/7;border-radius:14px;border:1.5px dashed var(--line2);background:var(--inset);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;opacity:.5">
@@ -923,10 +998,13 @@
                     </sc-for>
                   </div>
                   </div>
+                  </div>
                 </sc-if>
               </div>
             </div>
-            <div class="pager-room"></div>
+            <sc-if value="{{ showPagination }}" hint-placeholder-val="{{ true }}">
+              <div class="pager-room"></div>
+            </sc-if>
             <sc-if value="{{ showCoverPages }}" hint-placeholder-val="{{ false }}">
               <div style="display:flex;justify-content:center;margin-top:18px">
                 <button onClick="{{ toggleCoverView }}" style="padding:10px 20px;border-radius:8px;border:none;background:var(--accent);color:var(--on-accent);font-size:13px;font-weight:600;cursor:pointer"><i class="fa-solid fa-book-open" style="margin-right:8px"></i>{{ L.openBinder }}</button>
@@ -951,16 +1029,12 @@
             </sc-if>
             <div style="max-width:1240px;margin:0 auto">
               <div class="foot-row" style="display:flex;align-items:center;gap:16px">
-                <span style="font-family:var(--display);font-size:13px;font-weight:600;white-space:nowrap;flex-shrink:0">{{ collectorExpName }}</span>
+                <span title="{{ footTotalTip }}" style="font-family:var(--display);font-size:13px;font-weight:600;white-space:nowrap;flex-shrink:0">{{ stats.total }} {{ L.totalCards }}</span>
                 <div class="foot-bar" style="flex:1;height:6px;background:var(--raise);border-radius:3px;overflow:hidden;min-width:60px;display:flex">
                   <sc-for list="{{ rarityBarRows }}" as="rb" hint-placeholder-count="4">
                     <div title="{{ rb.tooltip }}" style="height:100%;background:{{ rb.color }};width:{{ rb.widthPct }};flex-shrink:0;transition:width .6s ease"></div>
                   </sc-for>
                 </div>
-                <span style="font-size:12px;color:var(--ink3);white-space:nowrap;flex-shrink:0">{{ stats.total }} {{ L.totalCards }}</span>
-                <span style="font-size:12px;color:var(--ok);white-space:nowrap;flex-shrink:0">{{ stats.owned }} {{ L.ownedW }}</span>
-                <span style="font-size:12px;color:var(--danger);white-space:nowrap;flex-shrink:0">{{ stats.missing }} {{ L.missingW }}</span>
-                <span style="font-size:12px;color:var(--accent-ink);white-space:nowrap;flex-shrink:0">{{ stats.dupes }} {{ L.dupes }}</span>
                 <span style="font-size:13px;font-weight:700;font-family:var(--display);white-space:nowrap;flex-shrink:0">{{ stats.pct }}%</span>
               </div>
               <div class="foot-row" style="display:flex;align-items:center;gap:16px;margin-top:9px">
@@ -973,25 +1047,26 @@
                 <span style="font-size:13px;font-weight:700;font-family:var(--display);white-space:nowrap;flex-shrink:0">{{ uniqueStats.pct }}%</span>
               </div>
               <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)">
-                <span style="font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.08em;flex-shrink:0">{{ L.boosters }}</span>
-                <span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;font-family:var(--display)" title="{{ L.calcFromCards }}"><i class="fa-solid fa-calculator" style="font-size:10px;color:var(--ink3)"></i>{{ boosterTracker.opened }}</span>
-                <span style="font-size:11px;color:var(--ink3)">{{ L.boostersOpenedW }}</span>
-                <span style="width:1px;height:16px;background:var(--line)"></span>
-                <span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;font-family:var(--display)" title="{{ L.calcFromCards }}"><i class="fa-solid fa-calculator" style="font-size:10px;color:var(--ink3)"></i>{{ boosterTracker.boxes }}</span>
-                <span style="font-size:11px;color:var(--ink3)">{{ L.boxesOwned }}</span>
-                <sc-if value="{{ boosterTracker.hasBoosterRemainder }}" hint-placeholder-val="{{ false }}">
-                  <span style="font-size:11px;color:var(--accent-ink);font-weight:600">(+{{ boosterTracker.boosterRemainder }} {{ L.boostersOpenedW }})</span>
-                </sc-if>
-                <span style="font-size:11px;color:var(--ink3);margin-left:auto">{{ boosterTracker.fromCardsLabel }}</span>
-              </div>
-              <sc-if value="{{ hasPrices }}" hint-placeholder-val="{{ false }}">
-                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)">
+                <sc-if value="{{ hasPrices }}" hint-placeholder-val="{{ false }}">
                   <span style="font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.08em;flex-shrink:0">{{ L.valueW }}</span>
                   <span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;font-family:var(--display);color:var(--accent-ink)"><i class="fa-solid fa-coins" style="font-size:10px"></i>{{ expValue.value }}</span>
                   <span style="font-size:11px;color:var(--ink3)">{{ expValue.detail }}</span>
-                  <span style="font-size:11px;color:var(--ink3);margin-left:auto">{{ expValue.setValue }}</span>
+                </sc-if>
+                <div title="{{ boosterTracker.tip }}" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 auto">
+                  <span style="font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.08em;flex-shrink:0">{{ L.boosters }}</span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;font-family:var(--display)"><i class="fa-solid fa-calculator" style="font-size:10px;color:var(--ink3)"></i>{{ boosterTracker.opened }}</span>
+                  <span style="font-size:11px;color:var(--ink3)">{{ L.boostersOpenedW }}</span>
+                  <span style="width:1px;height:16px;background:var(--line)"></span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;font-family:var(--display)"><i class="fa-solid fa-calculator" style="font-size:10px;color:var(--ink3)"></i>{{ boosterTracker.boxes }}</span>
+                  <span style="font-size:11px;color:var(--ink3)">{{ L.boxesOwned }}</span>
+                  <sc-if value="{{ boosterTracker.hasBoosterRemainder }}" hint-placeholder-val="{{ false }}">
+                    <span style="font-size:11px;color:var(--accent-ink);font-weight:600">(+{{ boosterTracker.boosterRemainder }} {{ L.boostersOpenedW }})</span>
+                  </sc-if>
                 </div>
-              </sc-if>
+                <sc-if value="{{ hasPrices }}" hint-placeholder-val="{{ false }}">
+                  <span style="font-size:11px;color:var(--ink3)">{{ expValue.setValue }}</span>
+                </sc-if>
+              </div>
             </div>
           </div>
         </sc-if>
@@ -2796,7 +2871,23 @@ class Component extends DCLogic {
   readLocalState(){
     try{ const raw=localStorage.getItem(Component.LS_KEY); return raw?JSON.parse(raw):{}; }catch(e){ return {}; }
   }
-  componentDidUpdate(){ this.rememberView(); this.syncHistory(); }
+  componentDidUpdate(){ this.rememberView(); this.syncHistory(); this.watchBinderRoom(); }
+
+  // The binder is as tall as the room between the header and the bottom bar. Both change height
+  // with the view, the language and the window, so they are measured into CSS variables.
+  watchBinderRoom(){
+    if(!window.ResizeObserver) return;
+    const head=document.querySelector('.app-header'), foot=document.querySelector('.set-footer');
+    if(head===this._roomHead&&foot===this._roomFoot) return;
+    this._roomHead=head; this._roomFoot=foot;
+    const measure=()=>{ const st=document.documentElement.style;
+      if(head) st.setProperty('--head-h',head.offsetHeight+'px');
+      if(foot) st.setProperty('--foot-h',foot.offsetHeight+'px'); };
+    if(this._roomWatch) this._roomWatch.disconnect();
+    this._roomWatch=new ResizeObserver(measure);
+    [head,foot].forEach(el=>{ if(el) this._roomWatch.observe(el); });
+    measure();
+  }
 
   // ---------- back button and links ----------
   // Each layer on top of the page (card, search, dialog, enlarged holo card, menu) holds one
@@ -4053,7 +4144,7 @@ class Component extends DCLogic {
           v.isBinder=viewMode==='binder';
           v.isBox=viewMode==='box';
           v.isList=viewMode==='list';
-          v.hasCardSize=!v.isBox&&!v.isList; v.noCardSize=!v.hasCardSize;
+          v.hasCardSize=!v.isBox&&!v.isList&&!v.isBinder;
           v.binderRings=Array.from({length:6},(_,i)=>({id:i}));
           const viewToggleBtn=(active)=>`width:34px;height:30px;border-radius:6px;border:none;cursor:pointer;font-size:13px;background:${active?'var(--accent)':'transparent'};color:${active?'var(--on-accent)':'var(--ink3)'}`;
           v.gridViewBtnStyle=viewToggleBtn(!v.isBinder&&!v.isBox&&!v.isList);
@@ -4092,7 +4183,7 @@ class Component extends DCLogic {
           v.stackToggleKnobStyle=this.parseStyle(`width:16px;height:16px;border-radius:50%;background:#fff;position:absolute;top:3px;left:${stackChoice?'21px':'3px'};transition:all .2s`);
           v.toggleStackVariants=()=>this.setState({collectorStackVariants:!stackChoice,collectorSpread:0});
           // ---- layout styles: cards target their native scan resolution, but scale down to fit the viewport ----
-          const NATIVE_CARD_W=370, PANEL_PAD=24, PANEL_GAP=18;
+          const NATIVE_CARD_W=370;
           // ---- grid-only control: card size slider (0 = dynamic/responsive, 10-100 = fixed % of native scan width) ----
           // defaults to a fixed 70% until the user explicitly picks a size (including Dynamic, which is 0 - so
           // this can't use `||` since that would treat an explicit 0 as unset and snap back to 70)
@@ -4102,16 +4193,15 @@ class Component extends DCLogic {
           v.onCardSizeChange=(e)=>this.setState({collectorCardSize:parseInt(e.target.value,10)});
           const effectiveCardW=cardSizeVal>0?Math.round(NATIVE_CARD_W*cardSizeVal/100):NATIVE_CARD_W;
           if(v.isBinder){
-            v.gridCols=cardSizeVal>0?`repeat(${pocketCols},minmax(0,${effectiveCardW}px))`:`repeat(${pocketCols},minmax(0,1fr))`;
-          } else if(cardSizeVal>0){
-            v.gridCols=`repeat(auto-fill,${effectiveCardW}px)`;
+            // the binder has one shape; the cards take whatever size lets this many pockets fit a page
+            const rows=Math.ceil(pocketSize/pocketCols), gap=2;
+            v.gridCols=`repeat(${pocketCols},min((100cqw - ${(pocketCols-1)*gap}cqw) / ${pocketCols}, (100cqh - ${(rows-1)*gap}cqw) / ${rows} * 5 / 7))`;
+            v.gridGap=gap+'cqw';
           } else {
-            v.gridCols=`repeat(auto-fill,minmax(min(${NATIVE_CARD_W}px,100%),1fr))`;
+            v.gridCols=cardSizeVal>0?`repeat(auto-fill,${effectiveCardW}px)`:`repeat(auto-fill,minmax(min(${NATIVE_CARD_W}px,100%),1fr))`;
+            v.gridGap='18px';
           }
-          v.gridGap=PANEL_GAP+'px';
-          v.binderFrameStyle=v.isBinder?'display:flex;align-items:stretch;justify-content:center;gap:4px;width:100%':'display:block';
-          const RING_COL_W=13, RING_GAP=16; // extra room so the ring-hole column never squeezes/overlaps the card grid
-          const pageWidthPx=pocketCols*effectiveCardW+(pocketCols-1)*PANEL_GAP+2*PANEL_PAD+RING_COL_W+RING_GAP;
+          v.binderFrameStyle='display:flex;align-items:stretch;justify-content:center;gap:4px';
           // ---- pull-rate breakdown: based on total copies pulled (uniques + duplicates) ----
           // totalPulled also feeds the "% of pulls" badge shown on owned card tiles further below
           let totalPulled=0; cexp.cards.forEach(c=>{ const en=bucket[c.id]; if(en&&en.owned) totalPulled+=(en.qty||0); });
@@ -4128,6 +4218,7 @@ class Component extends DCLogic {
               tooltip:`${r.name} — ${uniq}/${cardsR.length} ${this.t('ownedW')}${copies?' · '+copiesLabel:''}${targetLabel?' · '+targetLabel:''}`};
           });
           v.editPullRates=()=>this.openPullRatesModal();
+          v.footTotalTip=`${v.stats.owned} ${this.t('ownedW')} · ${v.stats.missing} ${this.t('missingW')} · ${v.stats.dupes} ${this.t('dupes')}`;
           // ---- booster tracker: fully calculated from the cards you've tracked (totalPulled,
           // already computed above for the pull-rate breakdown) - no manual counters at all.
           // cards -> boosters (cardRemainder = cards short of the next booster), then
@@ -4142,6 +4233,7 @@ class Component extends DCLogic {
             hasBoosterRemainder:boosterRemainder>0,
             fromCardsLabel:this.fmt(this.t('fromCardsTracked'),totalPulled)+(cardRemainder?` · ${this.fmt(this.t('extraCards'),cardRemainder)}`:'')
           };
+          v.boosterTracker.tip=`${this.t('calcFromCards')} · ${v.boosterTracker.fromCardsLabel}`;
           const baseKey=(c)=>{ const m=(c.number||'').match(/[A-Z]+\d+-\d+/i); return m?m[0]:(c.number||c.id); };
           const isPar=(c)=>Component.isParallelRarity(c.rarityId,cs);
           // same order the Builder shows - numeric by default, or the manually dragged order once
@@ -4356,7 +4448,8 @@ class Component extends DCLogic {
               const i=allTiles.findIndex(t=>t.card.id===card.id); if(i<0) return;
               const target=Math.ceil(Math.floor(i/pocketSize)/2);
               this.setState({collectorSpread:target,collectorSpot:{id:card.id,spread:target}},()=>{
-                const el=document.querySelector('.tile-card.spot'); if(el) el.scrollIntoView({block:'center'});
+                const el=document.querySelector('.tile-card.spot');
+                if(el&&window.matchMedia('(max-width:720px)').matches) el.scrollIntoView({block:'center'}); else this.toTop();
                 if(then) then();
               });
             };
@@ -4390,8 +4483,8 @@ class Component extends DCLogic {
             v.binderNextStyle=this.parseStyle('padding:10px 18px;border-radius:8px;border:none;background:var(--accent);color:var(--on-accent);font-size:13px;font-weight:600;cursor:pointer'+(nextDisabled?';opacity:.35;cursor:default':''));
             v.binderPrev=()=>{ if(!prevDisabled) this.setState({collectorSpread:spread-1,collectorSpot:null}); };
             v.binderNext=()=>{ if(!nextDisabled) this.setState({collectorSpread:spread+1,collectorSpot:null}); };
-            v.leftPanelStyle=`flex:1 1 0;max-width:${pageWidthPx}px;min-width:0;background:${v.hasLeftPage?'linear-gradient(180deg,var(--panel),var(--row))':'var(--row)'};border:1px solid var(--line);border-radius:18px 6px 6px 18px;padding:${v.hasLeftPage?PANEL_PAD+'px':'0'};min-height:200px`;
-            v.rightPanelStyle=`flex:1 1 0;max-width:${pageWidthPx}px;min-width:0;background:${v.hasRightPage?'linear-gradient(180deg,var(--panel),var(--row))':'var(--row)'};border:1px solid var(--line);border-radius:6px 18px 18px 6px;padding:${v.hasRightPage?PANEL_PAD+'px':'0'};min-height:200px`;
+            v.leftPanelStyle=`background:${v.hasLeftPage?'linear-gradient(180deg,var(--panel),var(--row))':'var(--row)'};border:1px solid var(--line);border-radius:18px 6px 6px 18px`;
+            v.rightPanelStyle=`background:${v.hasRightPage?'linear-gradient(180deg,var(--panel),var(--row))':'var(--row)'};border:1px solid var(--line);border-radius:6px 18px 18px 6px`;
           } else if(!v.isList){
             v.gridTiles=allTiles;
             v.pagePanelStyle='background:transparent;border:none;padding:0';
