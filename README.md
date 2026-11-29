@@ -12,6 +12,7 @@ Designed for collectors who want full control over their game definitions, expan
 - **Card Catalog** — Add cards with names, numbers, types (Leader/Unit/Skill/Item), elements, images, and effect text. Drag-and-drop reordering.
 - **Collection Tracking** — Mark cards as owned, set quantities, and track duplicates. You change them in the grid view, where each tickmark shows how many you own; the binder and storage box only show them.
 - **Visual Checklists** — Grid view and realistic **Binder view** with ring-bound pages, pocket sizes (4/9/12/16), and cover/divider designer. Click a card in a set's card list to turn to its page and open it; stepping to the next or previous card turns the pages with you.
+- **Themes** — Five built-in themes, plus one of your own: pick a background and an accent, and the rest is worked out so text stays readable. Kept in this browser.
 - **Storage Box** — Your spare copies (everything beyond the first) stand in a box as edges colored by element, sorted behind rarity dividers. Move across them to flip through and see each card, click to open a card, and copy the whole list as text for trading.
 - **Pull Rate Analytics** — Per-rarity completion bars, theoretical odds, and booster/box counters calculated automatically from your tracked cards.
 - **Search with Quick Add** — Find any card by name (in any of the four languages), number (`bt09 27`) or rarity across all sets, and count it into your collection right there. Press `/` to open it.
