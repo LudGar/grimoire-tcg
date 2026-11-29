@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="app-icons/icon-192.png">
 <link rel="apple-touch-icon" href="app-icons/apple-touch-icon.png">
-<meta name="theme-color" content="#0c0c0c">
+<meta name="theme-color" content="#170b0c">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Grimoire">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
-  :root{--bg:#0c0c0c;--panel:#111111;--inset:#131313;--row:#161616;--raise:#1c1c1c;--line:#242424;--line2:#363636;--ink:#ece8e2;--ink2:#9a968f;--ink3:#85817b;--accent:#8e3b3b;--on-accent:#f2e7e2;--accent-ink:#c67f7f;--danger:#e0714f;--ok:#4caf7d;--display:'Space Grotesk',sans-serif;--sans:'Space Mono',monospace;--mono:'IBM Plex Mono',monospace}
+  :root{--bg:#170b0c;--panel:#1f0f11;--inset:#221113;--row:#271416;--raise:#321b1e;--line:#3f2428;--line2:#5b393d;--ink:#f2e8e6;--ink2:#ab9597;--ink3:#967d80;--accent:#a8434a;--on-accent:#fbeeed;--accent-ink:#e0898e;--danger:#e0714f;--ok:#4caf7d;--display:'Space Grotesk',sans-serif;--sans:'Space Mono',monospace;--mono:'IBM Plex Mono',monospace}
   html{scroll-behavior:smooth}
   body{font-family:var(--sans);background:var(--bg);color:var(--ink);min-height:100vh}
   ::-webkit-scrollbar{width:6px;height:6px}
@@ -1580,9 +1580,9 @@ class Component extends DCLogic {
     'Element':{ko:'속성',de:'Element',jp:'属性'}
   };
   static THEMES = {
-    ledger:{name:'Grimoire Ledger',vars:{'--bg':'#0c0c0c','--panel':'#111111','--inset':'#131313','--row':'#161616','--raise':'#1c1c1c','--line':'#242424','--line2':'#363636','--ink':'#ece8e2','--ink2':'#9a968f','--ink3':'#85817b','--accent':'#8e3b3b','--on-accent':'#f2e7e2','--accent-ink':'#c67f7f','--danger':'#e0714f','--ok':'#4caf7d','--display':"'Space Grotesk',sans-serif",'--sans':"'Space Mono',monospace",'--mono':"'IBM Plex Mono',monospace"}},
-    reliquary:{name:'Gilt Reliquary',vars:{'--bg':'#0d0b08','--panel':'#12100b','--inset':'#14110b','--row':'#171410','--raise':'#1e1a13','--line':'#29241a','--line2':'#4a3f28','--ink':'#efe9dc','--ink2':'#9c937f','--ink3':'#887e67','--accent':'#b39a5a','--on-accent':'#0d0b08','--accent-ink':'#c8ac67','--danger':'#c0564a','--ok':'#4caf7d'}},
-    athenaeum:{name:'Moonlit Athenaeum',vars:{'--bg':'#0a0b10','--panel':'#0e1017','--inset':'#10121b','--row':'#141724','--raise':'#1a1d2a','--line':'#1f2230','--line2':'#333852','--ink':'#e9eaf0','--ink2':'#8b90a3','--ink3':'#7c8192','--accent':'#9a8fc4','--on-accent':'#0a0b10','--accent-ink':'#b3a9d6','--danger':'#c0564a','--ok':'#4caf7d'}},
+    ledger:{name:'Grimoire Ledger',vars:{'--bg':'#170b0c','--panel':'#1f0f11','--inset':'#221113','--row':'#271416','--raise':'#321b1e','--line':'#3f2428','--line2':'#5b393d','--ink':'#f2e8e6','--ink2':'#ab9597','--ink3':'#967d80','--accent':'#a8434a','--on-accent':'#fbeeed','--accent-ink':'#e0898e','--danger':'#e0714f','--ok':'#4caf7d','--display':"'Space Grotesk',sans-serif",'--sans':"'Space Mono',monospace",'--mono':"'IBM Plex Mono',monospace"}},
+    reliquary:{name:'Gilt Reliquary',vars:{'--bg':'#091913','--panel':'#0d211a','--inset':'#0e251d','--row':'#112a21','--raise':'#17362a','--line':'#204436','--line2':'#336150','--ink':'#ecf0e4','--ink2':'#92ac9f','--ink3':'#739587','--accent':'#c9a94f','--on-accent':'#14170c','--accent-ink':'#d9bd68','--danger':'#c0564a','--ok':'#4caf7d'}},
+    athenaeum:{name:'Moonlit Athenaeum',vars:{'--bg':'#080b19','--panel':'#0c1022','--inset':'#0d1226','--row':'#10152b','--raise':'#151c37','--line':'#1e2645','--line2':'#313b63','--ink':'#e9ecf8','--ink2':'#9198b1','--ink3':'#7a819e','--accent':'#9d93e0','--on-accent':'#0c0e22','--accent-ink':'#b9b1ee','--danger':'#c0564a','--ok':'#4caf7d'}},
     black:{name:'Black',vars:{'--bg':'#000000','--panel':'#0a0a0a','--inset':'#0d0d0d','--row':'#101010','--raise':'#1a1a1a','--line':'#222222','--line2':'#363636','--ink':'#f0f0ee','--ink2':'#8f8f8c','--ink3':'#7d7d7a','--accent':'#e8e8e4','--on-accent':'#000000','--accent-ink':'#d6d6d0','--danger':'#e0714f','--ok':'#4caf7d'}},
     light:{name:'Light',vars:{'--bg':'#f4f2ed','--panel':'#fbfaf7','--inset':'#eeece6','--row':'#f7f6f1','--raise':'#e8e5dd','--line':'#ddd8cd','--line2':'#c6c0b2','--ink':'#1d1a15','--ink2':'#5a554b','--ink3':'#6f695e','--accent':'#8e3b3b','--on-accent':'#f7efe9','--accent-ink':'#8e3b3b','--danger':'#b5432e','--ok':'#2e7d51'}}
   };
