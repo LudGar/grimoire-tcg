@@ -1304,7 +1304,9 @@ class HoloCard {
     const onMove = e=>{
       if(e.pointerType==='touch') return;      // a finger is scrolling, not pointing
       const r = frame.getBoundingClientRect();
-      const x = Math.min(1, Math.max(0, (e.clientX-r.left)/r.width)), y = Math.min(1, Math.max(0, (e.clientY-r.top)/r.height));
+      let x = Math.min(1, Math.max(0, (e.clientX-r.left)/r.width)), y = Math.min(1, Math.max(0, (e.clientY-r.top)/r.height));
+      // on a card turned a quarter to the left, the screen's left to right is the card's top to bottom
+      if(host.hasAttribute('data-turned')) [x, y] = [1-y, x];
       aim({ x:x*100, y:y*100, glow:0.35 + Math.min(0.5, Math.abs(x-0.5)+Math.abs(y-0.5)), rx:(0.5-y)*MAX*2, ry:(x-0.5)*MAX*2 });
     };
     const onLeave = ()=>aim(rest);
@@ -1419,7 +1421,9 @@ function FeatureCard({leader, rarity, urls, art, background}){
     ? {position:'absolute', left:'50%', top:'50%', width:(591/823*100)+'%', height:(823/591*100)+'%', transform:'translate(-50%,-50%) rotate(-90deg)'}
     : {position:'absolute', inset:0};
   return R('div', {style:{width:'100%', maxWidth:sideways?'240px':'176px', margin:'0 auto'}},
-    R('div', {style:{...frame, aspectRatio:sideways?'823/591':'5/7'}}, R('div', {style:face}, art)));
+    R('div', {style:{...frame, aspectRatio:sideways?'823/591':'5/7'}},
+      // the holo face tilts the box around it, so that box must not be the one that is turned
+      R('div', {style:face}, R('div', {'data-turned':sideways?'':undefined, style:{position:'absolute', inset:0}}, art))));
 }
 
 // The storage box: spare copies stand edge to edge, and moving along them flips through,
