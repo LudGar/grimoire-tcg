@@ -357,7 +357,11 @@
   function kebabToCamel(s) {
     return s.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
   }
+  // Grimoire: a redraw parses hundreds of identical style strings, so each result is kept (it is only read)
+  var cssParsed = new Map();
   function cssToObj(css) {
+    const known = cssParsed.get(css);
+    if (known) return known;
     const o = {};
     for (const decl of css.split(";")) {
       const i = decl.indexOf(":");
@@ -365,6 +369,8 @@
       const prop = decl.slice(0, i).trim();
       o[prop.startsWith("--") ? prop : kebabToCamel(prop)] = decl.slice(i + 1).trim();
     }
+    if (cssParsed.size > 4000) cssParsed.clear();
+    cssParsed.set(css, o);
     return o;
   }
   function compileAttr(raw) {

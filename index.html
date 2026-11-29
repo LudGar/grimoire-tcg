@@ -110,9 +110,9 @@
   .box-slot{ position:relative; width:var(--box-step); height:calc(var(--box-h) + 6px); }
   .box-slot.on{ z-index:5; }
   /* a standing card is just its edge, in the color of its element; the card shows when pulled */
-  .box-edge{ position:absolute; left:0; bottom:var(--tuck); width:var(--box-step); height:var(--box-h); overflow:hidden; pointer-events:none;
-    border-radius:5px 5px 2px 2px; background:var(--tone); box-shadow:-3px 0 6px rgba(0,0,0,.45); transform-origin:50% 100%; transition:transform .16s; }
-  .box-edge::after{ content:''; position:absolute; inset:0; border-left:1px solid rgba(255,255,255,.35); border-top:1px solid rgba(255,255,255,.35); border-radius:inherit; }
+  /* hundreds of these are on screen: no clipping, soft shadows or extra layers, which made flipping slow */
+  .box-edge{ position:absolute; left:0; bottom:var(--tuck); width:var(--box-step); height:var(--box-h); pointer-events:none;
+    border-radius:5px 5px 2px 2px; background:var(--tone); box-shadow:inset 1px 1px 0 rgba(255,255,255,.35),-2px 0 0 rgba(0,0,0,.28); transform-origin:50% 100%; transition:transform .16s; }
   .box-edge i{ position:absolute; top:10px; left:0; right:0; text-align:center; font-size:9px; color:#fff; }
   .box-no{ position:absolute; bottom:9px; left:0; right:0; width:max-content; margin:0 auto; writing-mode:vertical-rl; transform:rotate(180deg);
     font-family:var(--display); font-size:10px; font-weight:700; letter-spacing:.06em; color:rgba(255,255,255,.92); }
@@ -1424,13 +1424,50 @@ function FeatureCard({leader, rarity, urls, art, background}){
 
 // The storage box: spare copies stand edge to edge, and moving along them flips through,
 // pulling out the one under the pointer. It keeps that to itself, so the page isn't redrawn.
+// The custom theme panel keeps the colors being tried to itself: redrawing the whole page for every
+// step of a color picker drag is far too slow, and the theme variables restyle the page on their own.
+function ThemePanel({start, labels, presets, adjusted, onPreview, onSave, onClose, onDelete}){
+  const R = React.createElement;
+  const [draft, setDraft] = React.useState(start);
+  const change = (patch) => setDraft(d => ({...d, ...patch}));
+  // at most one restyle per frame; a pending one is dropped when the panel closes
+  React.useEffect(() => { const frame = requestAnimationFrame(() => onPreview(draft)); return () => cancelAnimationFrame(frame); }, [draft]);
+  const picker = (key) => R('label', {className:'te-pick'},
+    R('input', {type:'color', value:draft[key], onChange:(e) => change({[key]:e.target.value})}),
+    R('span', null, labels[key]), R('code', null, draft[key]));
+  const button = (label, onClick, className) => R('button', {type:'button', className, onClick}, label);
+  return R('div', {className:'te-panel', role:'dialog', 'aria-label':labels.title, onKeyDown:(e) => { if(e.key==='Escape') onClose(); }},
+    R('div', {className:'te-title'}, labels.title),
+    picker('bg'), picker('accent'),
+    adjusted(draft) ? R('p', {className:'te-note'}, labels.adjusted) : null,
+    R('div', {className:'te-from'}, R('span', null, labels.from),
+      presets.map(th => R('button', {key:th.name, type:'button', title:th.name, 'aria-label':th.name,
+        style:{background:'linear-gradient(135deg,'+th.vars['--bg']+' 50%,'+th.vars['--accent']+' 50%)'},
+        onClick:() => change({bg:th.vars['--bg'], accent:th.vars['--accent']})}))),
+    R('div', {className:'te-actions'},
+      onDelete ? button(labels.remove, onDelete, 'te-delete') : null,
+      button(labels.cancel, onClose),
+      button(labels.save, () => onSave(draft), 'te-save')));
+}
+
+function BoxSlotView({it, i, on, lean, shift}){
+  const R = React.createElement;
+  return R('div', {'data-i':i, className:'box-slot'+(on?' on':'')+(it.next?' next':''), style:{'--tuck':(i*7%5)+'px', '--tone':it.tone}},
+    R('div', {className:'box-edge', style:{transform:lean?'rotate('+lean+'deg)':'none'}},
+      R('i', {className:it.icon}), R('span', {className:'box-no'}, it.no)),
+    on ? R('div', {className:'box-pulled', role:'status', style:{left:shift+'px', '--rar':it.color}},
+      R('div', {className:'box-card'}, it.art),
+      R('div', {className:'box-cap'}, R('b', null, it.name), R('span', null, it.meta))) : null);
+}
+let BoxSlot = null;
 function SpareBox({items, hint, onOpen}){
+  if(!BoxSlot) BoxSlot = React.memo(BoxSlotView);
   const R = React.createElement;
   const [pull, setPull] = React.useState(null);
   const box = React.useRef(null), touch = React.useRef(null);
   const live = pull && items[pull.i] && !items[pull.i].divider ? pull : null;
   const show = (i) => {
-    if(i==null || !items[i] || items[i].divider) return;
+    if(i==null || !items[i] || items[i].divider || (live && live.i===i)) return;
     const el = box.current.querySelector('[data-i="'+i+'"]'); if(!el) return;
     const w = parseFloat(getComputedStyle(box.current).getPropertyValue('--box-w')) || 150;
     const left = Math.max(0, Math.min(box.current.clientWidth-w, el.offsetLeft+el.offsetWidth/2-w/2));
@@ -1481,12 +1518,7 @@ function SpareBox({items, hint, onOpen}){
   const slot = (it, i) => {
     const on = !!live && live.i===i, d = live ? i-live.i : 0;
     const lean = d && live.row.indexOf(i)>=0 ? Math.sign(d)*(5-Math.abs(d))*1.5 : 0;
-    return R('div', {key:it.key, 'data-i':i, className:'box-slot'+(on?' on':'')+(it.next?' next':''), style:{'--tuck':(i*7%5)+'px', '--tone':it.tone}},
-      R('div', {className:'box-edge', style:{transform:lean?'rotate('+lean+'deg)':'none'}},
-        R('i', {className:it.icon}), R('span', {className:'box-no'}, it.no)),
-      on ? R('div', {className:'box-pulled', role:'status', style:{left:live.shift+'px', '--rar':it.color}},
-        R('div', {className:'box-card'}, it.art),
-        R('div', {className:'box-cap'}, R('b', null, it.name), R('span', null, it.meta))) : null);
+    return R(BoxSlot, {key:it.key, it, i, on, lean, shift:on?live.shift:0});
   };
   const out = [];
   for(let i=0; i<items.length; i++){
@@ -1688,12 +1720,11 @@ class Component extends DCLogic {
   openThemeEditor(){
     const now=(Component.THEMES[this.state.theme]||Component.THEMES.ledger).vars;
     const draft=this.validCustom(this.state.customTheme)||{bg:now['--bg'],accent:now['--accent']};
+    this._themeSession=(this._themeSession||0)+1;
     this.setState({themeDraft:draft}); this.applyTheme('custom',draft);
   }
-  draftTheme(patch){ const draft={...this.state.themeDraft,...patch}; this.setState({themeDraft:draft}); this.applyTheme('custom',draft); }
   closeThemeEditor(){ this.setState({themeDraft:null}); this.applyTheme(this.state.theme); }
-  saveCustomTheme(){
-    const custom=this.state.themeDraft; if(!custom) return;
+  saveCustomTheme(custom){
     this.setState({themeDraft:null,customTheme:custom,theme:'custom'});
     this.postState({theme:'custom',customTheme:custom}); this.applyTheme('custom',custom);
   }
@@ -1703,25 +1734,14 @@ class Component extends DCLogic {
     this.postState({theme,customTheme:null}); this.applyTheme(theme);
   }
   themeEditorView(){
-    const d=this.state.themeDraft; if(!d) return null;
-    const R=React.createElement;
-    const swatch=(th)=>`linear-gradient(135deg,${th['--bg']} 50%,${th['--accent']} 50%)`;
-    const picker=(key,label)=>R('label',{className:'te-pick'},
-      R('input',{type:'color',value:d[key],onChange:(e)=>this.draftTheme({[key]:e.target.value})}),
-      R('span',null,label), R('code',null,d[key]));
-    const button=(label,onClick,className)=>R('button',{type:'button',className,onClick},label);
-    return R('div',{className:'te-panel',role:'dialog','aria-label':this.t('themeCustom'),onKeyDown:(e)=>{ if(e.key==='Escape') this.closeThemeEditor(); }},
-      R('div',{className:'te-title'},this.t('themeCustom')),
-      picker('bg',this.t('themeBg')), picker('accent',this.t('themeAccent')),
-      Component.customVars(d.bg,d.accent)['--bg']!==d.bg.toLowerCase()?R('p',{className:'te-note'},this.t('themeAdjusted')):null,
-      R('div',{className:'te-from'}, R('span',null,this.t('themeFrom')),
-        Object.keys(Component.THEMES).map(id=>{ const th=Component.THEMES[id];
-          return R('button',{key:id,type:'button',title:th.name,'aria-label':th.name,style:{background:swatch(th.vars)},
-            onClick:()=>this.draftTheme({bg:th.vars['--bg'],accent:th.vars['--accent']})}); })),
-      R('div',{className:'te-actions'},
-        this.validCustom(this.state.customTheme)?button(this.t('themeDelete'),()=>this.deleteCustomTheme(),'te-delete'):null,
-        button(this.t('cancel'),()=>this.closeThemeEditor()),
-        button(this.t('saveW'),()=>this.saveCustomTheme(),'te-save')));
+    const start=this.state.themeDraft; if(!start) return null;
+    return React.createElement(ThemePanel,{key:this._themeSession,start,
+      labels:{title:this.t('themeCustom'),bg:this.t('themeBg'),accent:this.t('themeAccent'),adjusted:this.t('themeAdjusted'),
+        from:this.t('themeFrom'),remove:this.t('themeDelete'),cancel:this.t('cancel'),save:this.t('saveW')},
+      presets:Object.values(Component.THEMES),
+      adjusted:(d)=>Component.customVars(d.bg,d.accent)['--bg']!==d.bg.toLowerCase(),
+      onPreview:(d)=>this.applyTheme('custom',d), onSave:(d)=>this.saveCustomTheme(d), onClose:()=>this.closeThemeEditor(),
+      onDelete:this.validCustom(this.state.customTheme)?()=>this.deleteCustomTheme():null});
   }
 
   applyTheme(id,custom){
@@ -1729,6 +1749,8 @@ class Component extends DCLogic {
     const th=own?{vars:Component.customVars(own.bg,own.accent)}:(Component.THEMES[id]||Component.THEMES.ledger);
     const rs=document.documentElement.style;
     Object.keys(th.vars).forEach(k=>rs.setProperty(k,th.vars[k]));
+    // every tile and button with a transition would otherwise animate its color, all at once
+    if(document.getAnimations) document.getAnimations().forEach(a=>{ if(a.transitionProperty) a.finish(); });
     // the phone's status bar follows the theme
     const bar=document.querySelector('meta[name="theme-color"]'); if(bar) bar.content=th.vars['--bg'];
   }
@@ -2175,7 +2197,17 @@ class Component extends DCLogic {
         (i===0&&points.length>1)?R('text',{x:x(i),y:labelY(0,1),textAnchor:'start',fontSize:11,fill:'var(--ink3)'},this.fmtMoney(p.value,currency)):null,
         (i===points.length-1)?R('text',{x:x(i),y:labelY(i,i-1),textAnchor:points.length>1?'end':'middle',fontSize:11,fontWeight:700,fill:'var(--ink)'},this.fmtMoney(p.value,currency)):null)));
   }
-  fmtMoney(v,cur){ try{ return new Intl.NumberFormat(this.state.lang==='ko'?'ko-KR':(this.state.lang==='de'?'de-DE':(this.state.lang==='jp'?'ja-JP':'en-US')),{style:'currency',currency:cur||'USD'}).format(v); }catch(e){ return (cur||'')+' '+Number(v).toFixed(2); } }
+  // building an Intl formatter is slow and a redraw formats hundreds of prices, so each one is kept
+  static moneyFormats = new Map();
+  static numberOrder = new Intl.Collator(undefined,{numeric:true});
+  fmtMoney(v,cur){
+    try{
+      const locale={ko:'ko-KR',de:'de-DE',jp:'ja-JP'}[this.state.lang]||'en-US', currency=cur||'USD', key=locale+' '+currency;
+      let format=Component.moneyFormats.get(key);
+      if(!format){ format=new Intl.NumberFormat(locale,{style:'currency',currency}); Component.moneyFormats.set(key,format); }
+      return format.format(v);
+    }catch(e){ return (cur||'')+' '+Number(v).toFixed(2); }
+  }
 
   // The server (grimoire.db, via server.py) is the source of truth when reachable.
   // If it isn't - e.g. this page is served statically from GitHub Pages with no
@@ -2330,7 +2362,7 @@ class Component extends DCLogic {
       const hasHost=sys&&sys.imageBaseUrl;
       const primary=hasHost?(sys.imageBaseUrl.replace(/\/+$/,'')+'/'+this.cleanImageFilename(c.image)):c.image;
       const fallback=c.image;
-      return React.createElement('img',{src:primary,alt:this.cardName(c),loading:'lazy',
+      return React.createElement('img',{src:primary,alt:this.cardName(c),loading:'lazy',decoding:'async',
         onError:(e)=>{ if(hasHost&&e.target.src!==fallback){ e.target.src=fallback; } else { e.target.style.display='none'; } },
         style:{position:'absolute',inset:0,width:'100%',height:'100%',objectFit:'cover'}});
     }
@@ -2967,7 +2999,7 @@ class Component extends DCLogic {
     else {
       const [by,dir]=sort.split('-'), sign=dir==='desc'?-1:1;
       spare.sort((a,b)=>{
-        if(by==='num') return sign*a.number.localeCompare(b.number,undefined,{numeric:true});
+        if(by==='num') return sign*Component.numberOrder.compare(a.number,b.number);
         if(median(a)==null||median(b)==null) return (median(a)==null)-(median(b)==null);
         return sign*(median(a)-median(b));
       });
@@ -3628,7 +3660,7 @@ class Component extends DCLogic {
           if(sort!=='set'){
             const [by,dir]=sort.split('-'); const sign=dir==='desc'?-1:1;
             allTiles.sort((a,b)=>{
-              if(by==='num') return sign*a.number.localeCompare(b.number,undefined,{numeric:true});
+              if(by==='num') return sign*Component.numberOrder.compare(a.number,b.number);
               if(a.sortPrice==null||b.sortPrice==null) return (a.sortPrice==null)-(b.sortPrice==null);
               return sign*(a.sortPrice-b.sortPrice);
             });
