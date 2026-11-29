@@ -68,7 +68,7 @@
   .card-pos{ min-width:56px; text-align:center; font-family:var(--mono); font-size:11px; color:var(--ink3); white-space:nowrap; }
 
   /* ================= custom theme: a small panel, so the page stays visible ================= */
-  .te-panel{ position:fixed; right:18px; top:78px; z-index:70; width:264px; max-height:calc(100vh - 96px); overflow:auto; box-sizing:border-box; padding:16px;
+  .te-panel{ position:fixed; right:18px; top:124px; z-index:70; width:264px; max-height:calc(100vh - 142px); overflow:auto; box-sizing:border-box; padding:16px;
     background:var(--panel); border:1px solid var(--line2); border-radius:14px; box-shadow:0 18px 50px rgba(0,0,0,.45); color:var(--ink); animation:pop .2s ease; }
   .te-title{ font-family:var(--display); font-weight:700; font-size:15px; margin-bottom:12px; }
   .te-pick{ display:flex; align-items:center; gap:10px; margin-bottom:10px; cursor:pointer; font-size:13px; }
@@ -209,7 +209,42 @@
   .srch-step:disabled{ opacity:.3; cursor:default; }
   .srch-qty{ min-width:20px; flex-shrink:0; text-align:center; font-family:var(--display); font-size:15px; font-weight:700; color:var(--ink3); }
   .srch-qty.has{ color:var(--ok); }
-  .side-search{ display:none; }
+
+  /* ================= set navigation, second header row ================= */
+  .app-nav{ position:relative; border-top:1px solid var(--line); }
+  .nav-row{ max-width:1600px; margin:0 auto; padding:0 24px; display:flex; align-items:stretch; gap:4px; }
+  .nav-tab{ display:inline-flex; align-items:center; gap:9px; height:44px; padding:0 14px; background:none; border:0; border-bottom:2px solid transparent;
+    color:var(--ink2); font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap; cursor:pointer; }
+  .nav-tab:hover{ color:var(--ink); background:var(--row); }
+  .nav-tab:focus-visible{ outline:2px solid var(--accent-ink); outline-offset:-2px; }
+  .nav-tab.on{ color:var(--ink); border-bottom-color:var(--accent-ink); }
+  .nav-tab .nav-cur{ color:var(--accent-ink); font-weight:700; letter-spacing:.04em; }
+  .nav-tab .nav-chev{ font-size:9px; color:var(--ink3); }
+  .nav-search{ display:none; }
+  .nav-back{ position:fixed; inset:0; z-index:39; background:rgba(0,0,0,.35); }
+  .nav-panel{ position:absolute; left:0; right:0; top:100%; max-height:calc(100vh - 130px); overflow-y:auto; background:var(--panel);
+    border-bottom:1px solid var(--line2); box-shadow:0 22px 40px rgba(0,0,0,.45); animation:navDrop .18s ease; }
+  @keyframes navDrop{ from{ opacity:0; transform:translateY(-6px); } to{ opacity:1; transform:none; } }
+  .nav-grid{ max-width:1600px; margin:0 auto; padding:14px 24px 18px; display:grid; gap:10px; grid-template-columns:repeat(auto-fill,minmax(188px,1fr)); }
+  .nav-tile{ display:flex; flex-direction:column; align-items:stretch; gap:5px; min-width:0; padding:10px 12px; text-align:left; border-radius:10px;
+    border:1px solid var(--line); background:var(--inset); color:var(--ink); font-family:var(--sans); cursor:pointer; transition:border-color .15s,background .15s; }
+  .nav-tile:hover,.nav-tile:focus-visible{ outline:none; border-color:var(--line2); background:var(--row); }
+  .nav-tile:focus-visible{ outline:2px solid var(--accent-ink); outline-offset:1px; }
+  .nav-tile.on{ border-color:var(--accent-ink); }
+  .nav-tile.soon{ border-style:dashed; }
+  .nav-top{ display:flex; align-items:center; gap:7px; }
+  .nav-dot{ width:7px; height:7px; flex-shrink:0; border-radius:50%; }
+  .nav-code{ font-family:var(--mono); font-size:11px; font-weight:700; color:var(--accent-ink); }
+  .nav-count{ margin-left:auto; font-size:10px; color:var(--ink3); }
+  .nav-name{ font-size:12.5px; font-weight:600; line-height:1.35; word-break:break-word; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .nav-ip{ margin-top:auto; font-size:9.5px; font-weight:700; letter-spacing:.05em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  /* the release date; for a set that is not out yet it gives way to "coming soon" under the pointer */
+  .nav-when{ display:block; height:15px; overflow:hidden; font-size:10px; line-height:15px; color:var(--ink3); white-space:nowrap; }
+  .nav-when > span{ display:block; height:15px; transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .32s; }
+  .nav-when .nav-soon{ opacity:0; color:var(--accent-ink); font-weight:700; letter-spacing:.09em; text-transform:uppercase; }
+  .nav-tile.soon:hover .nav-when > span, .nav-tile.soon:focus-visible .nav-when > span{ transform:translateY(-100%); opacity:0; }
+  .nav-tile.soon:hover .nav-when .nav-soon, .nav-tile.soon:focus-visible .nav-when .nav-soon{ opacity:1; }
+  @media (prefers-reduced-motion:reduce){ .nav-panel{ animation:none; } .nav-when > span{ transition:none; } }
 
   /* ================= home ================= */
   .home-strip{ display:flex; gap:16px; overflow-x:auto; padding:8px 6px 14px; scroll-snap-type:x proximity; }
@@ -231,25 +266,20 @@
   }
 
   /* ================= phones ================= */
-  .side-wrap{ display:contents; }
-  .side-toggle{ display:none; }
   @media (max-width:720px){
-    .app-header{ position:relative !important; }
+    /* the header scrolls away on a phone, its set row stays: without a box of its own, the row can stick to the page */
+    .app-header{ display:contents !important; }
     .app-head{ padding:10px 12px !important; gap:8px !important; }
     .app-tagline{ display:none; }
     .app-main{ padding:0 12px 40px !important; }
 
-    .side-row{ flex-direction:column; align-items:stretch !important; gap:6px !important; }
-    .side-wrap{ display:block; position:sticky; top:0; z-index:30; background:var(--bg); padding:8px 0; }
-    .side-toggle{ display:flex; align-items:center; gap:10px; width:100%; height:42px; padding:0 14px; background:var(--panel); color:var(--ink);
-      border:1px solid var(--line); border-radius:10px; font-size:13px; font-weight:600; cursor:pointer; }
-    .side-nav{ display:none; position:absolute !important; left:0; right:0; top:100% !important; width:auto !important; max-height:65vh !important;
-      box-shadow:0 18px 40px rgba(0,0,0,.6); }
-    .side-nav.open{ display:block; }
-    /* the header scrolls away on a phone, so search also sits next to the page picker */
-    .side-toggle{ width:calc(100% - 50px); }
-    .side-search{ display:flex; align-items:center; justify-content:center; position:absolute; right:0; top:8px; width:42px; height:42px;
-      background:var(--panel); color:var(--accent-ink); border:1px solid var(--line); border-radius:10px; cursor:pointer; }
+    .app-nav{ position:sticky; top:0; z-index:41; background:var(--bg); border-bottom:1px solid var(--line); margin-bottom:12px; }
+    .nav-row{ padding:0 4px; gap:0; }
+    .nav-tab{ padding:0 9px; gap:7px; letter-spacing:.08em; }
+    .nav-home .nav-label{ display:none; }
+    .nav-search{ display:inline-flex; align-items:center; justify-content:center; margin-left:auto; width:44px; background:none; border:0; color:var(--accent-ink); cursor:pointer; }
+    .nav-panel{ max-height:70vh; }
+    .nav-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:10px 10px 14px; }
 
     .size-ctl{ display:none !important; }
     /* the rarity menu comes up from the bottom edge, so it never leaves the screen */
@@ -490,7 +520,35 @@
         </div>
       </div>
     </div>
+    <sc-if value="{{ showSetNav }}" hint-placeholder-val="{{ false }}">
+      <nav class="app-nav" aria-label="Sets">
+        <div class="nav-row">
+          <button class="nav-tab nav-home {{ homeTabCls }}" onClick="{{ goHome }}" title="{{ L.homeTab }}"><i class="fa-solid fa-house"></i><span class="nav-label">{{ L.homeTab }}</span></button>
+          <sc-for list="{{ navGroups }}" as="g" hint-placeholder-count="2">
+            <button class="nav-tab nav-group {{ g.cls }}" onClick="{{ g.onToggle }}" aria-haspopup="true" aria-expanded="{{ g.expanded }}"><span>{{ g.label }}</span><span class="nav-cur">{{ g.current }}</span><i class="nav-chev {{ g.chevron }}"></i></button>
+          </sc-for>
+          <button class="nav-search" onClick="{{ openSearch }}" aria-label="{{ L.searchW }}"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <sc-if value="{{ navPanelOpen }}" hint-placeholder-val="{{ false }}">
+          <div class="nav-panel">
+            <div class="nav-grid">
+              <sc-for list="{{ navTiles }}" as="e" hint-placeholder-count="6">
+                <button class="nav-tile {{ e.cls }}" onClick="{{ e.onClick }}" title="{{ e.title }}">
+                  <span class="nav-top"><span class="nav-dot" style="background:{{ e.ipColor }}"></span><span class="nav-code">{{ e.abbr }}</span><span class="nav-count">{{ e.count }}<sc-if value="{{ e.soon }}" hint-placeholder-val="{{ false }}"><i class="fa-solid fa-hourglass-half"></i></sc-if></span></span>
+                  <span class="nav-name">{{ e.name }}</span>
+                  <span class="nav-ip" style="color:color-mix(in srgb,{{ e.ipColor }} 70%,var(--ink))">{{ e.ip }}</span>
+                  <span class="nav-when"><span>{{ e.dateLabel }}</span><sc-if value="{{ e.soon }}" hint-placeholder-val="{{ false }}"><span class="nav-soon">{{ e.soonText }}</span></sc-if></span>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+        </sc-if>
+      </nav>
+    </sc-if>
   </header>
+  <sc-if value="{{ navPanelOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="nav-back" onClick="{{ closeNav }}"></div>
+  </sc-if>
 
   <main class="app-main" style="max-width:100%;margin:0;padding:28px 16px 170px">
 
@@ -506,40 +564,7 @@
       </sc-if>
 
       <sc-if value="{{ hasSystems }}" hint-placeholder-val="{{ true }}">
-        <!-- expansion sidebar with progress -->
-        <div class="side-row" style="display:flex;gap:22px;align-items:flex-start">
-        <div class="side-wrap">
-        <button class="side-toggle" onClick="{{ toggleNav }}" aria-expanded="{{ navExpanded }}">
-          <i class="fa-solid fa-bars" style="color:var(--accent-ink)"></i>
-          <span style="flex:1;min-width:0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ navCurrent }}</span>
-          <i class="{{ navChevron }}" style="font-size:11px;color:var(--ink3)"></i>
-        </button>
-        <button class="side-search" onClick="{{ openSearch }}" aria-label="{{ L.searchW }}"><i class="fa-solid fa-magnifying-glass"></i></button>
-        <aside class="side-nav {{ navClass }}" onClick="{{ navPick }}" style="width:238px;flex-shrink:0;position:sticky;top:82px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;max-height:calc(100vh - 106px);overflow-y:auto">
-          <button class="side-item" onClick="{{ goHome }}" style="{{ homeTabStyle }}"><i class="fa-solid fa-house" style="margin-right:8px;width:14px;text-align:center"></i>{{ L.homeTab }}</button>
-          <div style="height:8px"></div>
-          <sc-for list="{{ collectorGroups }}" as="g" hint-placeholder-count="2">
-            <sc-if value="{{ g.hasLabel }}" hint-placeholder-val="{{ false }}">
-              <div style="display:flex;align-items:center;gap:2px;margin-top:6px">
-                <button onClick="{{ g.onToggle }}" style="{{ g.headerStyle }};flex:1;display:flex;align-items:center;gap:6px;background:transparent;border:none;cursor:pointer;padding:8px 6px 4px;text-align:left"><i class="{{ g.chevronIcon }}" style="font-size:8px;width:9px;flex-shrink:0"></i>{{ g.label }}</button>
-              </div>
-            </sc-if>
-            <sc-if value="{{ g.expanded }}" hint-placeholder-val="{{ true }}">
-              <sc-for list="{{ g.tabs }}" as="e" hint-placeholder-count="4">
-                <button class="side-item" onClick="{{ e.onClick }}" style="{{ e.style }}" title="{{ e.ip }}">
-                  <div style="display:flex;align-items:flex-start;gap:8px;width:100%">
-                    <span style="width:7px;height:7px;border-radius:50%;background:{{ e.ipColor }};flex-shrink:0;margin-top:5px"></span>
-                    <span style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--accent-ink);flex-shrink:0;width:36px;padding-top:1px">{{ e.abbr }}</span>
-                    <span style="flex:1;min-width:0;white-space:normal;word-break:break-word;line-height:1.35">{{ e.name }}<sc-if value="{{ e.soon }}" hint-placeholder-val="{{ false }}"><span class="soon-ip" style="display:block;margin-top:2px;font-size:9px;font-weight:700;letter-spacing:.05em;color:color-mix(in srgb,{{ e.ipColor }} 70%,var(--ink))">{{ e.ip }}</span><span class="soon-tag" style="display:block;margin-top:2px;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)">{{ e.soonLabel }}</span></sc-if><sc-if value="{{ e.hasDate }}" hint-placeholder-val="{{ false }}"><span class="side-date" style="display:block;margin-top:2px;font-size:9px;font-weight:400;color:var(--ink3)">{{ e.dateLabel }}</span></sc-if></span>
-                    <sc-if value="{{ e.hasCards }}" hint-placeholder-val="{{ true }}"><span style="font-size:10px;opacity:.6;flex-shrink:0;padding-top:1px">{{ e.owned }}/{{ e.total }}</span></sc-if>
-                  </div>
-                </button>
-              </sc-for>
-            </sc-if>
-          </sc-for>
-        </aside>
-        </div>
-        <div style="flex:1;min-width:0">
+        <div class="set-view">
 
         <!-- home page -->
         <sc-if value="{{ collectorShowHome }}" hint-placeholder-val="{{ false }}">
@@ -858,7 +883,6 @@
             </sc-if>
           </sc-if>
         </sc-if>
-        </div>
         </div>
         <sc-if value="{{ collectorHasExp }}" hint-placeholder-val="{{ true }}">
           <div class="set-footer" style="position:fixed;left:0;right:0;bottom:0;z-index:35;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(20px);border-top:1px solid var(--line);padding:10px 24px">
@@ -1983,6 +2007,7 @@ class Component extends DCLogic {
   }
   componentDidMount(){ this.applyTheme(this.state.theme); this.initSync(); this.loadServerState(); this.loadPrices();
     window.addEventListener('keydown',(e)=>{ if(e.key==='Escape'&&this.state.rarityMenu) this.setState({rarityMenu:false}); });
+    window.addEventListener('keydown',(e)=>{ if(e.key==='Escape'&&this.state.navOpen) this.setState({navOpen:false}); });
     window.addEventListener('keydown',(e)=>{
       if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return;
       const m=this.state.modal; if(!m||m.type!=='collector'||!m.seq) return;
@@ -3914,24 +3939,31 @@ class Component extends DCLogic {
           setValue:this.fmt(this.t('setValueL'),this.fmtMoney(expVal.setValue,expVal.currency)),
           detail:this.fmt(this.t('pricedCopies'),expVal.priced)+(expVal.estimated?' · '+this.fmt(this.t('estCopies'),expVal.estimated,this.fmtMoney(expVal.estValue,expVal.currency)):'')+(expVal.unpriced?' · '+this.fmt(this.t('unpricedCopies'),expVal.unpriced):'')};
 
-        v.collectorExpansions=cs.expansions.map(e=>{
-          const o=e.cards.filter(c=>bucket[c.id]&&bucket[c.id].owned).length; const t=e.cards.length; const p=t?Math.round(o/t*100):0;
+        // the set row in the header: one tab per section, each opening a panel with its sets
+        const navTo=(patch)=>{ this.setState(Object.assign({navOpen:false},patch)); this.toTop(); };
+        const navSets=cs.expansions.map(e=>{
+          const o=e.cards.filter(c=>bucket[c.id]&&bucket[c.id].owned).length, t=e.cards.length;
           const active=S.collectorExpansionId===e.id && !S.collectorHome;
           const rel=this.releaseInfo(e), soon=!!(rel&&rel.upcoming);
-          return {soon,soonLabel:soon?this.t('comingSoon')+' · '+rel.label:'',hasDate:!!(rel&&!soon),dateLabel:rel&&!soon?rel.label:'',hasCards:t>0,id:e.id,name:this.packName(e),ip:this.packIP(e,cs),ipColor:this.packIPColor(e,cs),abbr:e.abbreviation,owned:o,total:t,groupId:e.groupId||null,
-            style:this.sideItem(active),
-            onClick:()=>this.setState({collectorExpansionId:e.id,collectorHome:false,collectorRarities:[],collectorSpread:0})};
+          const name=this.packName(e), ip=this.packIP(e,cs), dateLabel=rel?rel.label:'—';
+          return {id:e.id,abbr:e.abbreviation,name,ip,ipColor:this.packIPColor(e,cs),dateLabel,soon,soonText:this.t('comingSoon'),
+            count:t?o+'/'+t:'',cls:(active?'on ':'')+(soon?'soon':''),active,groupId:e.groupId||null,
+            title:[e.abbreviation+' '+name,ip,dateLabel,soon?this.t('comingSoon'):''].filter(Boolean).join(' · '),
+            onClick:()=>navTo({collectorExpansionId:e.id,collectorHome:false,collectorRarities:[],collectorSpread:0})};
         });
-        v.collectorGroups=this.groupTabs(cs, v.collectorExpansions);
-        v.goHome=()=>this.setState({collectorHome:true});
-        // the phone's page picker; picking a page closes it and starts that page at the top
-        const navOpen=!!S.navOpen;
-        v.navClass=navOpen?'open':''; v.navExpanded=navOpen?'true':'false';
-        v.navChevron=navOpen?'fa-solid fa-chevron-up':'fa-solid fa-chevron-down';
-        v.navCurrent=S.collectorHome?this.t('homeTab'):(cexp?cexp.abbreviation+' · '+this.packName(cexp):this.t('homeTab'));
-        v.toggleNav=()=>this.setState({navOpen:!navOpen});
-        v.navPick=(ev)=>{ if(navOpen&&ev.target.closest('.side-item')){ this.setState({navOpen:false}); this.toTop(); } };
-        v.homeTabStyle=this.sideItem(!!S.collectorHome);
+        const sections=this.groupTabs(cs, navSets).filter(g=>g.tabs.length);
+        const openSection=sections.find(g=>g.key===S.navOpen)||null;
+        v.showSetNav=true;
+        v.navGroups=sections.map(g=>{
+          const here=g.tabs.find(x=>x.active), open=g===openSection;
+          return {label:g.label||'Sets',current:here?here.abbr:'',cls:(here||open)?'on':'',expanded:open?'true':'false',
+            chevron:open?'fa-solid fa-chevron-up':'fa-solid fa-chevron-down',
+            onToggle:()=>this.setState({navOpen:open?false:g.key,rarityMenu:false})};
+        });
+        v.navPanelOpen=!!openSection; v.navTiles=openSection?openSection.tabs:[];
+        v.closeNav=()=>this.setState({navOpen:false});
+        v.homeTabCls=S.collectorHome?'on':'';
+        v.goHome=()=>navTo({collectorHome:true});
 
         v.collectorShowHome=!!S.collectorHome;
         v.homeView=S.collectorHome?this.homeView(cs,bucket):null;
