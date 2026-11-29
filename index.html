@@ -530,7 +530,7 @@
                   <div style="display:flex;align-items:flex-start;gap:8px;width:100%">
                     <span style="width:7px;height:7px;border-radius:50%;background:{{ e.ipColor }};flex-shrink:0;margin-top:5px"></span>
                     <span style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--accent-ink);flex-shrink:0;width:36px;padding-top:1px">{{ e.abbr }}</span>
-                    <span style="flex:1;min-width:0;white-space:normal;word-break:break-word;line-height:1.35">{{ e.name }}<sc-if value="{{ e.soon }}" hint-placeholder-val="{{ false }}"><span class="soon-tag" style="display:block;margin-top:2px;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)">{{ e.soonLabel }}</span></sc-if></span>
+                    <span style="flex:1;min-width:0;white-space:normal;word-break:break-word;line-height:1.35">{{ e.name }}<sc-if value="{{ e.soon }}" hint-placeholder-val="{{ false }}"><span class="soon-ip" style="display:block;margin-top:2px;font-size:9px;font-weight:700;letter-spacing:.05em;color:color-mix(in srgb,{{ e.ipColor }} 70%,var(--ink))">{{ e.ip }}</span><span class="soon-tag" style="display:block;margin-top:2px;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)">{{ e.soonLabel }}</span></sc-if><sc-if value="{{ e.hasDate }}" hint-placeholder-val="{{ false }}"><span class="side-date" style="display:block;margin-top:2px;font-size:9px;font-weight:400;color:var(--ink3)">{{ e.dateLabel }}</span></sc-if></span>
                     <sc-if value="{{ e.hasCards }}" hint-placeholder-val="{{ true }}"><span style="font-size:10px;opacity:.6;flex-shrink:0;padding-top:1px">{{ e.owned }}/{{ e.total }}</span></sc-if>
                   </div>
                 </button>
@@ -3647,10 +3647,12 @@ class Component extends DCLogic {
   soonPanel(e,cs){
     const R=React.createElement, info=this.releaseInfo(e), soon=!!(info&&info.upcoming);
     const line=(txt,style)=>R('div',{style:Object.assign({fontSize:'13px',color:'var(--ink2)'},style)},txt);
+    const ip=this.packIP(e,cs), ipCol=this.packIPColor(e,cs);
     return R('div',{className:'soon-panel',style:{background:'var(--panel)',border:'1px dashed var(--line2)',borderRadius:'14px',padding:'48px 22px',textAlign:'center',display:'flex',flexDirection:'column',alignItems:'center',gap:'12px'}},
       R('i',{className:soon?'fa-solid fa-hourglass-half':'fa-solid fa-box-open',style:{fontSize:'30px',color:'var(--accent-ink)'}}),
       soon?R('div',{style:{fontFamily:'var(--mono)',fontSize:'12px',fontWeight:700,letterSpacing:'.18em',textTransform:'uppercase',color:'var(--on-accent)',background:'var(--accent)',borderRadius:'6px',padding:'5px 12px'}},this.t('comingSoon')):null,
       R('div',{style:{fontFamily:'var(--display)',fontSize:'22px',fontWeight:600}},e.abbreviation+' · '+this.packName(e)),
+      ip?R('span',{className:'soon-panel-ip',style:{fontSize:'11px',fontWeight:700,letterSpacing:'.05em',color:'color-mix(in srgb,'+ipCol+' 70%,var(--ink))',background:'color-mix(in srgb,'+ipCol+' 18%,transparent)',padding:'4px 11px',borderRadius:'5px'}},ip):null,
       info?line(this.fmt(this.t('releaseOn'),info.label),{fontSize:'15px',color:'var(--ink)',fontWeight:600}):null,
       soon&&info.days?line(info.days===1?this.t('dayToGo'):this.fmt(this.t('daysToGo'),info.days),{color:'var(--accent-ink)',fontWeight:700}):null,
       line(this.fmt(this.t('boxSizeW'),e.boostersPerBox||24,e.cardsPerBooster||6)),
@@ -3898,7 +3900,7 @@ class Component extends DCLogic {
           const o=e.cards.filter(c=>bucket[c.id]&&bucket[c.id].owned).length; const t=e.cards.length; const p=t?Math.round(o/t*100):0;
           const active=S.collectorExpansionId===e.id && !S.collectorHome;
           const rel=this.releaseInfo(e), soon=!!(rel&&rel.upcoming);
-          return {soon,soonLabel:soon?this.t('comingSoon')+' · '+rel.label:'',hasCards:t>0,id:e.id,name:this.packName(e),ip:this.packIP(e,cs),ipColor:this.packIPColor(e,cs),abbr:e.abbreviation,owned:o,total:t,groupId:e.groupId||null,
+          return {soon,soonLabel:soon?this.t('comingSoon')+' · '+rel.label:'',hasDate:!!(rel&&!soon),dateLabel:rel&&!soon?rel.label:'',hasCards:t>0,id:e.id,name:this.packName(e),ip:this.packIP(e,cs),ipColor:this.packIPColor(e,cs),abbr:e.abbreviation,owned:o,total:t,groupId:e.groupId||null,
             style:this.sideItem(active),
             onClick:()=>this.setState({collectorExpansionId:e.id,collectorHome:false,collectorRarities:[],collectorSpread:0})};
         });
