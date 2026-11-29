@@ -33,7 +33,21 @@ Designed for collectors who want full control over their game definitions, expan
 - **Frontend:** Vanilla HTML/JS with a custom template runtime (`dc-runtime`) that compiles `x-dc` templates to React 18 components.
 - **Styling:** Inline CSS via design tokens (CSS custom properties) — no build step required.
 - **State:** `localStorage` (primary on GitHub Pages) with optional `fetch` to `/api/state` for local server usage.
-- **Data:** Card database is loaded from `grimoire-data.json` (published from the Builder and committed to the repo).
+- **Data:** The card database is loaded from Supabase. `grimoire-data.json` in the repo is the fallback while Supabase can't be reached, and what a local preview shows. Card pictures are served from the repo.
+
+---
+
+## Publishing Card Data
+
+1. Put the exported `grimoire-data.json` into the repo folder. Add `?source=live` to a local preview's
+   address to compare it with what is published.
+2. If it names new pictures, commit and push those first.
+3. Run the publish script with your Supabase secret key (kept outside this repo). It shows what
+   changes, refuses to remove cards or sets unless told to, and updates the site's data and the
+   price job's card list together. The last ten versions are kept and can be restored.
+4. Commit `grimoire-data.json` too, so the fallback copy stays current.
+
+Visitors can only read: writing needs the secret key.
 
 ---
 

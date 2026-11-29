@@ -2478,15 +2478,33 @@ class Component extends DCLogic {
   // If it isn't - e.g. this page is served statically from GitHub Pages with no
   // backend at all - we fall back to whatever's saved in this browser's localStorage,
   // so data survives a refresh either way.
-  // The published database (Component.DATA_FILE, committed to your repo from Grimoire-Builder.html)
-  // is the primary source of the card data on a static host like GitHub Pages - it's fetched fresh
-  // on every load so pushing an updated file is all it takes to update what visitors see. Your own
-  // collection progress never lives in that file - it always comes from this browser's localStorage
-  // (or /api/state, for local/dev use with the Python server). If the database file isn't published
-  // yet, this falls back to whatever systems data is already in /api/state or localStorage.
+  // The published card database lives in Supabase (it gets there with publish.mjs) and is fetched
+  // fresh on every load. The copy committed to the repository (Component.DATA_FILE) is the fallback
+  // while the database can't be reached, so it can be older. On your own computer the page reads
+  // that copy first, to preview a file before publishing it (add ?source=live to see the published
+  // one). Your own collection progress never lives in either - it always comes from this browser's
+  // localStorage (or /api/state, for local/dev use with the Python server). If neither can be read,
+  // this falls back to whatever systems data is already in /api/state or localStorage.
+  readCardDatabase(){
+    const usable=d=>d&&Array.isArray(d.systems)&&d.systems.length?d:null;
+    const read=(url,opts)=>fetch(url,opts).then(r=>r.ok?r.json():null).then(usable).catch(()=>null);
+    const file=()=>read(Component.DATA_FILE,{cache:'no-cache'});
+    const sync=window.GrimoireSync;
+    const published=()=>sync&&sync.API
+      ? read(sync.API+'/rest/v1/rpc/data_file',{method:'POST',headers:{apikey:sync.KEY,'Content-Type':'application/json'},body:'{}',
+          signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined})
+      : Promise.resolve(null);
+    const local=/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)&&!/[?&]source=live\b/.test(location.search);
+    if(local) return file().then(d=>d||published());
+    return published().then(d=>{
+      if(d) return d;
+      console.warn('Card database: Supabase did not answer, using the copy in the repository.');
+      return file();
+    });
+  }
   loadServerState(){
-    fetch(Component.DATA_FILE,{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(staticData=>{
-      if(staticData && Array.isArray(staticData.systems) && staticData.systems.length){
+    this.readCardDatabase().then(staticData=>{
+      if(staticData){
         const local=this.readLocalState()||{};
         this.applyLoadedData({systems:staticData.systems, collector:local.collector, theme:local.theme, lang:local.lang, condition:local.condition});
         return;
@@ -2683,8 +2701,8 @@ class Component extends DCLogic {
   static VIEW_KEYS = ['collectorSystemId','collectorExpansionId','collectorHome','collectorHomeSections','homeShow','homeRarity',
     'collectorViewMode','collectorCardSize','collectorPocketSize','collectorStackVariants','collectorSpread',
     'collectorRarities','collectorOwnFilter','collectorSort'];
-  // Filename this page fetches (from the same folder) to load the published card database -
-  // export this from Grimoire-Builder.html and commit it to your repo under this exact name.
+  // The copy of the card database next to this page (see readCardDatabase): export it from
+  // Grimoire-Builder.html under this exact name, publish it, and commit it as the fallback.
   static DATA_FILE = 'grimoire-data.json';
   static PRICE_FILE = 'grimoire-prices.json';
   readLocalState(){
