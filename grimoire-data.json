@@ -30506,32 +30506,6 @@
               "sortIndex": 0
             },
             {
-              "id": "c-mtuos8k5ev45",
-              "custom": true,
-              "name": "보건교사 율하",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-001",
-              "description": "필드에 있는 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000. 그 유닛이 가진  효과를 하나 골라 발동할 수 있다.\n 이 유닛의 파워에 따라 아래 효과 중 하나를 고른다.\n・6000 이상: 필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-3000.\n・9000 이상: 필드에 있는 다른 자신 유닛을 1장 골라 트래시한다. 그러면 자신의 트래시 존에서 그 유닛과 카드명이 다르고 〈보건교사 율하〉 이외의 《나탈론 학원》을 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 그 유닛은 이 턴이 끝날 때까지 파워+3000, 히트+1.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 트래시 존에서 《나탈론 학원》을 가진 유닛 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_eX6aK20y_929f1cd71f270c7b4223c6e8990201e9ad220ca6.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 나탈론 학원",
-                "f-mtao4tlgavot": "엔트리, 액티브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "School Nurse Yulha",
-              "nameDe": "Schulkrankenschwester Yulha",
-              "nameJp": "保健教師 ユラ",
-              "descriptionEn": "Choose 1 other unit of yours on the field, and give it Power+3000 until the end of this turn. You may choose 1 of its effects with [Active: Main] and activate it.\n Based on this unit's Power, choose 1 of the effects below.\n・6000 or more: Choose 1 opposing unit on the field and give it Power-3000 until the end of this turn.\n・9000 or more: Choose 1 other unit of yours on the field and trash it. If you do, choose 1 unit card from your Trash Zone with a different card name than that unit and other than 〈School Nurse Yulha〉with 《Natalon Academy》, and deploy it to an empty Unit Zone of yours, ignoring Size. That unit gets Power+3000, Hit+1 until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Natalon Academy》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・6000 oder mehr: Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende dieses Zuges.\n・9000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld und trashe sie. Falls du das tust, wähle 1 Einheitenkarte aus deiner Trash-Zone mit einem anderen Kartennamen als diese Einheit und außer 〈Schulkrankenschwester Yulha〉mit 《Natalon-Akademie》, und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit erhält Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Natalon-Akademie》aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選び発動することができる。\n このユニットのパワーに応じて、以下の効果の中から1つを選ぶ。\n・6000以上:フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-3000。\n・9000以上:フィールドにいる他の自分のユニットを1枚選びトラッシュする。それなら自分のトラッシュゾーンからそのユニットとカード名が異なり〈保健医ユルハ〉以外の《ナタロン学園》を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットはこのターンが終わるまでパワー+3000、ヒット+1。\n\n\nトリガー / このカードをトラッシュする。自分のトラッシュゾーンから《ナタロン学園》を持つユニットカードを1枚選び手札に加える。",
-              "sortIndex": 1
-            },
-            {
               "id": "c-mtuos8k5w3jt",
               "custom": true,
               "name": "여름 방학 샬롯",
@@ -30555,33 +30529,7 @@
               "descriptionEn": "Draw 1 card and you may choose 1 card from your hand and trash it. If a card with 《Summer Special》was trashed by this effect, until the end of the opponent's turn, when your effects reference the number of cards in your Damage Zone, treat your Damage Zone as having that card's Cost more cards. Based on the number of cards in your Damage Zone, choose all of the effects below.\n・8 or more: Draw 1 card.\n・10 or more: Power+3000, Hit+1 until the end of this turn.\n・12 or more: Activate your Leader's [Awaken] effect.",
               "descriptionDe": "Ziehe 1 Karte und du kannst 1 Karte aus deiner Hand wählen und trashen. Falls eine Karte mit 《Summer Special》durch diesen Effekt getrasht wurde, bis zum Ende des gegnerischen Zuges, wenn deine Effekte sich auf die Anzahl der Karten in deiner Schadenszone beziehen, behandle deine Schadenszone so, als hätte sie um die Kosten dieser Karte mehr Karten. Basierend auf der Anzahl der Karten in deiner Schadenszone, wähle alle folgenden Effekte.\n・8 oder mehr: Ziehe 1 Karte.\n・10 oder mehr: Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n・12 oder mehr: Aktiviere den [Erwachen]-Effekt deines Anführers.",
               "descriptionJp": "カードを1枚ドローし、自分の手札を1枚選びトラッシュできる。この効果で《サマースペシャル》を持つカードをトラッシュしたなら、相手のターン終了時まで、自分の効果でダメージゾーンにあるカードの数を参照する時、自分のダメージゾーンにカードがそのカードのコストの分だけ多くあるものとして扱う。自分のダメージゾーンにあるカードの数に応じて以下の効果を全て適用する。\n・8枚以上:カードを1枚ドローする。\n・10枚以上:このターン終了時までパワー+3000、ヒット+1。\n・12枚以上:自分のリーダーの【覚醒】効果を発動する。",
-              "sortIndex": 2
-            },
-            {
-              "id": "c-mtuos8k59qdt",
-              "custom": true,
-              "name": "여름 방학 샬롯",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-002",
-              "description": "카드를 1장 드로우하고 자신의 패를 1장 골라 트래시할 수 있다. 이 효과로 《여름 스페셜》을 가진 카드를 트래시했다면 상대의 턴이 끝날 때까지 자신의 효과로 대미지 존에 있는 카드의 수를 참조할 때 자신의 대미지 존에 카드가 그 카드의 코스트만큼 더 있는 것으로 취급한다. 자신의 대미지 존에 있는 카드의 수에 따라 아래 효과를 모두 고른다.\n・8장 이상: 카드를 1장 드로우한다.\n・10장 이상: 이 턴이 끝날 때까지 파워+3000, 히트+1.\n・12장 이상: 자신의 리더의  효과를 발동한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_d67QImqT_d0a982b52e2ac16efa14ef464c675ea199de36ac.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 여름 스페셜",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Summer Vacation Charlotte",
-              "nameDe": "Sommerferien Charlotte",
-              "nameJp": "夏休み シャーロット",
-              "descriptionEn": "Draw 1 card and you may choose 1 card from your hand and trash it. If a card with 《Summer Special》was trashed by this effect, until the end of the opponent's turn, when your effects reference the number of cards in your Damage Zone, treat your Damage Zone as having that card's Cost more cards. Based on the number of cards in your Damage Zone, choose all of the effects below.\n・8 or more: Draw 1 card.\n・10 or more: Power+3000, Hit+1 until the end of this turn.\n・12 or more: Activate your Leader's [Awaken] effect.",
-              "descriptionDe": "Ziehe 1 Karte und du kannst 1 Karte aus deiner Hand wählen und trashen. Falls eine Karte mit 《Summer Special》durch diesen Effekt getrasht wurde, bis zum Ende des gegnerischen Zuges, wenn deine Effekte sich auf die Anzahl der Karten in deiner Schadenszone beziehen, behandle deine Schadenszone so, als hätte sie um die Kosten dieser Karte mehr Karten. Basierend auf der Anzahl der Karten in deiner Schadenszone, wähle alle folgenden Effekte.\n・8 oder mehr: Ziehe 1 Karte.\n・10 oder mehr: Stärke+3000, Treffer+1 bis zum Ende dieses Zuges.\n・12 oder mehr: Aktiviere den [Erwachen]-Effekt deines Anführers.",
-              "descriptionJp": "カードを1枚ドローし、自分の手札を1枚選びトラッシュできる。この効果で《サマースペシャル》を持つカードをトラッシュしたなら、相手のターン終了時まで、自分の効果でダメージゾーンにあるカードの数を参照する時、自分のダメージゾーンにカードがそのカードのコストの分だけ多くあるものとして扱う。自分のダメージゾーンにあるカードの数に応じて以下の効果を全て適用する。\n・8枚以上:カードを1枚ドローする。\n・10枚以上:このターン終了時までパワー+3000、ヒット+1。\n・12枚以上:自分のリーダーの【覚醒】効果を発動する。",
-              "sortIndex": 3
+              "sortIndex": 1
             },
             {
               "id": "c-mtuos8k5gme1",
@@ -30607,33 +30555,7 @@
               "descriptionEn": "Choose 1 other unit of yours on the field, and give it Power+3000 until the end of this turn. You may choose 1 of its effects with [Active: Main] and activate it.\n Based on this unit's Power, choose 1 of the effects below.\n・5000 or more: Choose 1 other unit of yours on the field with 《Natalon Academy》. That unit gains \"[Attacker] If Hit is higher than the Encountering Unit, it may attack 1 more time immediately after this attack ends\" until the end of this turn.\n・8000 or more: Choose up to 2 of your units on the field with 《Natalon Academy》, and give them [Attacker] Piercing [1] and Power+3000 until the end of this turn.",
               "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・5000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld mit 《Natalon-Akademie》. Diese Einheit erhält „[Angreifer] Falls der Treffer höher als die begegnende Einheit ist, darf sie sofort nach Ende dieses Angriffs noch 1 weiteres Mal angreifen“ bis zum Ende dieses Zuges.\n・8000 oder mehr: Wähle bis zu 2 deiner Einheiten auf dem Feld mit 《Natalon-Akademie》, und gib ihnen [Angreifer] Durchbohren [1] und Stärke+3000 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選び発動することができる。\n このユニットのパワーに応じて、以下の効果の中から1つを選ぶ。\n・5000以上:フィールドにいる《ナタロン学園》を持つ他の自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで「【アタッカー】対面ユニットよりヒットが高いなら、この攻撃が終わった後に続けてもう1回攻撃できる」を得る。\n・8000以上:フィールドにいる《ナタロン学園》を持つ自分のユニットを2枚まで選び、このターンが終わるまで【アタッカー】貫通[1]を得てパワー+3000。",
-              "sortIndex": 4
-            },
-            {
-              "id": "c-mtuos8k5mew3",
-              "custom": true,
-              "name": "쾌속의 기수 세크레트",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-003",
-              "description": "필드에 있는 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000. 그 유닛이 가진  효과를 하나 골라 발동할 수 있다.\n 이 유닛의 파워에 따라 아래 효과 중 하나를 고른다.\n・5000 이상: 필드에 있는 《나탈론 학원》을 가진 다른 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 「 조우 유닛보다 히트가 높다면 이 공격이 끝난 뒤 이어서 1번 더 공격할 수 있다」를 얻는다.\n・8000 이상: 필드에 있는 《나탈론 학원》을 가진 자신 유닛을 2장까지 골라, 이 턴이 끝날 때까지  관통[1]을 얻고 파워+3000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_MCmuQDWt_7ad02456bfc80abd69d34a23e27819ac5262601f.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 2000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 나탈론 학원",
-                "f-mtao4tlgavot": "엔트리, 액티브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Swift Rider Secret",
-              "nameDe": "Schnelle Reiterin Secret",
-              "nameJp": "快速の騎手 シークレット",
-              "descriptionEn": "Choose 1 other unit of yours on the field, and give it Power+3000 until the end of this turn. You may choose 1 of its effects with [Active: Main] and activate it.\n Based on this unit's Power, choose 1 of the effects below.\n・5000 or more: Choose 1 other unit of yours on the field with 《Natalon Academy》. That unit gains \"[Attacker] If Hit is higher than the Encountering Unit, it may attack 1 more time immediately after this attack ends\" until the end of this turn.\n・8000 or more: Choose up to 2 of your units on the field with 《Natalon Academy》, and give them [Attacker] Piercing [1] and Power+3000 until the end of this turn.",
-              "descriptionDe": "Wähle 1 andere deiner Einheiten auf dem Feld, und gib ihr Stärke+3000 bis zum Ende dieses Zuges. Du kannst einen ihrer Effekte mit [Aktiv: Haupt] wählen und aktivieren.\n Basierend auf der Stärke dieser Einheit, wähle einen der folgenden Effekte.\n・5000 oder mehr: Wähle 1 andere deiner Einheiten auf dem Feld mit 《Natalon-Akademie》. Diese Einheit erhält „[Angreifer] Falls der Treffer höher als die begegnende Einheit ist, darf sie sofort nach Ende dieses Angriffs noch 1 weiteres Mal angreifen“ bis zum Ende dieses Zuges.\n・8000 oder mehr: Wähle bis zu 2 deiner Einheiten auf dem Feld mit 《Natalon-Akademie》, und gib ihnen [Angreifer] Durchbohren [1] und Stärke+3000 bis zum Ende dieses Zuges.",
-              "descriptionJp": "フィールドにいる他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選び発動することができる。\n このユニットのパワーに応じて、以下の効果の中から1つを選ぶ。\n・5000以上:フィールドにいる《ナタロン学園》を持つ他の自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで「【アタッカー】対面ユニットよりヒットが高いなら、この攻撃が終わった後に続けてもう1回攻撃できる」を得る。\n・8000以上:フィールドにいる《ナタロン学園》を持つ自分のユニットを2枚まで選び、このターンが終わるまで【アタッカー】貫通[1]を得てパワー+3000。",
-              "sortIndex": 5
+              "sortIndex": 2
             },
             {
               "id": "c-mtuos8k50802",
@@ -30659,33 +30581,7 @@
               "descriptionEn": "Based on the number of cards in your Damage Zone, all your units on the field gain all of the effects below.\n・4 or more: [Attacker] Plunder [1].\n・8 or more: [Attacker] Piercing [1].\n・12 or more: Power+3000, Hit+1.",
               "descriptionDe": "Basierend auf der Anzahl der Karten in deiner Schadenszone, erhalten alle deine Einheiten auf dem Feld alle folgenden Effekte.\n・4 oder mehr: [Angreifer] Plünderung [1].\n・8 oder mehr: [Angreifer] Durchbohren [1].\n・12 oder mehr: Stärke+3000, Treffer+1.",
               "descriptionJp": "自分のダメージゾーンにあるカードの数に応じて、フィールドにいるすべての自分ユニットは以下の効果をすべて得る。\n・4枚以上:【アタッカー】略奪[1]。\n・8枚以上:【アタッカー】貫通[1]。\n・12枚以上:パワー+3000、ヒット+1。",
-              "sortIndex": 6
-            },
-            {
-              "id": "c-mtuos8k5jd22",
-              "custom": true,
-              "name": "해변의 벨로나",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-004",
-              "description": "자신의 대미지 존에 있는 카드의 수에 따라 필드에 있는 모든 자신 유닛은 아래 효과를 모두 얻는다.\n・4장 이상:  약탈[1].\n・8장 이상:  관통[1].\n・12장 이상: 파워+3000, 히트+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_zjWQXwZK_d2cf86b7dcb21896288fff3cc94a000d3ca0fc38.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 여름 스페셜",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Beach Belorta",
-              "nameDe": "Strand-Belorta",
-              "nameJp": "浜辺のベローナ",
-              "descriptionEn": "Based on the number of cards in your Damage Zone, all your units on the field gain all of the effects below.\n・4 or more: [Attacker] Plunder [1].\n・8 or more: [Attacker] Piercing [1].\n・12 or more: Power+3000, Hit+1.",
-              "descriptionDe": "Basierend auf der Anzahl der Karten in deiner Schadenszone, erhalten alle deine Einheiten auf dem Feld alle folgenden Effekte.\n・4 oder mehr: [Angreifer] Plünderung [1].\n・8 oder mehr: [Angreifer] Durchbohren [1].\n・12 oder mehr: Stärke+3000, Treffer+1.",
-              "descriptionJp": "自分のダメージゾーンにあるカードの数に応じて、フィールドにいるすべての自分ユニットは以下の効果をすべて得る。\n・4枚以上:【アタッカー】略奪[1]。\n・8枚以上:【アタッカー】貫通[1]。\n・12枚以上:パワー+3000、ヒット+1。",
-              "sortIndex": 7
+              "sortIndex": 3
             },
             {
               "id": "c-mtuos8k5li69",
@@ -30711,33 +30607,7 @@
               "descriptionEn": "All your units with 《Heir》and Cost lower than the Skill with 《Sacred Vow》in your Skill Zone get Power+2000, Hit+1.\n Choose 1 card from your hand and trash it. Then choose 1 other unit of yours on the field with 《Heir》. That unit chooses and gains 1 of the effects below until the end of this turn. If that unit has Cost 0, it may choose all of them.\n・Duelist.\n・If an opposing unit blocked this unit's attack, deal 1 damage to the opponent.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Heir》from your Trash Zone and add it to your hand.",
               "descriptionDe": "Alle deine Einheiten mit 《Erbe》und niedrigeren Kosten als die Fähigkeit mit 《Heiliges Gelübde》in deiner Fähigkeitenzone erhalten Stärke+2000, Treffer+1.\n Wähle 1 Karte aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit 《Erbe》. Diese Einheit wählt und erhält 1 der folgenden Effekte bis zum Ende dieses Zuges. Falls diese Einheit Kosten 0 hat, kann sie alle wählen.\n・Duellant.\n・Falls eine gegnerische Einheit den Angriff dieser Einheit blockte, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Erbe》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のスキルゾーンにある《誓約》を持つスキルよりコストが低く、《継承者》を持つすべての自分ユニットのパワー+2000、ヒット+1。\n 自分の手札を1枚選びトラッシュする。そうしたら、フィールドにいる《継承者》を持つ他の自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで以下の効果のうち1つを選んで得る。そのユニットがコスト0なら、すべて選べる。\n・デュエリスト。\n・相手ユニットがこのユニットの攻撃を防御したなら、相手に1ダメージを与える。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《継承者》を持つユニットカードを1枚選び手札に加える。",
-              "sortIndex": 8
-            },
-            {
-              "id": "c-mtuos8k5fxhw",
-              "custom": true,
-              "name": "아키",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-005",
-              "description": "자신의 스킬 존에 있는 《성약》을 가진 스킬보다 코스트가 낮고 《계승자》를 가진 모든 자신 유닛의 파워+2000, 히트+1.\n 자신의 패를 1장 골라 트래시한다. 그러면 필드에 있는 《계승자》를 가진 다른 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 아래 효과 중 하나를 골라 얻는다. 그 유닛이 0코스트라면 모두 고를 수 있다.\n・ 듀얼리스트.\n・ 상대 유닛이 이 유닛의 공격을 방어했다면 상대에게 1대미지를 준다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 트래시 존에서 《계승자》를 가진 유닛 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_yMLdvkfH_9711669824072ca2a1b3fc380ba6c2472c00968c.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 계승자",
-                "f-mtao4tlgavot": "엔트리, 패시브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Aki",
-              "nameDe": "Aki",
-              "nameJp": "アキ",
-              "descriptionEn": "All your units with 《Heir》and Cost lower than the Skill with 《Sacred Vow》in your Skill Zone get Power+2000, Hit+1.\n Choose 1 card from your hand and trash it. Then choose 1 other unit of yours on the field with 《Heir》. That unit chooses and gains 1 of the effects below until the end of this turn. If that unit has Cost 0, it may choose all of them.\n・Duelist.\n・If an opposing unit blocked this unit's attack, deal 1 damage to the opponent.\n\n\nTrigger / Trash this card. Choose 1 unit card with 《Heir》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Alle deine Einheiten mit 《Erbe》und niedrigeren Kosten als die Fähigkeit mit 《Heiliges Gelübde》in deiner Fähigkeitenzone erhalten Stärke+2000, Treffer+1.\n Wähle 1 Karte aus deiner Hand und trashe sie. Wähle dann 1 andere deiner Einheiten auf dem Feld mit 《Erbe》. Diese Einheit wählt und erhält 1 der folgenden Effekte bis zum Ende dieses Zuges. Falls diese Einheit Kosten 0 hat, kann sie alle wählen.\n・Duellant.\n・Falls eine gegnerische Einheit den Angriff dieser Einheit blockte, füge dem Gegner 1 Schaden zu.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit 《Erbe》aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "自分のスキルゾーンにある《誓約》を持つスキルよりコストが低く、《継承者》を持つすべての自分ユニットのパワー+2000、ヒット+1。\n 自分の手札を1枚選びトラッシュする。そうしたら、フィールドにいる《継承者》を持つ他の自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで以下の効果のうち1つを選んで得る。そのユニットがコスト0なら、すべて選べる。\n・デュエリスト。\n・相手ユニットがこのユニットの攻撃を防御したなら、相手に1ダメージを与える。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《継承者》を持つユニットカードを1枚選び手札に加える。",
-              "sortIndex": 9
+              "sortIndex": 4
             },
             {
               "id": "c-mtuos8k5fd1x",
@@ -30763,33 +30633,7 @@
               "descriptionEn": "You cannot activate Skills with 《Sacred Vow》until the end of this turn. Choose 1 of your units on the field. That unit gains [Attacker] Piercing [1] and \"[Attacker] Draw 1 card\" until the end of this turn. Choose 1 of your units on the field with 《Heir》. That unit's Cost becomes 0 until the end of this turn. Then draw 1 card.",
               "descriptionDe": "Du kannst bis zum Ende dieses Zuges Fähigkeiten mit 《Heiliges Gelübde》nicht aktivieren. Wähle 1 deiner Einheiten auf dem Feld. Diese Einheit erhält [Angreifer] Durchbohren [1] und „[Angreifer] Ziehe 1 Karte“ bis zum Ende dieses Zuges. Wähle 1 deiner Einheiten auf dem Feld mit 《Erbe》. Die Kosten dieser Einheit werden bis zum Ende dieses Zuges 0. Ziehe dann 1 Karte.",
               "descriptionJp": "自分はこのターン終了時まで《誓約》を持つスキルを発動できない。フィールドにいる自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで【アタッカー】貫通[1]と「【アタッカー】カードを1枚ドローする」を得る。フィールドにいる《継承者》を持つ自分ユニットを1枚選ぶ。そのユニットは、このターン終了時までコスト0になる。そうしたら、カードを1枚ドローする。",
-              "sortIndex": 10
-            },
-            {
-              "id": "c-mtuos8k59p9j",
-              "custom": true,
-              "name": "봉염의 의식",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-006",
-              "description": "자신은 이 턴이 끝날 때까지 《성약》을 가진 스킬을 발동할 수 없다. 필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지  관통[1]과 「 카드를 1장 드로우한다」를 얻는다. 필드에 있는 《계승자》를 가진 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 0코스트가 된다. 그러면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_pU5XobxK_d5704568dfea2ea9c9d896fd63fb6cfdc7070c38.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "성약",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Ritual of Sealed Flame",
-              "nameDe": "Ritual der versiegelten Flamme",
-              "nameJp": "封焔の儀式",
-              "descriptionEn": "You cannot activate Skills with 《Sacred Vow》until the end of this turn. Choose 1 of your units on the field. That unit gains [Attacker] Piercing [1] and \"[Attacker] Draw 1 card\" until the end of this turn. Choose 1 of your units on the field with 《Heir》. That unit's Cost becomes 0 until the end of this turn. Then draw 1 card.",
-              "descriptionDe": "Du kannst bis zum Ende dieses Zuges Fähigkeiten mit 《Heiliges Gelübde》nicht aktivieren. Wähle 1 deiner Einheiten auf dem Feld. Diese Einheit erhält [Angreifer] Durchbohren [1] und „[Angreifer] Ziehe 1 Karte“ bis zum Ende dieses Zuges. Wähle 1 deiner Einheiten auf dem Feld mit 《Erbe》. Die Kosten dieser Einheit werden bis zum Ende dieses Zuges 0. Ziehe dann 1 Karte.",
-              "descriptionJp": "自分はこのターン終了時まで《誓約》を持つスキルを発動できない。フィールドにいる自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで【アタッカー】貫通[1]と「【アタッカー】カードを1枚ドローする」を得る。フィールドにいる《継承者》を持つ自分ユニットを1枚選ぶ。そのユニットは、このターン終了時までコスト0になる。そうしたら、カードを1枚ドローする。",
-              "sortIndex": 11
+              "sortIndex": 5
             },
             {
               "id": "c-mtuos8k5noz0",
@@ -30815,33 +30659,7 @@
               "descriptionEn": "Berserker (this unit must attack if able).",
               "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).",
               "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。",
-              "sortIndex": 12
-            },
-            {
-              "id": "c-mtuos8k5n1rv",
-              "custom": true,
-              "name": "라피-클래식 바캉스",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-005",
-              "description": "광전사(이 유닛은 가능하다면 반드시 공격해야 한다).",
-              "image": "nivel/CARDS/P/5abf82a892f0549c26939bd53be4bda8_z4VfP6JI_e50077a2048c9b8771668bdaf80fd602c242b0f0.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Rapi - Classic Vacance",
-              "nameDe": "Rapi - Klassischer Urlaub",
-              "nameJp": "ラピ-クラシックバカンス",
-              "descriptionEn": "Berserker (this unit must attack if able).",
-              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).",
-              "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。",
-              "sortIndex": 13
+              "sortIndex": 6
             },
             {
               "id": "c-mtuos8k5evll",
@@ -30867,33 +30685,7 @@
               "descriptionEn": "-",
               "descriptionDe": "-",
               "descriptionJp": "-",
-              "sortIndex": 14
-            },
-            {
-              "id": "c-mtuos8k5jtje",
-              "custom": true,
-              "name": "클레이",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-007",
-              "description": "-",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_AuhnWb5S_5351410891d0d69ff8a6a545862acca587d38a04.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "베이스 / 테트라",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Clay",
-              "nameDe": "Clay",
-              "nameJp": "クレイ",
-              "descriptionEn": "-",
-              "descriptionDe": "-",
-              "descriptionJp": "-",
-              "sortIndex": 15
+              "sortIndex": 7
             },
             {
               "id": "c-mtuos8k5deii",
@@ -30919,33 +30711,7 @@
               "descriptionEn": "All your units on the field gain \"[Attacker] Power+1000 until the end of this attack\" until the end of this turn.",
               "descriptionDe": "Alle deine Einheiten auf dem Feld erhalten „[Angreifer] Stärke+1000 bis zum Ende dieses Angriffs“ bis zum Ende dieses Zuges.",
               "descriptionJp": "このターン終了時まで、フィールドにいるすべての自分ユニットは「【アタッカー】この攻撃終了時までパワー+1000」を得る。",
-              "sortIndex": 16
-            },
-            {
-              "id": "c-mtuos8k5ujup",
-              "custom": true,
-              "name": "엠마-달링 레드",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-012",
-              "description": "이 턴이 끝날 때까지 필드에 있는 모든 자신 유닛은 「 이 공격이 끝날 때까지 파워+1000」을 얻는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_BoczpHky_fc8f306f46b135ec2800f66ff05312dd78e95358.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Emma - Darling Red",
-              "nameDe": "Emma - Darling Red",
-              "nameJp": "エマ-ダーリンレッド",
-              "descriptionEn": "All your units on the field gain \"[Attacker] Power+1000 until the end of this attack\" until the end of this turn.",
-              "descriptionDe": "Alle deine Einheiten auf dem Feld erhalten „[Angreifer] Stärke+1000 bis zum Ende dieses Angriffs“ bis zum Ende dieses Zuges.",
-              "descriptionJp": "このターン終了時まで、フィールドにいるすべての自分ユニットは「【アタッカー】この攻撃終了時までパワー+1000」を得る。",
-              "sortIndex": 17
+              "sortIndex": 8
             },
             {
               "id": "c-mtuos8k5y6w7",
@@ -30971,33 +30737,7 @@
               "descriptionEn": "Power+3000 until the end of this attack.",
               "descriptionDe": "Stärke+3000 bis zum Ende dieses Angriffs.",
               "descriptionJp": "この攻撃が終わるまでパワー+3000。",
-              "sortIndex": 18
-            },
-            {
-              "id": "c-mtuos8k5953c",
-              "custom": true,
-              "name": "라푼젤 : 퓨어 그레이스",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-005",
-              "description": "이 공격이 끝날 때까지 파워+3000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_FG3B7kWC_16ed9bd3dac1d4756f1b6a4d8457f7257d55b821.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 5500,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 필그림",
-                "f-mtao4tlgavot": "어태커",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Rapunzel: Pure Grace",
-              "nameDe": "Rapunzel: Reine Anmut",
-              "nameJp": "ラプンツェル:ピュアグレース",
-              "descriptionEn": "Power+3000 until the end of this attack.",
-              "descriptionDe": "Stärke+3000 bis zum Ende dieses Angriffs.",
-              "descriptionJp": "この攻撃が終わるまでパワー+3000。",
-              "sortIndex": 19
+              "sortIndex": 9
             },
             {
               "id": "c-mtuos8k5xamc",
@@ -31023,33 +30763,7 @@
               "descriptionEn": "Choose up to 2 cards from your hand and trash the rest. Draw cards until your hand has 3.\n\n\nTrigger / Trash this card. Choose 1 unit card with Cost 2 or less from your Trash Zone and add it to your hand.",
               "descriptionDe": "Wähle bis zu 2 Karten aus deiner Hand und trashe den Rest. Ziehe Karten, bis deine Hand 3 hat.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit Kosten 2 oder weniger aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分の手札を2枚まで選び、残りは全てトラッシュする。手札が3枚になるまでカードをドローする。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから2コスト以下のユニットカードを1枚選び手札に加える。",
-              "sortIndex": 20
-            },
-            {
-              "id": "c-mtuos8k5wgbr",
-              "custom": true,
-              "name": "꽃구경하지 않겠는가.",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT03-012",
-              "description": "자신의 패를 2장까지 고르고 나머지는 모두 트래시한다. 패가 3장이 될 때까지 카드를 드로우한다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 트래시 존에서 2코스트 이하인 유닛 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_Q8Osw3BG_b8c096fae859d3acc0d84ea6ccfa33820d08a9aa.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Shall We View the Flowers?",
-              "nameDe": "Wollen wir die Blüten betrachten?",
-              "nameJp": "花見でもしないか。",
-              "descriptionEn": "Choose up to 2 cards from your hand and trash the rest. Draw cards until your hand has 3.\n\n\nTrigger / Trash this card. Choose 1 unit card with Cost 2 or less from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle bis zu 2 Karten aus deiner Hand und trashe den Rest. Ziehe Karten, bis deine Hand 3 hat.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Einheitenkarte mit Kosten 2 oder weniger aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "自分の手札を2枚まで選び、残りは全てトラッシュする。手札が3枚になるまでカードをドローする。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから2コスト以下のユニットカードを1枚選び手札に加える。",
-              "sortIndex": 21
+              "sortIndex": 10
             },
             {
               "id": "c-mtuos8k5l4fi",
@@ -31075,33 +30789,7 @@
               "descriptionEn": "When your effects reference the number of cards in your Damage Zone, treat your Damage Zone as having 1 more card.\n Power+1000 until the end of this attack.",
               "descriptionDe": "Wenn deine Effekte sich auf die Anzahl der Karten in deiner Schadenszone beziehen, behandle deine Schadenszone so, als hätte sie 1 Karte mehr.\n Stärke+1000 bis zum Ende dieses Angriffs.",
               "descriptionJp": "自分の効果でダメージゾーンにあるカードの数を参照する時、自分のダメージゾーンにカードが1枚多くあるものとして扱う。\n この攻撃が終わるまでパワー+1000。",
-              "sortIndex": 22
-            },
-            {
-              "id": "c-mtuos8k58scu",
-              "custom": true,
-              "name": "한낮의 유영 플랑",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT04-006",
-              "description": "자신의 효과로 대미지 존에 있는 카드의 수를 참조할 때 자신의 대미지 존에 카드가 1장 더 있는 것으로 취급한다.\n 이 공격이 끝날 때까지 파워+1000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_2nYHZlWM_56a30600609902d8dc23b688295bacae32f851fc.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 2000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 폴리티아",
-                "f-mtao4tlgavot": "어태커, 패시브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Midday Swim Plang",
-              "nameDe": "Mittagsschwimmen Plang",
-              "nameJp": "真昼の遊泳 プラン",
-              "descriptionEn": "When your effects reference the number of cards in your Damage Zone, treat your Damage Zone as having 1 more card.\n Power+1000 until the end of this attack.",
-              "descriptionDe": "Wenn deine Effekte sich auf die Anzahl der Karten in deiner Schadenszone beziehen, behandle deine Schadenszone so, als hätte sie 1 Karte mehr.\n Stärke+1000 bis zum Ende dieses Angriffs.",
-              "descriptionJp": "自分の効果でダメージゾーンにあるカードの数を参照する時、自分のダメージゾーンにカードが1枚多くあるものとして扱う。\n この攻撃が終わるまでパワー+1000。",
-              "sortIndex": 23
+              "sortIndex": 11
             },
             {
               "id": "c-mtuos8k5n3ip",
@@ -31127,33 +30815,7 @@
               "descriptionEn": "If your units have attacked 2 or more times this turn, Encountering Unit's Power-3000 until the end of this turn. If that unit is trashed by this effect, draw 1 card.",
               "descriptionDe": "Falls deine Einheiten diesen Zug 2 oder mehr Mal angegriffen haben, Stärke der begegnenden Einheit-3000 bis zum Ende dieses Zuges. Falls diese Einheit durch diesen Effekt getrasht wird, ziehe 1 Karte.",
               "descriptionJp": "このターン中に自分ユニットが攻撃した回数が2回以上なら、このターン終了時まで対面ユニットのパワー-3000。この効果でそのユニットをトラッシュしたなら、カードを1枚ドローする。",
-              "sortIndex": 24
-            },
-            {
-              "id": "c-mtuos8k5oyku",
-              "custom": true,
-              "name": "한여름의 꿈 유스티아",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT06-020",
-              "description": "이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이라면 이 턴이 끝날 때까지 조우 유닛의 파워-3000. 이 효과로 그 유닛을 트래시했다면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_VY0MZ2Ki_977cc72add754ee97ae5c4cc9eab3564ab4832ab.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 4500,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 미스 애니바이스 대회",
-                "f-mtao4tlgavot": "어태커, 체인",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Midsummer Dream Justia",
-              "nameDe": "Mittsommertraum Justia",
-              "nameJp": "真夏の夢 ユスティア",
-              "descriptionEn": "If your units have attacked 2 or more times this turn, Encountering Unit's Power-3000 until the end of this turn. If that unit is trashed by this effect, draw 1 card.",
-              "descriptionDe": "Falls deine Einheiten diesen Zug 2 oder mehr Mal angegriffen haben, Stärke der begegnenden Einheit-3000 bis zum Ende dieses Zuges. Falls diese Einheit durch diesen Effekt getrasht wird, ziehe 1 Karte.",
-              "descriptionJp": "このターン中に自分ユニットが攻撃した回数が2回以上なら、このターン終了時まで対面ユニットのパワー-3000。この効果でそのユニットをトラッシュしたなら、カードを1枚ドローする。",
-              "sortIndex": 25
+              "sortIndex": 12
             },
             {
               "id": "c-mtuos8k5f2uv",
@@ -31179,33 +30841,7 @@
               "descriptionEn": "Choose 1 of your units on the field with Cost 3 or less. That unit may attack 1 more time during this turn's Attack Phase.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Kosten 3 oder weniger. Diese Einheit darf während der Angriffsphase dieses Zuges noch 1 weiteres Mal angreifen.",
               "descriptionJp": "フィールドにいるコスト3以下の自分のユニットを1枚選ぶ。そのユニットはこのターンのアタックフェイズ中にもう1回攻撃できる。",
-              "sortIndex": 26
-            },
-            {
-              "id": "c-mtuos8k5tjg7",
-              "custom": true,
-              "name": "얼어붙은 의지",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT06-037",
-              "description": "필드에 있는 3코스트 이하인 자신 유닛을 1장 고른다. 그 유닛은 이 턴의 어택 페이즈 중 1번 더 공격할 수 있다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_2xHGW6i3_ad72d1d380af1d605df7828cd67cbf13158fbb07.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Frozen Will",
-              "nameDe": "Gefrorener Wille",
-              "nameJp": "凍てついた意志",
-              "descriptionEn": "Choose 1 of your units on the field with Cost 3 or less. That unit may attack 1 more time during this turn's Attack Phase.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit Kosten 3 oder weniger. Diese Einheit darf während der Angriffsphase dieses Zuges noch 1 weiteres Mal angreifen.",
-              "descriptionJp": "フィールドにいるコスト3以下の自分のユニットを1枚選ぶ。そのユニットはこのターンのアタックフェイズ中にもう1回攻撃できる。",
-              "sortIndex": 27
+              "sortIndex": 13
             },
             {
               "id": "c-mtuos8k5qx6z",
@@ -31231,33 +30867,7 @@
               "descriptionEn": "Berserker (this unit must attack if able).",
               "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).",
               "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。",
-              "sortIndex": 28
-            },
-            {
-              "id": "c-mtuos8k5r5lf",
-              "custom": true,
-              "name": "홍련 : 흑영 - 연화",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT08-002",
-              "description": "광전사(이 유닛은 가능하다면 반드시 공격해야 한다).",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_Wbs6015q_9fb03a9344127ee47669e3fd72ca86c467b16c54.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 필그림",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Crimson: Black Shadow - Lotus Flower",
-              "nameDe": "Crimson: Black Shadow - Lotusblüte",
-              "nameJp": "紅蓮 : 黒影 - 蓮花",
-              "descriptionEn": "Berserker (this unit must attack if able).",
-              "descriptionDe": "Berserker (diese Einheit muss angreifen, falls möglich).",
-              "descriptionJp": "狂戦士（このユニットは可能なら必ず攻撃しなければならない）。",
-              "sortIndex": 29
+              "sortIndex": 14
             },
             {
               "id": "c-mtuos8k5fh2p",
@@ -31283,33 +30893,7 @@
               "descriptionEn": "Choose 1 opposing unit on the field, and give it Power-2000 until the end of this turn.",
               "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld, und gib ihr Stärke-2000 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-2000。",
-              "sortIndex": 30
-            },
-            {
-              "id": "c-mtuos8k5opym",
-              "custom": true,
-              "name": "약점 간파",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST01-012",
-              "description": "필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-2000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_NZcDRw3g_60a355c7cb60d4abcabfb505c69989c25672fc84.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Weakness Exposed",
-              "nameDe": "Schwäche erkannt",
-              "nameJp": "弱点看破",
-              "descriptionEn": "Choose 1 opposing unit on the field, and give it Power-2000 until the end of this turn.",
-              "descriptionDe": "Wähle 1 gegnerische Einheit auf dem Feld, und gib ihr Stärke-2000 bis zum Ende dieses Zuges.",
-              "descriptionJp": "フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-2000。",
-              "sortIndex": 31
+              "sortIndex": 15
             },
             {
               "id": "c-mtuos8k50kjg",
@@ -31335,33 +30919,7 @@
               "descriptionEn": "Base Side\n You may only put Fire cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n Choose 1 of your units on the field with Cost 0, and give it Power+2000, Hit+1 until the end of this turn.",
               "descriptionDe": "Grundseite\n Du darfst nur Feuer-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Wähle 1 deiner Einheiten auf dem Feld mit Kosten 0, und gib ihr Stärke+2000, Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに炎のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n フィールドにいる0コストの自分のユニットを1枚選び、このターンが終わるまでパワー+2000、ヒット+1。",
-              "sortIndex": 32
-            },
-            {
-              "id": "c-mtuos8k5jnk2",
-              "custom": true,
-              "name": "리나크",
-              "type": "리더",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST06-001",
-              "description": "기본면\n 자신의 덱에 카드만 넣을 수 있다.\n 자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.\n\n각성면\n 필드에 있는 0코스트인 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000, 히트+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_0o2BOqr8_ef2e3a0119f57424bd9ed56c45cce648c61e1dc6.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "계승자",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Rinak",
-              "nameDe": "Rinak",
-              "nameJp": "リナク",
-              "descriptionEn": "Base Side\n You may only put Fire cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n Choose 1 of your units on the field with Cost 0, and give it Power+2000, Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Feuer-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Wähle 1 deiner Einheiten auf dem Feld mit Kosten 0, und gib ihr Stärke+2000, Treffer+1 bis zum Ende dieses Zuges.",
-              "descriptionJp": "基本面\n 自分のデッキに炎のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n フィールドにいる0コストの自分のユニットを1枚選び、このターンが終わるまでパワー+2000、ヒット+1。",
-              "sortIndex": 33
+              "sortIndex": 16
             },
             {
               "id": "c-mtuos8k5czq2",
@@ -31387,33 +30945,7 @@
               "descriptionEn": "Choose up to 2 cards other than 〈Radiant Eternity〉from your Trash Zone, so that their total Cost is equal to or less than the number of cards in your Damage Zone, and add them to your hand.\n\n\nTrigger / Trash this card. Choose up to 1 unit on the field and give it Power-3000 until the end of your turn.",
               "descriptionDe": "Wähle bis zu 2 andere Karten als 〈Strahlende Ewigkeit〉aus deiner Trash-Zone, sodass ihre Gesamtkosten gleich oder niedriger als die Anzahl der Karten in deiner Schadenszone sind, und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle bis zu 1 Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende deines Zuges.",
               "descriptionJp": "コストの合計が自分のダメージゾーンにあるカードの数以下になるよう、自分のトラッシュゾーンから〈輝かしき永遠〉ではないカードを2枚まで選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。フィールドにいるユニットを1枚まで選び、自分のターン終了時までパワー-3000。",
-              "sortIndex": 34
-            },
-            {
-              "id": "c-mtuos8k58rdu",
-              "custom": true,
-              "name": "찬란한 영원",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST06-014",
-              "description": "코스트 합이 자신의 대미지 존에 있는 카드의 수 이하가 되도록 자신의 트래시 존에서 〈찬란한 영원〉이 아닌 카드를 2장까지 골라 패에 넣는다.\n\n\n트리거 / 이 카드를 트래시한다. 필드에 있는 유닛을 1장까지 골라, 자신의 턴이 끝날 때까지 파워-3000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_EaPXH3b7_6fed602059ba806464698b8fea2d651706f1a970.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Radiant Eternity",
-              "nameDe": "Strahlende Ewigkeit",
-              "nameJp": "燦爛たる永遠",
-              "descriptionEn": "Choose up to 2 cards other than 〈Radiant Eternity〉from your Trash Zone, so that their total Cost is equal to or less than the number of cards in your Damage Zone, and add them to your hand.\n\n\nTrigger / Trash this card. Choose up to 1 unit on the field and give it Power-3000 until the end of your turn.",
-              "descriptionDe": "Wähle bis zu 2 andere Karten als 〈Strahlende Ewigkeit〉aus deiner Trash-Zone, sodass ihre Gesamtkosten gleich oder niedriger als die Anzahl der Karten in deiner Schadenszone sind, und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle bis zu 1 Einheit auf dem Feld und gib ihr Stärke-3000 bis zum Ende deines Zuges.",
-              "descriptionJp": "コストの合計が自分のダメージゾーンにあるカードの数以下になるよう、自分のトラッシュゾーンから〈輝かしき永遠〉ではないカードを2枚まで選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。フィールドにいるユニットを1枚まで選び、自分のターン終了時までパワー-3000。",
-              "sortIndex": 35
+              "sortIndex": 17
             },
             {
               "id": "c-mtuos8k5kapk",
@@ -31439,33 +30971,7 @@
               "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.\n Power+3000 until the end of this attack.",
               "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.\n Stärke+3000 bis zum Ende dieses Angriffs.",
               "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。\n この攻撃が終わるまでパワー+3000。",
-              "sortIndex": 36
-            },
-            {
-              "id": "c-mtuos8k5j2jv",
-              "custom": true,
-              "name": "발렌타인 이바",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-012",
-              "description": "이 유닛이 배치되면 카드를 1장 드로우한다. 이 유닛이 트래시되면 자신의 패를 1장 골라 트래시한다.\n 이 공격이 끝날 때까지 파워+3000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_hnzEqgmH_03efed3a45090acfb9547fe3e5e8e4d02b3f9f68.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 발렌타인",
-                "f-mtao4tlgavot": "어태커, 크레딧",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Valentine Eva",
-              "nameDe": "Valentin Eva",
-              "nameJp": "バレンタイン イヴァ",
-              "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.\n Power+3000 until the end of this attack.",
-              "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.\n Stärke+3000 bis zum Ende dieses Angriffs.",
-              "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。\n この攻撃が終わるまでパワー+3000。",
-              "sortIndex": 37
+              "sortIndex": 18
             },
             {
               "id": "c-mtuos8k5yk8q",
@@ -31491,33 +30997,7 @@
               "descriptionEn": "Choose 1 of your units on the field, and give it Power+2000 until the end of your turn. If that unit has [Attacker], choose 1 Skill card without [Trigger] and Cost 2 from your Trash Zone and add it to your hand.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Stärke+2000 bis zum Ende deines Zuges. Falls diese Einheit [Angreifer] hat, wähle 1 Fähigkeitskarte ohne [Trigger] mit Kosten 2 aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び、自分のターンが終わるまでパワー+2000。そのユニットが【アタッカー】を持っているなら、自分のトラッシュゾーンから【トリガー】を持たずコスト2のスキルカードを1枚選び手札に加える。",
-              "sortIndex": 38
-            },
-            {
-              "id": "c-mtuos8k5scbg",
-              "custom": true,
-              "name": "전체 주목!",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-015",
-              "description": "필드에 있는 자신 유닛을 1장 골라, 자신의 턴이 끝날 때까지 파워+2000. 그 유닛이 를 가지고 있다면 자신의 트래시 존에서 를 가지지 않고 2코스트인 스킬 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_ZOano2Ph_f7337338b40ab863b50c5ec55cf2aeda28072d95.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Everyone, Attention!",
-              "nameDe": "Achtung, alle!",
-              "nameJp": "全員注目!",
-              "descriptionEn": "Choose 1 of your units on the field, and give it Power+2000 until the end of your turn. If that unit has [Attacker], choose 1 Skill card without [Trigger] and Cost 2 from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Stärke+2000 bis zum Ende deines Zuges. Falls diese Einheit [Angreifer] hat, wähle 1 Fähigkeitskarte ohne [Trigger] mit Kosten 2 aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び、自分のターンが終わるまでパワー+2000。そのユニットが【アタッカー】を持っているなら、自分のトラッシュゾーンから【トリガー】を持たずコスト2のスキルカードを1枚選び手札に加える。",
-              "sortIndex": 39
+              "sortIndex": 19
             },
             {
               "id": "c-mtuos8k5muel",
@@ -31543,33 +31023,7 @@
               "descriptionEn": "Trash all Skills in your Skill Zone. If 3 or more Skills were trashed by this effect, deal 1 damage to the opponent. You cannot activate 〈Into the Corrupt Pleasure〉until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
               "descriptionDe": "Trashe alle Fähigkeiten in deiner Fähigkeitenzone. Falls 3 oder mehr Fähigkeiten durch diesen Effekt getrasht wurden, füge dem Gegner 1 Schaden zu. Du kannst bis zum Ende dieses Zuges 〈Hinein in die verdorbene Lust〉nicht aktivieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "自分のスキルゾーンにあるスキルをすべてトラッシュする。この効果でトラッシュしたスキルが3枚以上なら、相手に1ダメージを与える。自分はこのターン終了時まで〈堕落の愉悦の中へ〉を発動できない。\n\n\nトリガー/このカードを自分の手札に加える。",
-              "sortIndex": 40
-            },
-            {
-              "id": "c-mtuos8k5lx97",
-              "custom": true,
-              "name": "타락의 유열 속으로",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-016",
-              "description": "자신의 스킬 존에 있는 스킬을 모두 트래시한다. 이 효과로 트래시한 스킬이 3장 이상이라면 상대에게 1대미지를 준다. 자신은 이 턴이 끝날 때까지 〈타락의 유열 속으로〉를 발동할 수 없다.\n\n\n트리거 / 이 카드를 자신의 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_Urz5KNn6_72085eb83759f8002a90835a97c2abbf8da87a2c.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Into the Corrupt Pleasure",
-              "nameDe": "Hinein in die verdorbene Lust",
-              "nameJp": "堕落の愉悦の中へ",
-              "descriptionEn": "Trash all Skills in your Skill Zone. If 3 or more Skills were trashed by this effect, deal 1 damage to the opponent. You cannot activate 〈Into the Corrupt Pleasure〉until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Trashe alle Fähigkeiten in deiner Fähigkeitenzone. Falls 3 oder mehr Fähigkeiten durch diesen Effekt getrasht wurden, füge dem Gegner 1 Schaden zu. Du kannst bis zum Ende dieses Zuges 〈Hinein in die verdorbene Lust〉nicht aktivieren.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
-              "descriptionJp": "自分のスキルゾーンにあるスキルをすべてトラッシュする。この効果でトラッシュしたスキルが3枚以上なら、相手に1ダメージを与える。自分はこのターン終了時まで〈堕落の愉悦の中へ〉を発動できない。\n\n\nトリガー/このカードを自分の手札に加える。",
-              "sortIndex": 41
+              "sortIndex": 20
             },
             {
               "id": "c-mtuos8k5thxp",
@@ -31595,33 +31049,7 @@
               "descriptionEn": "When the battle this unit attacked or blocked in ends, trash this unit.\n If there is an Encountering Unit, attack with this unit.\n Duelist (this unit's Encountering Unit must block if able).",
               "descriptionDe": "Wenn der Kampf endet, in dem diese Einheit angriff oder blockte, trashe diese Einheit.\n Falls eine begegnende Einheit vorhanden ist, greife mit dieser Einheit an.\n Duellant (die begegnende Einheit dieser Einheit muss blocken, falls möglich).",
               "descriptionJp": "このユニットが攻撃または防御した戦闘が終わる時、このユニットをトラッシュする。\n 対面ユニットがいるなら、このユニットで攻撃する。\n デュエリスト（このユニットの対面ユニットは可能なら必ず防御しなければならない）。",
-              "sortIndex": 42
-            },
-            {
-              "id": "c-mtuos8k5qa5i",
-              "custom": true,
-              "name": "사막의 꽃 실비아",
-              "type": "유닛",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST10-003",
-              "description": "이 유닛이 공격하거나 방어한 전투가 끝날 때 이 유닛을 트래시한다.\n 조우 유닛이 있다면 이 유닛으로 공격한다.\n 듀얼리스트(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_VzuvKb78_05f09f826393a09caaf1396d59bf108b49901a0f.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 알데바란 용병단",
-                "f-mtao4tlgavot": "엔트리, 어태커, 패시브",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Desert Flower Silvia",
-              "nameDe": "Wüstenblume Silvia",
-              "nameJp": "砂漠の花 シルビア",
-              "descriptionEn": "When the battle this unit attacked or blocked in ends, trash this unit.\n If there is an Encountering Unit, attack with this unit.\n Duelist (this unit's Encountering Unit must block if able).",
-              "descriptionDe": "Wenn der Kampf endet, in dem diese Einheit angriff oder blockte, trashe diese Einheit.\n Falls eine begegnende Einheit vorhanden ist, greife mit dieser Einheit an.\n Duellant (die begegnende Einheit dieser Einheit muss blocken, falls möglich).",
-              "descriptionJp": "このユニットが攻撃または防御した戦闘が終わる時、このユニットをトラッシュする。\n 対面ユニットがいるなら、このユニットで攻撃する。\n デュエリスト（このユニットの対面ユニットは可能なら必ず防御しなければならない）。",
-              "sortIndex": 43
+              "sortIndex": 21
             },
             {
               "id": "c-mtuos8k5o6ut",
@@ -31647,33 +31075,7 @@
               "descriptionEn": "Choose up to 2 cards other than 〈B-Bare It Proudly!〉from your Trash Zone, so that their total Cost is equal to or less than the number of cards in your hand, and add them to your hand.\n\n\nTrigger / Trash this card. Choose 1 Skill card from your Trash Zone with Cost equal to or less than your Leader Level, and add it to your hand.",
               "descriptionDe": "Wähle bis zu 2 andere Karten als 〈S-Stolz enthüllen!〉aus deiner Trash-Zone, sodass ihre Gesamtkosten gleich oder niedriger als die Anzahl deiner Handkarten sind, und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level, und lege sie auf deine Hand.",
               "descriptionJp": "コストの合計が自分の手札の枚数以下になるよう、自分のトラッシュゾーンから〈さあ、堂々と露出を!〉以外のカードを2枚まで選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンからコストが自分のリーダーレベル以下のスキルカードを1枚選び手札に加える。",
-              "sortIndex": 44
-            },
-            {
-              "id": "c-mtuos8k57pl1",
-              "custom": true,
-              "name": "다, 당당하게 노출을!",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST10-014",
-              "description": "코스트 합이 자신의 패 장수 이하가 되도록 자신의 트래시 존에서 〈다, 당당하게 노출을!〉 이외의 카드를 2장까지 골라 패에 넣는다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 트래시 존에서 코스트가 자신의 리더 레벨 이하인 스킬 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_m74O2VEP_b408a145e74b930192a4462f275356fd975cb5a8.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "B-Bare It Proudly!",
-              "nameDe": "S-Stolz enthüllen!",
-              "nameJp": "さあ、堂々と露出を!",
-              "descriptionEn": "Choose up to 2 cards other than 〈B-Bare It Proudly!〉from your Trash Zone, so that their total Cost is equal to or less than the number of cards in your hand, and add them to your hand.\n\n\nTrigger / Trash this card. Choose 1 Skill card from your Trash Zone with Cost equal to or less than your Leader Level, and add it to your hand.",
-              "descriptionDe": "Wähle bis zu 2 andere Karten als 〈S-Stolz enthüllen!〉aus deiner Trash-Zone, sodass ihre Gesamtkosten gleich oder niedriger als die Anzahl deiner Handkarten sind, und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level, und lege sie auf deine Hand.",
-              "descriptionJp": "コストの合計が自分の手札の枚数以下になるよう、自分のトラッシュゾーンから〈さあ、堂々と露出を!〉以外のカードを2枚まで選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンからコストが自分のリーダーレベル以下のスキルカードを1枚選び手札に加える。",
-              "sortIndex": 45
+              "sortIndex": 22
             },
             {
               "id": "c-mtuos8k56u9v",
@@ -31699,33 +31101,7 @@
               "descriptionEn": "You cannot activate 〈Knight of Blood〉until the end of this turn. Choose 1 of your units on the field. That unit gains \"[Attacker] Trash the Encountering Unit\" until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
               "descriptionDe": "Du kannst bis zum Ende dieses Zuges 〈Ritter des Blutes〉nicht aktivieren. Wähle 1 deiner Einheiten auf dem Feld. Diese Einheit erhält „[Angreifer] Trashe die begegnende Einheit“ bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
               "descriptionJp": "自分はこのターン終了時まで〈血の騎士〉を発動できない。フィールドにいる自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで「【アタッカー】対面ユニットをトラッシュする」を得る。\n\n\nトリガー/このカードを自分の手札に加える。",
-              "sortIndex": 46
-            },
-            {
-              "id": "c-mtuos8k5rc9r",
-              "custom": true,
-              "name": "피의 기사",
-              "type": "스킬",
-              "element": "화염",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST10-016",
-              "description": "자신은 이 턴이 끝날 때까지 〈피의 기사〉를 발동할 수 없다. 필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 「 조우 유닛을 트래시한다」를 얻는다.\n\n\n트리거 / 이 카드를 자신의 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_QxwFeK10_221990b8074d33f3f67e54765e0b38a026a0c5ac.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Knight of Blood",
-              "nameDe": "Ritter des Blutes",
-              "nameJp": "血の騎士",
-              "descriptionEn": "You cannot activate 〈Knight of Blood〉until the end of this turn. Choose 1 of your units on the field. That unit gains \"[Attacker] Trash the Encountering Unit\" until the end of this turn.\n\n\nTrigger / Add this card to your hand.",
-              "descriptionDe": "Du kannst bis zum Ende dieses Zuges 〈Ritter des Blutes〉nicht aktivieren. Wähle 1 deiner Einheiten auf dem Feld. Diese Einheit erhält „[Angreifer] Trashe die begegnende Einheit“ bis zum Ende dieses Zuges.\n\n\nTrigger / Lege diese Karte auf deine Hand.",
-              "descriptionJp": "自分はこのターン終了時まで〈血の騎士〉を発動できない。フィールドにいる自分ユニットを1枚選ぶ。そのユニットは、このターン終了時まで「【アタッカー】対面ユニットをトラッシュする」を得る。\n\n\nトリガー/このカードを自分の手札に加える。",
-              "sortIndex": 47
+              "sortIndex": 23
             },
             {
               "id": "c-mtuos8k5y52l",
@@ -31751,33 +31127,7 @@
               "descriptionEn": "Hit+1 until the end of this turn.",
               "descriptionDe": "Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "このターン終了時までヒット+1。",
-              "sortIndex": 48
-            },
-            {
-              "id": "c-mtuos8k5cc4j",
-              "custom": true,
-              "name": "도라-다크 로즈",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-033",
-              "description": "이 턴이 끝날 때까지 히트+1.",
-              "image": "nivel/CARDS/P/5abf82a892f0549c26939bd53be4bda8_iengI5DF_a62d3ebd9565833f38709611fc08f1ed1a05cca8.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Dora - Dark Rose",
-              "nameDe": "Dora - Dunkle Rose",
-              "nameJp": "ドラ-ダークローズ",
-              "descriptionEn": "Hit+1 until the end of this turn.",
-              "descriptionDe": "Treffer+1 bis zum Ende dieses Zuges.",
-              "descriptionJp": "このターン終了時までヒット+1。",
-              "sortIndex": 49
+              "sortIndex": 24
             },
             {
               "id": "c-mtuos8k5dd81",
@@ -31803,33 +31153,7 @@
               "descriptionEn": "All your units on the field with 《Base》get Power+2000.",
               "descriptionDe": "Alle deine Einheiten auf dem Feld mit 《Base》erhalten Stärke+2000.",
               "descriptionJp": "フィールドにいる《ベース》を持つすべての自分のユニットのパワー+2000。",
-              "sortIndex": 50
-            },
-            {
-              "id": "c-mtuos8k55djl",
-              "custom": true,
-              "name": "퀀시",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-036",
-              "description": "필드에 있는 《베이스》를 가진 모든 자신 유닛의 파워+2000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_GJxICjgk_719c166d75cdd56db1be6fc3d2979b7570ae5721.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 3500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 미실리스",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Quency",
-              "nameDe": "Quency",
-              "nameJp": "クエンシー",
-              "descriptionEn": "All your units on the field with 《Base》get Power+2000.",
-              "descriptionDe": "Alle deine Einheiten auf dem Feld mit 《Base》erhalten Stärke+2000.",
-              "descriptionJp": "フィールドにいる《ベース》を持つすべての自分のユニットのパワー+2000。",
-              "sortIndex": 51
+              "sortIndex": 25
             },
             {
               "id": "c-mtuos8k572ci",
@@ -31855,33 +31179,7 @@
               "descriptionEn": "Frontline Formation [Hit+1] (if all of your Unit Zones have a unit, Hit+1).",
               "descriptionDe": "Frontaufbau [Treffer+1] (falls alle deine Einheitenzonen eine Einheit haben, Treffer+1).",
               "descriptionJp": "前線構築[ヒット+1](自分の全てのユニットゾーンにユニットが存在するならヒット+1)。",
-              "sortIndex": 52
-            },
-            {
-              "id": "c-mtuos8k5pf59",
-              "custom": true,
-              "name": "디젤-미드나잇 스트로베리",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-037",
-              "description": "전선구축[히트+1](자신의 모든 유닛 존에 유닛이 존재한다면 히트+1).",
-              "image": "nivel/CARDS/P/5abf82a892f0549c26939bd53be4bda8_x7QPtfDZ_e6fcc31266f97581954b6a4b0ae0e7db47f0586f.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 4500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "패시브, 전선구축",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Diesel - Midnight Strawberry",
-              "nameDe": "Diesel - Mitternachtserdbeere",
-              "nameJp": "ディーゼル-ミッドナイトストロベリー",
-              "descriptionEn": "Frontline Formation [Hit+1] (if all of your Unit Zones have a unit, Hit+1).",
-              "descriptionDe": "Frontaufbau [Treffer+1] (falls alle deine Einheitenzonen eine Einheit haben, Treffer+1).",
-              "descriptionJp": "前線構築[ヒット+1](自分の全てのユニットゾーンにユニットが存在するならヒット+1)。",
-              "sortIndex": 53
+              "sortIndex": 26
             },
             {
               "id": "c-mtuos8k5qt22",
@@ -31907,33 +31205,7 @@
               "descriptionEn": "Choose 1 card from your hand and trash it. Then choose 1 of your units on the field and give it Power+4000 until the end of this turn.",
               "descriptionDe": "Wähle 1 Karte aus deiner Hand und trashe sie. Wähle dann 1 deiner Einheiten auf dem Feld und gib ihr Stärke+4000 bis zum Ende dieses Zuges.",
               "descriptionJp": "自分の手札を1枚選びトラッシュする。そうすればフィールドにいる自分ユニットを1枚選び、このターン終了時までパワー+4000。",
-              "sortIndex": 54
-            },
-            {
-              "id": "c-mtuos8k5ekxr",
-              "custom": true,
-              "name": "루피",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-038",
-              "description": "자신의 패를 1장 골라 트래시한다. 그러면 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+4000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_WKNMGkvx_062c38927ec23abdbd6d00fb765ba2d61a96e8b0.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Rupee",
-              "nameDe": "Rupee",
-              "nameJp": "ルピ",
-              "descriptionEn": "Choose 1 card from your hand and trash it. Then choose 1 of your units on the field and give it Power+4000 until the end of this turn.",
-              "descriptionDe": "Wähle 1 Karte aus deiner Hand und trashe sie. Wähle dann 1 deiner Einheiten auf dem Feld und gib ihr Stärke+4000 bis zum Ende dieses Zuges.",
-              "descriptionJp": "自分の手札を1枚選びトラッシュする。そうすればフィールドにいる自分ユニットを1枚選び、このターン終了時までパワー+4000。",
-              "sortIndex": 55
+              "sortIndex": 27
             },
             {
               "id": "c-mtuos8k58uie",
@@ -31959,33 +31231,7 @@
               "descriptionEn": "Trigger / Trash this card. Your Leader Level+1.",
               "descriptionDe": "Trigger / Trashe diese Karte. Dein Anführer-Level+1.",
               "descriptionJp": "トリガー/このカードをトラッシュする。自分のリーダーレベル+1。",
-              "sortIndex": 56
-            },
-            {
-              "id": "c-mtuos8k5y8hi",
-              "custom": true,
-              "name": "마르차나-스쿨 데이즈",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-011",
-              "description": "트리거 / 이 카드를 트래시한다. 자신의 리더 레벨+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_cLMfEzyR_d5010ad2df92afa6201905c7396cf6653b958551.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 6500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "베이스 / 엘리시온",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Marciana - School Days",
-              "nameDe": "Marciana - Schultage",
-              "nameJp": "マルチャナ-スクールデイズ",
-              "descriptionEn": "Trigger / Trash this card. Your Leader Level+1.",
-              "descriptionDe": "Trigger / Trashe diese Karte. Dein Anführer-Level+1.",
-              "descriptionJp": "トリガー/このカードをトラッシュする。自分のリーダーレベル+1。",
-              "sortIndex": 57
+              "sortIndex": 28
             },
             {
               "id": "c-mtuos8k5vgvz",
@@ -32011,33 +31257,7 @@
               "descriptionEn": "Once per your and the opponent's turn each, when this unit moves, your Leader Level+1.",
               "descriptionDe": "Einmal pro deinem und dem gegnerischen Zug je, wenn diese Einheit sich bewegt, dein Anführer-Level+1.",
               "descriptionJp": "自分と相手のターンごとに1回、このユニットが移動すると、自分のリーダーレベル+1。",
-              "sortIndex": 58
-            },
-            {
-              "id": "c-mtuos8k5vcns",
-              "custom": true,
-              "name": "레이븐-미드서머 앨리스",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-007",
-              "description": "자신과 상대의 턴마다 1번씩, 이 유닛이 이동하면 자신의 리더 레벨+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_p39qEfza_ef284144757169f9ef755d8a150421154cc14e78.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 콜로니",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Raven - Midsummer Alice",
-              "nameDe": "Raven - Mittsommer-Alice",
-              "nameJp": "レイヴン-ミッドサマーアリス",
-              "descriptionEn": "Once per your and the opponent's turn each, when this unit moves, your Leader Level+1.",
-              "descriptionDe": "Einmal pro deinem und dem gegnerischen Zug je, wenn diese Einheit sich bewegt, dein Anführer-Level+1.",
-              "descriptionJp": "自分と相手のターンごとに1回、このユニットが移動すると、自分のリーダーレベル+1。",
-              "sortIndex": 59
+              "sortIndex": 29
             },
             {
               "id": "c-mtuos8k5gtmk",
@@ -32063,33 +31283,7 @@
               "descriptionEn": "Choose 1 unit of yours other than 〈Raven - Cyber Trickster〉in an adjacent lane, trash it, and move to the Unit Zone it was in.\n If this unit moved by 〈Raven - Cyber Trickster〉's effect this turn and this unit's Power is equal to or greater than the Encountering Unit's Power, you may trash the Encountering Unit.\n\n\nTrigger / Trash this card. Choose 1 of your units on the field and give it Power+2000 until the end of this turn. You may move that unit to an adjacent Unit Zone of yours.",
               "descriptionDe": "Wähle 1 andere deiner Einheiten als 〈Raven - Cyber-Trickser〉in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war.\n Falls diese Einheit diesen Zug durch den Effekt von 〈Raven - Cyber-Trickser〉bewegt wurde und die Stärke dieser Einheit gleich oder größer als die Stärke der begegnenden Einheit ist, kannst du die begegnende Einheit trashen.\n\n\nTrigger / Trashe diese Karte. Wähle 1 deiner Einheiten auf dem Feld und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Du kannst diese Einheit in eine angrenzende Einheitenzone von dir bewegen.",
               "descriptionJp": "隣接するレーンにいる〈レイヴン-サイバートリックスター〉以外の自分ユニットを1枚選びトラッシュし、そのユニットがいたユニットゾーンへ移動する。\n このターン中にこのユニットが〈レイヴン-サイバートリックスター〉の効果で移動し、このユニットのパワーが対面ユニットのパワー以上なら、対面ユニットをトラッシュできる。\n\n\nトリガー/このカードをトラッシュする。フィールドにいる自分ユニットを1枚選び、このターン終了時までパワー+2000。そのユニットを隣接する自分のユニットゾーンへ移動できる。",
-              "sortIndex": 60
-            },
-            {
-              "id": "c-mtuos8k5j6va",
-              "custom": true,
-              "name": "레이븐-사이버 트릭스터",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-021",
-              "description": "인접한 레인에 있는 〈레이븐-사이버 트릭스터〉 이외의 자신 유닛을 1장 골라 트래시하고 그 유닛이 있던 유닛 존으로 이동한다.\n 이 턴 동안 이 유닛이 〈레이븐-사이버 트릭스터〉의 효과로 이동했고 이 유닛의 파워가 조우 유닛의 파워 이상이라면 조우 유닛을 트래시할 수 있다.\n\n\n트리거 / 이 카드를 트래시한다. 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000. 그 유닛을 인접한 자신의 유닛 존으로 이동할 수 있다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_10aHMjn4_c2d7daf224723e0d51dae1644c732ec7e1f27744.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 콜로니",
-                "f-mtao4tlgavot": "어태커, 액티브",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Raven - Cyber Trickster",
-              "nameDe": "Raven - Cyber-Trickser",
-              "nameJp": "レイヴン-サイバートリックスター",
-              "descriptionEn": "Choose 1 unit of yours other than 〈Raven - Cyber Trickster〉in an adjacent lane, trash it, and move to the Unit Zone it was in.\n If this unit moved by 〈Raven - Cyber Trickster〉's effect this turn and this unit's Power is equal to or greater than the Encountering Unit's Power, you may trash the Encountering Unit.\n\n\nTrigger / Trash this card. Choose 1 of your units on the field and give it Power+2000 until the end of this turn. You may move that unit to an adjacent Unit Zone of yours.",
-              "descriptionDe": "Wähle 1 andere deiner Einheiten als 〈Raven - Cyber-Trickser〉in einer angrenzenden Lane, trashe sie und bewege dich in die Einheitenzone, in der sie war.\n Falls diese Einheit diesen Zug durch den Effekt von 〈Raven - Cyber-Trickser〉bewegt wurde und die Stärke dieser Einheit gleich oder größer als die Stärke der begegnenden Einheit ist, kannst du die begegnende Einheit trashen.\n\n\nTrigger / Trashe diese Karte. Wähle 1 deiner Einheiten auf dem Feld und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Du kannst diese Einheit in eine angrenzende Einheitenzone von dir bewegen.",
-              "descriptionJp": "隣接するレーンにいる〈レイヴン-サイバートリックスター〉以外の自分ユニットを1枚選びトラッシュし、そのユニットがいたユニットゾーンへ移動する。\n このターン中にこのユニットが〈レイヴン-サイバートリックスター〉の効果で移動し、このユニットのパワーが対面ユニットのパワー以上なら、対面ユニットをトラッシュできる。\n\n\nトリガー/このカードをトラッシュする。フィールドにいる自分ユニットを1枚選び、このターン終了時までパワー+2000。そのユニットを隣接する自分のユニットゾーンへ移動できる。",
-              "sortIndex": 61
+              "sortIndex": 30
             },
             {
               "id": "c-mtuos8k5dvav",
@@ -32115,33 +31309,7 @@
               "descriptionEn": "Move to an adjacent Unit Zone of yours.\n If the number of times this unit moved this turn is equal to or greater than the Encountering Unit's Cost, trash the Encountering Unit.",
               "descriptionDe": "Bewege dich in eine angrenzende Einheitenzone von dir.\n Falls die Anzahl der Bewegungen dieser Einheit diesen Zug gleich oder größer als die Kosten der begegnenden Einheit ist, trashe die begegnende Einheit.",
               "descriptionJp": "隣接する自分のユニットゾーンへ移動する。\n このターン中にこのユニットが移動した回数が対面ユニットのコスト以上なら、対面ユニットをトラッシュする。",
-              "sortIndex": 62
-            },
-            {
-              "id": "c-mtuos8k585el",
-              "custom": true,
-              "name": "타키",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-022",
-              "description": "인접한 자신의 유닛 존으로 이동한다.\n 이 턴 동안 이 유닛이 이동한 횟수가 조우 유닛의 코스트 이상이라면 조우 유닛을 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_yqN694sJ_a2e218e0ea947d2f4a6fa806a865eb3296973cd9.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 콜로니",
-                "f-mtao4tlgavot": "어태커, 액티브",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Taki",
-              "nameDe": "Taki",
-              "nameJp": "タキ",
-              "descriptionEn": "Move to an adjacent Unit Zone of yours.\n If the number of times this unit moved this turn is equal to or greater than the Encountering Unit's Cost, trash the Encountering Unit.",
-              "descriptionDe": "Bewege dich in eine angrenzende Einheitenzone von dir.\n Falls die Anzahl der Bewegungen dieser Einheit diesen Zug gleich oder größer als die Kosten der begegnenden Einheit ist, trashe die begegnende Einheit.",
-              "descriptionJp": "隣接する自分のユニットゾーンへ移動する。\n このターン中にこのユニットが移動した回数が対面ユニットのコスト以上なら、対面ユニットをトラッシュする。",
-              "sortIndex": 63
+              "sortIndex": 31
             },
             {
               "id": "c-mtuos8k5jv4z",
@@ -32167,33 +31335,7 @@
               "descriptionEn": "You may choose 1 of your units on the field and move it to an adjacent Unit Zone of yours. Your Leader Level+1.",
               "descriptionDe": "Du kannst 1 deiner Einheiten auf dem Feld wählen und in eine angrenzende Einheitenzone von dir bewegen. Dein Anführer-Level+1.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び、隣接した自分のユニットゾーンへ移動することができる。自分のリーダーレベル+1。",
-              "sortIndex": 64
-            },
-            {
-              "id": "c-mtuos8k5stzl",
-              "custom": true,
-              "name": "쇼크웨이브",
-              "type": "스킬",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-038",
-              "description": "필드에 있는 자신 유닛을 1장 골라 인접한 자신의 유닛 존으로 이동할 수 있다. 자신의 리더 레벨+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_nHARlOWt_6dd7f25fa2a19be57ce8f0f25c4808521ac67197.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Shockwave",
-              "nameDe": "Schockwelle",
-              "nameJp": "ショックウェイブ",
-              "descriptionEn": "You may choose 1 of your units on the field and move it to an adjacent Unit Zone of yours. Your Leader Level+1.",
-              "descriptionDe": "Du kannst 1 deiner Einheiten auf dem Feld wählen und in eine angrenzende Einheitenzone von dir bewegen. Dein Anführer-Level+1.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び、隣接した自分のユニットゾーンへ移動することができる。自分のリーダーレベル+1。",
-              "sortIndex": 65
+              "sortIndex": 32
             },
             {
               "id": "c-mtuos8k5eqv0",
@@ -32219,33 +31361,7 @@
               "descriptionEn": "You may choose 1 of your units on the field and return it to its owner's hand. If you do, this gets Hit +1 until the end of this turn. Until the end of this turn, you cannot place a unit with the same card name and the same original cost as the unit returned by this effect.",
               "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Treffer+1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻すことができる。それならこのターンが終わるまでヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。",
-              "sortIndex": 66
-            },
-            {
-              "id": "c-mtuos8k5ktai",
-              "custom": true,
-              "name": "길티 - 디스빌리프 웨이브",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT08-022",
-              "description": "필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌릴 수 있다. 그러면 이 턴이 끝날 때까지 히트+1. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_zCtmEv7s_9c635394539301455215aa856d44d91e1abf0cbc.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 미실리스",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Guilty - Disbelief Wave",
-              "nameDe": "Guilty - Disbelief Wave",
-              "nameJp": "ギルティ-ディスビリーフウェイブ",
-              "descriptionEn": "You may choose 1 of your units on the field and return it to its owner's hand. If you do, this gets Hit +1 until the end of this turn. Until the end of this turn, you cannot place a unit with the same card name and the same original cost as the unit returned by this effect.",
-              "descriptionDe": "Du kannst 1 eigene Einheit auf dem Feld wählen und an die Hand ihres Besitzers zurückgeben. Tust du dies, erhält diese Einheit bis zum Ende dieses Zuges Treffer+1. Bis zum Ende dieses Zuges kannst du keine Einheit mit demselben Kartennamen und denselben ursprünglichen Kosten wie die durch diesen Effekt zurückgegebene Einheit platzieren.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び持ち主の手札に戻すことができる。それならこのターンが終わるまでヒット+1。自分はこのターンが終わるまで、この効果で手札に戻したユニットの元のコストと同じコストでカード名が同じユニットを配置できない。",
-              "sortIndex": 67
+              "sortIndex": 33
             },
             {
               "id": "c-mtuos8k5wzvf",
@@ -32271,33 +31387,7 @@
               "descriptionEn": "Your Leader Level+1.",
               "descriptionDe": "Dein Anführer-Level+1.",
               "descriptionJp": "自分のリーダーレベル+1。",
-              "sortIndex": 68
-            },
-            {
-              "id": "c-mtuos8k5ochi",
-              "custom": true,
-              "name": "스승의 은혜",
-              "type": "스킬",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST02-013",
-              "description": "자신의 리더 레벨+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_c7hj3sLo_aabbf7fc0ccf68acd02e2e0fc417534c4edf1e8b.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Grace of the Master",
-              "nameDe": "Gnade des Meisters",
-              "nameJp": "師の恩恵",
-              "descriptionEn": "Your Leader Level+1.",
-              "descriptionDe": "Dein Anführer-Level+1.",
-              "descriptionJp": "自分のリーダーレベル+1。",
-              "sortIndex": 69
+              "sortIndex": 34
             },
             {
               "id": "c-mtuos8k566nd",
@@ -32323,33 +31413,7 @@
               "descriptionEn": "Base Side\n You must put Earth cards in your deck. All cards other than Earth must share the same attribute.\n If your Leader Level is 7 or higher, flip this card. If your field has a card other than Earth, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then reveal 1 card from the top of your deck, and you may choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
               "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
               "descriptionJp": "基本面\n 自分のデッキに大地のカードを入れなければならない。大地以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが7以上なら、このカードを反転する。自分のフィールドに大地以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のデッキの一番上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。残りはすべてトラッシュする。",
-              "sortIndex": 70
-            },
-            {
-              "id": "c-mtuos8k55f59",
-              "custom": true,
-              "name": "1st Anniversary 수아",
-              "type": "리더",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-001",
-              "description": "기본면\n 자신의 덱에  카드를 넣어야 한다.  이외의 카드는 모두 같은 속성이어야 한다.\n 자신의 리더 레벨이 7 이상이라면 이 카드를 뒤집는다. 자신의 필드에  이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.\n\n각성면\n 자신의 패를 1장 골라 트래시한다. 그러면 자신의 덱 맨 위에서 카드를 1장 공개하고, 그중 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다. 나머지는 모두 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_LsmGtV1P_cb4ae20f0c50d087f45fbb5a9689fbee6eb5deb6.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "애니버서리",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "1st Anniversary Sua",
-              "nameDe": "1st Anniversary Sua",
-              "nameJp": "1st Anniversary スア",
-              "descriptionEn": "Base Side\n You must put Earth cards in your deck. All cards other than Earth must share the same attribute.\n If your Leader Level is 7 or higher, flip this card. If your field has a card other than Earth, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then reveal 1 card from the top of your deck, and you may choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Grundseite\n Du musst Erde-Karten in dein Deck legen. Alle Karten außer Erde müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 7 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Erde hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Decke dann 1 Karte von der Oberseite deines Decks auf, und du kannst die Einheitenkarte darunter wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Trashe den Rest.",
-              "descriptionJp": "基本面\n 自分のデッキに大地のカードを入れなければならない。大地以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが7以上なら、このカードを反転する。自分のフィールドに大地以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、自分のデッキの一番上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。残りはすべてトラッシュする。",
-              "sortIndex": 71
+              "sortIndex": 35
             },
             {
               "id": "c-mtuos8k591b7",
@@ -32375,33 +31439,7 @@
               "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.",
               "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.",
               "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。",
-              "sortIndex": 72
-            },
-            {
-              "id": "c-mtuos8k59yq2",
-              "custom": true,
-              "name": "학생회장 엘레나",
-              "type": "유닛",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-005",
-              "description": "이 유닛이 배치되면 카드를 1장 드로우한다. 이 유닛이 트래시되면 자신의 패를 1장 골라 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_j8nq2ZMC_55c3fad2ea6e359caa1d117fb73c74b848165925.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 6000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 학교",
-                "f-mtao4tlgavot": "크레딧",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Student Council President Elena",
-              "nameDe": "Schülerratspräsidentin Elena",
-              "nameJp": "生徒会長 エレナ",
-              "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.",
-              "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.",
-              "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。",
-              "sortIndex": 73
+              "sortIndex": 36
             },
             {
               "id": "c-mtuos8k5ktng",
@@ -32427,33 +31465,7 @@
               "descriptionEn": "Reveal 1 card from the top of your deck, choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
               "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
               "descriptionJp": "自分のデッキの上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。",
-              "sortIndex": 74
-            },
-            {
-              "id": "c-mtuos8k5kyqk",
-              "custom": true,
-              "name": "같이 한잔하겠어?",
-              "type": "스킬",
-              "element": "대지",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST08-009",
-              "description": "자신의 덱 맨 위에서 카드를 1장 공개하고, 그중 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 나머지는 모두 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_Mt71uqQ6_b2cc05c80f2d5611e78a8175219917d6b3c728cd.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Want to Grab a Drink?",
-              "nameDe": "Willst du was trinken gehen?",
-              "nameJp": "一緒に一杯どう?",
-              "descriptionEn": "Reveal 1 card from the top of your deck, choose the unit card among it and deploy it to an empty Unit Zone of yours, ignoring Size. Trash the rest.",
-              "descriptionDe": "Decke 1 Karte von der Oberseite deines Decks auf, wähle die Einheitenkarte darunter und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Trashe den Rest.",
-              "descriptionJp": "自分のデッキの上からカードを1枚公開し、その中からユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。",
-              "sortIndex": 75
+              "sortIndex": 37
             },
             {
               "id": "c-mtuos8k5kmb0",
@@ -32479,33 +31491,7 @@
               "descriptionEn": "Whenever another unit of yours is trashed, draw 1 card.\n Choose 1 opposing unit on the field and give it Power-2000 until the end of this turn. If this unit was trashed by your effect and it is your turn, process this effect an additional number of times equal to the number of your other units trashed by effects from the field this turn.",
               "descriptionDe": "Immer wenn eine andere deiner Einheiten getrasht wird, ziehe 1 Karte.\n Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-2000 bis zum Ende dieses Zuges. Falls diese Einheit durch deinen Effekt getrasht wurde und es dein Zug ist, verarbeite diesen Effekt zusätzlich so oft wie die Anzahl deiner anderen diesen Zug durch Effekte vom Feld getrashten Einheiten.",
               "descriptionJp": "フィールドにいる他の自分のユニットがトラッシュされるたびにカードを1枚ドローする。\n フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-2000。このユニットが自分の効果でトラッシュされ、かつ自分のターンなら、この効果はこのターン中にフィールドで効果によってトラッシュされた他の自分のユニットの数だけ追加で処理する。",
-              "sortIndex": 76
-            },
-            {
-              "id": "c-mtuos8k5r4iu",
-              "custom": true,
-              "name": "배드캣 아밍",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-007",
-              "description": "필드에 있는 다른 자신 유닛이 트래시될 때마다 카드를 1장 드로우한다.\n 필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-2000. 이 유닛이 자신의 효과로 트래시됐고 자신의 턴이라면 이 효과는 이 턴 동안 필드에서 효과로 트래시된 다른 자신 유닛의 수만큼 추가로 처리한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_QUmNyJ5B_d6cc1f0ee0c32ef062d7aa01e5f709dad06a808c.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 런웨이 파이터",
-                "f-mtao4tlgavot": "엑시트, 패시브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Bad Cat Arming",
-              "nameDe": "Bad Cat Arming",
-              "nameJp": "バッドキャット アミン",
-              "descriptionEn": "Whenever another unit of yours is trashed, draw 1 card.\n Choose 1 opposing unit on the field and give it Power-2000 until the end of this turn. If this unit was trashed by your effect and it is your turn, process this effect an additional number of times equal to the number of your other units trashed by effects from the field this turn.",
-              "descriptionDe": "Immer wenn eine andere deiner Einheiten getrasht wird, ziehe 1 Karte.\n Wähle 1 gegnerische Einheit auf dem Feld und gib ihr Stärke-2000 bis zum Ende dieses Zuges. Falls diese Einheit durch deinen Effekt getrasht wurde und es dein Zug ist, verarbeite diesen Effekt zusätzlich so oft wie die Anzahl deiner anderen diesen Zug durch Effekte vom Feld getrashten Einheiten.",
-              "descriptionJp": "フィールドにいる他の自分のユニットがトラッシュされるたびにカードを1枚ドローする。\n フィールドにいる相手ユニットを1枚選び、このターンが終わるまでパワー-2000。このユニットが自分の効果でトラッシュされ、かつ自分のターンなら、この効果はこのターン中にフィールドで効果によってトラッシュされた他の自分のユニットの数だけ追加で処理する。",
-              "sortIndex": 77
+              "sortIndex": 38
             },
             {
               "id": "c-mtuos8k5snvq",
@@ -32531,33 +31517,7 @@
               "descriptionEn": "If your Damage Zone has 5 or more cards with 《Valley of the Dragon》, choose 1 card from your Trash Zone and add it to your hand. If 8 or more, you may instead choose 1 card from your Damage Zone and add it to your hand.\n Power+1000 during your turn for each card in your Damage Zone with 《Valley of the Dragon》.",
               "descriptionDe": "Falls deine Schadenszone 5 oder mehr Karten mit 《Tal des Drachen》hat, wähle 1 Karte aus deiner Trash-Zone und lege sie auf deine Hand. Falls 8 oder mehr, kannst du stattdessen 1 Karte aus deiner Schadenszone wählen und auf deine Hand legen.\n Stärke+1000 während deines Zuges für jede Karte in deiner Schadenszone mit 《Tal des Drachen》.",
               "descriptionJp": "自分のダメージゾーンにある《竜の谷》を持つカードが5枚以上なら、自分のトラッシュゾーンからカードを1枚選び手札に加える。8枚以上なら、代わりに自分のダメージゾーンからカードを1枚選び手札に加えることができる。\n 自分のターン中、自分のダメージゾーンにある《竜の谷》を持つカード1枚につきパワー+1000。",
-              "sortIndex": 78
-            },
-            {
-              "id": "c-mtuos8k5b25e",
-              "custom": true,
-              "name": "유피네 : 앙증맞은 꽃망울",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-008",
-              "description": "자신의 대미지 존에 있는 《용의 계곡》을 가진 카드가 5장 이상이라면 자신의 트래시 존에서 카드를 1장 골라 패에 넣는다. 8장 이상이라면 대신 자신의 대미지 존에서 카드를 1장 골라 패에 넣을 수 있다.\n 자신의 턴 동안 자신의 대미지 존에 있는 《용의 계곡》을 가진 카드 1장마다 파워+1000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_rgyzA2Vk_8dc2c95bbac92c9b6530841730963b19b90e7686.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 용의 계곡",
-                "f-mtao4tlgavot": "엔트리, 패시브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Yufine: Cute Little Flower Bud",
-              "nameDe": "Yufine: Niedliche kleine Blütenknospe",
-              "nameJp": "ユピネ : 愛らしい蕾",
-              "descriptionEn": "If your Damage Zone has 5 or more cards with 《Valley of the Dragon》, choose 1 card from your Trash Zone and add it to your hand. If 8 or more, you may instead choose 1 card from your Damage Zone and add it to your hand.\n Power+1000 during your turn for each card in your Damage Zone with 《Valley of the Dragon》.",
-              "descriptionDe": "Falls deine Schadenszone 5 oder mehr Karten mit 《Tal des Drachen》hat, wähle 1 Karte aus deiner Trash-Zone und lege sie auf deine Hand. Falls 8 oder mehr, kannst du stattdessen 1 Karte aus deiner Schadenszone wählen und auf deine Hand legen.\n Stärke+1000 während deines Zuges für jede Karte in deiner Schadenszone mit 《Tal des Drachen》.",
-              "descriptionJp": "自分のダメージゾーンにある《竜の谷》を持つカードが5枚以上なら、自分のトラッシュゾーンからカードを1枚選び手札に加える。8枚以上なら、代わりに自分のダメージゾーンからカードを1枚選び手札に加えることができる。\n 自分のターン中、自分のダメージゾーンにある《竜の谷》を持つカード1枚につきパワー+1000。",
-              "sortIndex": 79
+              "sortIndex": 39
             },
             {
               "id": "c-mtuos8k5jecs",
@@ -32583,33 +31543,7 @@
               "descriptionEn": "Reveal 3 cards from the top of your deck. Choose 1 and place it in your Damage Zone, trash the rest. Then at the end of this turn, you may choose 1 other card from your Damage Zone and trash it. If the card placed in your Damage Zone by this effect has 《Valley of the Dragon》, you may additionally choose 1 other card from your Damage Zone and trash it.",
               "descriptionDe": "Decke 3 Karten von der Oberseite deines Decks auf. Wähle 1 und lege sie in deine Schadenszone, trashe den Rest. Wähle dann am Ende dieses Zuges 1 andere Karte aus deiner Schadenszone und trashe sie. Falls die durch diesen Effekt in deine Schadenszone gelegte Karte 《Tal des Drachen》hat, kannst du zusätzlich 1 andere Karte aus deiner Schadenszone wählen und trashen.",
               "descriptionJp": "自分のデッキの上からカードを3枚公開する。その中から1枚を選びダメージゾーンに置き、残りはすべてトラッシュする。そうしたら、このターンが終わる時、ダメージゾーンから別のカードを1枚選びトラッシュできる。この効果でダメージゾーンに置いたカードが《竜の谷》を持っているなら、さらにダメージゾーンから別のカードを1枚選びトラッシュできる。",
-              "sortIndex": 80
-            },
-            {
-              "id": "c-mtuos8k5pztp",
-              "custom": true,
-              "name": "비탄의 로제",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-009",
-              "description": "자신의 덱 맨 위에서 카드를 3장 공개한다. 그중 1장을 골라 대미지 존에 놓고 나머지는 모두 트래시한다. 그러면 이 턴이 끝날 때 대미지 존에서 다른 카드를 1장 골라 트래시할 수 있다. 이 효과로 대미지 존에 놓은 카드가 《용의 계곡》을 가지고 있다면 추가로 대미지 존에서 다른 카드를 1장 골라 트래시할 수 있다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_i6aVgJGq_d3540058ee30d6c673d80d04e24c3fa4e2917213.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 혹한의 날들",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Rosé of Grief",
-              "nameDe": "Rosé der Trauer",
-              "nameJp": "悲嘆のロゼ",
-              "descriptionEn": "Reveal 3 cards from the top of your deck. Choose 1 and place it in your Damage Zone, trash the rest. Then at the end of this turn, you may choose 1 other card from your Damage Zone and trash it. If the card placed in your Damage Zone by this effect has 《Valley of the Dragon》, you may additionally choose 1 other card from your Damage Zone and trash it.",
-              "descriptionDe": "Decke 3 Karten von der Oberseite deines Decks auf. Wähle 1 und lege sie in deine Schadenszone, trashe den Rest. Wähle dann am Ende dieses Zuges 1 andere Karte aus deiner Schadenszone und trashe sie. Falls die durch diesen Effekt in deine Schadenszone gelegte Karte 《Tal des Drachen》hat, kannst du zusätzlich 1 andere Karte aus deiner Schadenszone wählen und trashen.",
-              "descriptionJp": "自分のデッキの上からカードを3枚公開する。その中から1枚を選びダメージゾーンに置き、残りはすべてトラッシュする。そうしたら、このターンが終わる時、ダメージゾーンから別のカードを1枚選びトラッシュできる。この効果でダメージゾーンに置いたカードが《竜の谷》を持っているなら、さらにダメージゾーンから別のカードを1枚選びトラッシュできる。",
-              "sortIndex": 81
+              "sortIndex": 40
             },
             {
               "id": "c-mtuos8k5ism6",
@@ -32635,33 +31569,7 @@
               "descriptionEn": "If trashed by an effect, you may choose 1 unit card with Cost 3 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size. If it is your turn, you may additionally choose 2 cards from your hand and trash them. If you do, process this effect 1 more time.",
               "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
               "descriptionJp": "効果でトラッシュされたなら、自分のトラッシュゾーンからコスト3以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。自分のターンなら、さらに手札を2枚選びトラッシュすることができる。それならこの効果をもう1回だけ処理する。",
-              "sortIndex": 82
-            },
-            {
-              "id": "c-mtuos8k5knhd",
-              "custom": true,
-              "name": "헤카테",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-010",
-              "description": "효과로 트래시됐다면 자신의 트래시 존에서 3코스트 이하인 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다. 자신의 턴이라면 추가로 패를 2장 골라 트래시할 수 있다. 그러면 이 효과를 1번만 더 처리한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_PBbomRFs_836a1c570a988298bc6eeb602e25d4f73cba69c5.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 외부의 땅",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Hecate",
-              "nameDe": "Hekate",
-              "nameJp": "ヘカテー",
-              "descriptionEn": "If trashed by an effect, you may choose 1 unit card with Cost 3 or less from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size. If it is your turn, you may additionally choose 2 cards from your hand and trash them. If you do, process this effect 1 more time.",
-              "descriptionDe": "Falls durch einen Effekt getrasht, kannst du 1 Einheitenkarte mit Kosten 3 oder weniger aus deiner Trash-Zone wählen und ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren. Falls es dein Zug ist, kannst du zusätzlich 2 Karten aus deiner Hand wählen und trashen. Falls du das tust, verarbeite diesen Effekt 1 weiteres Mal.",
-              "descriptionJp": "効果でトラッシュされたなら、自分のトラッシュゾーンからコスト3以下のユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置することができる。自分のターンなら、さらに手札を2枚選びトラッシュすることができる。それならこの効果をもう1回だけ処理する。",
-              "sortIndex": 83
+              "sortIndex": 41
             },
             {
               "id": "c-mtuos8k54vxh",
@@ -32687,33 +31595,7 @@
               "descriptionEn": "Reveal 4 cards from the top of your deck. Choose 3 unit cards among them with 《Homunculus》and different card names, and deploy them to empty Unit Zones of yours, ignoring Size. Trash the rest. All units deployed by this effect gain \"[Passive] Power+1000 for each 1 Hit this unit has. Trash this unit at the end of this turn\" until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 Skill card with 《Homunculus》from your Trash Zone and add it to your hand.",
               "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のデッキの上からカードを4枚公開する。その中から《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。この効果で配置したすべてのユニットは、このターン終了時まで「【パッシブ】このユニットのヒット1につきパワー+1000。このターンが終わる時、このユニットをトラッシュする」を得る。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つスキルカードを1枚選び手札に加える。",
-              "sortIndex": 84
-            },
-            {
-              "id": "c-mtuos8k5kipd",
-              "custom": true,
-              "name": "생명의 요람",
-              "type": "스킬",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-011",
-              "description": "자신의 덱 맨 위에서 카드를 4장 공개한다. 그중 《호문클루스》를 가지고 카드명이 다른 유닛 카드를 3장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 나머지는 모두 트래시한다. 이 효과로 배치한 모든 유닛은 이 턴이 끝날 때까지 「 이 유닛의 히트 1마다 파워+1000. 이 턴이 끝날 때 이 유닛을 트래시한다」를 얻는다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 트래시 존에서 《호문클루스》를 가진 스킬 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_MKvN21c7_fd58ddc85299d73d591ff904ac6b5ea7564720be.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "호문클루스",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Cradle of Life",
-              "nameDe": "Wiege des Lebens",
-              "nameJp": "命の揺り籠",
-              "descriptionEn": "Reveal 4 cards from the top of your deck. Choose 3 unit cards among them with 《Homunculus》and different card names, and deploy them to empty Unit Zones of yours, ignoring Size. Trash the rest. All units deployed by this effect gain \"[Passive] Power+1000 for each 1 Hit this unit has. Trash this unit at the end of this turn\" until the end of this turn.\n\n\nTrigger / Trash this card. Choose 1 Skill card with 《Homunculus》from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Decke 4 Karten von der Oberseite deines Decks auf. Wähle 3 Einheitenkarten darunter mit 《Homunkulus》und unterschiedlichen Kartennamen, und platziere sie ohne Rücksicht auf die Größe in leere Einheitenzonen von dir. Trashe den Rest. Alle durch diesen Effekt platzierten Einheiten erhalten „[Passiv] Stärke+1000 für jeden 1 Treffer dieser Einheit. Trashe diese Einheit am Ende dieses Zuges“ bis zum Ende dieses Zuges.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Fähigkeitskarte mit 《Homunkulus》aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "自分のデッキの上からカードを4枚公開する。その中から《ホムンクルス》を持ちカード名が異なるユニットカードを3枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。残りはすべてトラッシュする。この効果で配置したすべてのユニットは、このターン終了時まで「【パッシブ】このユニットのヒット1につきパワー+1000。このターンが終わる時、このユニットをトラッシュする」を得る。\n\n\nトリガー/このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つスキルカードを1枚選び手札に加える。",
-              "sortIndex": 85
+              "sortIndex": 42
             },
             {
               "id": "c-mtuos8k5k1p8",
@@ -32739,33 +31621,7 @@
               "descriptionEn": "Choose 1 unit card with [Attacker] from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size, and give it Power+2000 until the end of this turn. Trash that unit at the end of this turn. If you do, draw 1 card.",
               "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
               "descriptionJp": "自分のトラッシュゾーンから【アタッカー】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置し、このターン終了時までパワー+2000。このターンが終わる時、そのユニットをトラッシュする。そうすればカードを1枚ドローする。",
-              "sortIndex": 86
-            },
-            {
-              "id": "c-mtuos8k5w5vx",
-              "custom": true,
-              "name": "알라바스트론",
-              "type": "스킬",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "PR01-012",
-              "description": "자신의 트래시 존에서 를 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치하고, 이 턴이 끝날 때까지 파워+2000. 이 턴이 끝날 때 그 유닛을 트래시한다. 그러면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_XLkFJy4K_1b1105d358c75626824bfc822f7039fc0e46e5d7.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "호문클루스",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Alabastron",
-              "nameDe": "Alabastron",
-              "nameJp": "アラバストロン",
-              "descriptionEn": "Choose 1 unit card with [Attacker] from your Trash Zone and deploy it to an empty Unit Zone of yours, ignoring Size, and give it Power+2000 until the end of this turn. Trash that unit at the end of this turn. If you do, draw 1 card.",
-              "descriptionDe": "Wähle 1 Einheitenkarte mit [Angreifer] aus deiner Trash-Zone und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir, und gib ihr Stärke+2000 bis zum Ende dieses Zuges. Trashe diese Einheit am Ende dieses Zuges. Falls du das tust, ziehe 1 Karte.",
-              "descriptionJp": "自分のトラッシュゾーンから【アタッカー】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置し、このターン終了時までパワー+2000。このターンが終わる時、そのユニットをトラッシュする。そうすればカードを1枚ドローする。",
-              "sortIndex": 87
+              "sortIndex": 43
             },
             {
               "id": "c-mtuos8k5tedg",
@@ -32791,33 +31647,7 @@
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n Once per your and the opponent's turn each, when a unit of yours with Cost 5 or more is trashed from the field, draw 1 card.",
               "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Einmal pro deinem und dem gegnerischen Zug je, wenn eine deiner Einheiten mit Kosten 5 oder mehr vom Feld getrasht wird, ziehe 1 Karte.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n 自分と相手のターンごとに1回、フィールドで5コスト以上の自分のユニットがトラッシュされたら、カードを1枚ドローする。",
-              "sortIndex": 88
-            },
-            {
-              "id": "c-mtuos8k59s6v",
-              "custom": true,
-              "name": "신데렐라",
-              "type": "리더",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-055",
-              "description": "기본면\n 자신의 덱에 카드만 넣을 수 있다.\n 자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.\n\n각성면\n 자신과 상대의 턴마다 한 번씩, 필드에서 5코스트 이상인 자신 유닛이 트래시되면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_SPdE8W3X_61cdf91ec9764d9b08c2cb8e11e7c72bd29dcc3d.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "필그림",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Cinderella",
-              "nameDe": "Aschenputtel",
-              "nameJp": "シンデレラ",
-              "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 5 or higher, flip this card.\n\nAwakened Side\n Once per your and the opponent's turn each, when a unit of yours with Cost 5 or more is trashed from the field, draw 1 card.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Einmal pro deinem und dem gegnerischen Zug je, wenn eine deiner Einheiten mit Kosten 5 oder mehr vom Feld getrasht wird, ziehe 1 Karte.",
-              "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが5以上なら、このカードを反転する。\n\n覚醒面\n 自分と相手のターンごとに1回、フィールドで5コスト以上の自分のユニットがトラッシュされたら、カードを1枚ドローする。",
-              "sortIndex": 89
+              "sortIndex": 44
             },
             {
               "id": "c-mtuos8k5hbl0",
@@ -32843,33 +31673,7 @@
               "descriptionEn": "-",
               "descriptionDe": "-",
               "descriptionJp": "-",
-              "sortIndex": 90
-            },
-            {
-              "id": "c-mtuos8k5lngz",
-              "custom": true,
-              "name": "미하라",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-057",
-              "description": "-",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_oE6m0gFw_b7475d84b15e58f4774786b2688dd5042ab7aa77.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "베이스 / 미실리스",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Mihara",
-              "nameDe": "Mihara",
-              "nameJp": "ミハラ",
-              "descriptionEn": "-",
-              "descriptionDe": "-",
-              "descriptionJp": "-",
-              "sortIndex": 91
+              "sortIndex": 45
             },
             {
               "id": "c-mtuos8k5ly82",
@@ -32895,33 +31699,7 @@
               "descriptionEn": "Finisher (immediately upon declaring a block, end the opponent's current attack and trash this unit).",
               "descriptionDe": "Finisher (sofort bei Deklaration einer Verteidigung, beende den aktuellen Angriff des Gegners und trashe diese Einheit).",
               "descriptionJp": "終結(防御宣言と同時に相手の今回の攻撃を終了し、このユニットをトラッシュする)。",
-              "sortIndex": 92
-            },
-            {
-              "id": "c-mtuos8k53r5e",
-              "custom": true,
-              "name": "메이든-시크릿 너스",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-058",
-              "description": "종결(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).",
-              "image": "nivel/CARDS/P/5abf82a892f0549c26939bd53be4bda8_MiEhsQWm_0c70170c3997ea9d5c6887ae03a3883b86a2cea8.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 3500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "디펜더",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Maiden - Secret Nurse",
-              "nameDe": "Maiden - Geheime Krankenschwester",
-              "nameJp": "メイデン-シークレットナース",
-              "descriptionEn": "Finisher (immediately upon declaring a block, end the opponent's current attack and trash this unit).",
-              "descriptionDe": "Finisher (sofort bei Deklaration einer Verteidigung, beende den aktuellen Angriff des Gegners und trashe diese Einheit).",
-              "descriptionJp": "終結(防御宣言と同時に相手の今回の攻撃を終了し、このユニットをトラッシュする)。",
-              "sortIndex": 93
+              "sortIndex": 46
             },
             {
               "id": "c-mtuos8k5y7zk",
@@ -32947,33 +31725,7 @@
               "descriptionEn": "Mutual Destruction (if the opposing unit that trashed this unit in battle has Cost equal to or less than this unit's Cost, trash that unit).",
               "descriptionDe": "Gegenseitige Vernichtung (falls die gegnerische Einheit, die diese Einheit im Kampf trashte, Kosten gleich oder niedriger als diese Einheit hat, trashe diese Einheit).",
               "descriptionJp": "共滅（このユニットを戦闘でトラッシュした相手ユニットのコストがこのユニットのコスト以下なら、そのユニットをトラッシュする）。",
-              "sortIndex": 94
-            },
-            {
-              "id": "c-mtuos8k57b2f",
-              "custom": true,
-              "name": "목단",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-067",
-              "description": "공멸(이 유닛을 전투로 트래시한 상대 유닛의 코스트가 이 유닛의 코스트 이하라면 그 유닛을 트래시한다).",
-              "image": "nivel/CARDS/P/5abf82a892f0549c26939bd53be4bda8_Iv0RL3XS_985bda13f31f265e480e1d56f1aefd63cb590c65.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Mokdan",
-              "nameDe": "Mokdan",
-              "nameJp": "牡丹",
-              "descriptionEn": "Mutual Destruction (if the opposing unit that trashed this unit in battle has Cost equal to or less than this unit's Cost, trash that unit).",
-              "descriptionDe": "Gegenseitige Vernichtung (falls die gegnerische Einheit, die diese Einheit im Kampf trashte, Kosten gleich oder niedriger als diese Einheit hat, trashe diese Einheit).",
-              "descriptionJp": "共滅（このユニットを戦闘でトラッシュした相手ユニットのコストがこのユニットのコスト以下なら、そのユニットをトラッシュする）。",
-              "sortIndex": 95
+              "sortIndex": 47
             },
             {
               "id": "c-mtuos8k5ofjc",
@@ -32999,33 +31751,7 @@
               "descriptionEn": "Draw 2 cards, then choose 1 among them and trash it.",
               "descriptionDe": "Ziehe 2 Karten, wähle dann 1 davon und trashe sie.",
               "descriptionJp": "カードを2枚ドローし、そのうち1枚を選びトラッシュする。",
-              "sortIndex": 96
-            },
-            {
-              "id": "c-mtuos8k56ohd",
-              "custom": true,
-              "name": "D : 킬러 와이프",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT01-068",
-              "description": "카드를 2장 드로우하고, 그 중 1장을 골라 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_cCMJsNDP_d3ce0c123d01d55689217259b7991019e70a61f6.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "D: Killer Wife",
-              "nameDe": "D: Killer-Ehefrau",
-              "nameJp": "D:キラーワイフ",
-              "descriptionEn": "Draw 2 cards, then choose 1 among them and trash it.",
-              "descriptionDe": "Ziehe 2 Karten, wähle dann 1 davon und trashe sie.",
-              "descriptionJp": "カードを2枚ドローし、そのうち1枚を選びトラッシュする。",
-              "sortIndex": 97
+              "sortIndex": 48
             },
             {
               "id": "c-mtuos8k5yf24",
@@ -33051,33 +31777,7 @@
               "descriptionEn": "Choose 1 of your units on the field, and give it Hit+1 until the end of this turn.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び、このターンが終わるまでヒット+1。",
-              "sortIndex": 98
-            },
-            {
-              "id": "c-mtuos8k5ccab",
-              "custom": true,
-              "name": "메이든 : 아이스 로즈",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-019",
-              "description": "필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_OtPz8xA5_92c7fb58b8302339895dcf9452a945d464440a3f.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 1000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Maiden: Ice Rose",
-              "nameDe": "Maiden: Eisrose",
-              "nameJp": "メイデン:アイスローズ",
-              "descriptionEn": "Choose 1 of your units on the field, and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び、このターンが終わるまでヒット+1。",
-              "sortIndex": 99
+              "sortIndex": 49
             },
             {
               "id": "c-mtuos8k58fve",
@@ -33103,33 +31803,7 @@
               "descriptionEn": "If a card was placed in your Damage Zone by an effect this turn, draw 1 card.",
               "descriptionDe": "Falls diesen Zug eine Karte durch einen Effekt in deine Schadenszone gelegt wurde, ziehe 1 Karte.",
               "descriptionJp": "このターン中に効果で自分のダメージゾーンにカードが置かれたなら、カードを1枚ドローする。",
-              "sortIndex": 100
-            },
-            {
-              "id": "c-mtuos8k5lzii",
-              "custom": true,
-              "name": "화원의 리디카",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT04-055",
-              "description": "이 턴 동안 효과로 자신의 대미지 존에 카드가 놓였다면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_my4XYBiT_0b13510cad069b62f7048857e730b20b61e4b02d.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 비밀의 화원",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Ridika of the Flower Garden",
-              "nameDe": "Ridika des Blumengartens",
-              "nameJp": "花園のリディカ",
-              "descriptionEn": "If a card was placed in your Damage Zone by an effect this turn, draw 1 card.",
-              "descriptionDe": "Falls diesen Zug eine Karte durch einen Effekt in deine Schadenszone gelegt wurde, ziehe 1 Karte.",
-              "descriptionJp": "このターン中に効果で自分のダメージゾーンにカードが置かれたなら、カードを1枚ドローする。",
-              "sortIndex": 101
+              "sortIndex": 50
             },
             {
               "id": "c-mtuos8k5hfcc",
@@ -33155,33 +31829,7 @@
               "descriptionEn": "Finisher (immediately upon declaring a block, end the opponent's current attack and trash this unit).",
               "descriptionDe": "Finisher (sofort bei Deklaration einer Verteidigung, beende den aktuellen Angriff des Gegners und trashe diese Einheit).",
               "descriptionJp": "終結(防御宣言と同時に相手の今回の攻撃を終了し、このユニットをトラッシュする)。",
-              "sortIndex": 102
-            },
-            {
-              "id": "c-mtuos8k5u6zu",
-              "custom": true,
-              "name": "사쿠라 : 블룸 인 서머",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT08-038",
-              "description": "종결(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_qcQ1SGgN_a1c2d4346427881287ff52dc31a65a7fe0e0bf56.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 5500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "디펜더",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Sakura: Bloom in Summer",
-              "nameDe": "Sakura: Blüte im Sommer",
-              "nameJp": "サクラ:ブルームインサマー",
-              "descriptionEn": "Finisher (immediately upon declaring a block, end the opponent's current attack and trash this unit).",
-              "descriptionDe": "Finisher (sofort bei Deklaration einer Verteidigung, beende den aktuellen Angriff des Gegners und trashe diese Einheit).",
-              "descriptionJp": "終結(防御宣言と同時に相手の今回の攻撃を終了し、このユニットをトラッシュする)。",
-              "sortIndex": 103
+              "sortIndex": 51
             },
             {
               "id": "c-mtuos8k5r5yt",
@@ -33207,33 +31855,7 @@
               "descriptionEn": "Choose 1 of your units on the field and trash it. Then draw 2 cards.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und trashe sie. Ziehe dann 2 Karten.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選びトラッシュする。それならカードを2枚ドローする。",
-              "sortIndex": 104
-            },
-            {
-              "id": "c-mtuos8k5bylo",
-              "custom": true,
-              "name": "센스 쉐어링",
-              "type": "스킬",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST03-014",
-              "description": "필드에 있는 자신 유닛을 1장 골라 트래시한다. 그러면 카드를 2장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_WCy4kZqA_3aed8b63b04f175a3bf49512885e69aa7ba51f83.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Sense Sharing",
-              "nameDe": "Sinnesteilung",
-              "nameJp": "センスシェアリング",
-              "descriptionEn": "Choose 1 of your units on the field and trash it. Then draw 2 cards.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld und trashe sie. Ziehe dann 2 Karten.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選びトラッシュする。それならカードを2枚ドローする。",
-              "sortIndex": 105
+              "sortIndex": 52
             },
             {
               "id": "c-mtuos8k54s4g",
@@ -33259,33 +31881,7 @@
               "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then all your units on the field with 《Homunculus》and Cost equal to or less than that card get Hit+1 until the end of this turn.",
               "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann erhalten alle deine Einheiten auf dem Feld mit 《Homunkulus》und Kosten gleich oder niedriger als diese Karte Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、そのカードのコスト以下で《ホムンクルス》を持つ、フィールドにいるすべての自分のユニットは、このターンが終わるまでヒット+1。",
-              "sortIndex": 106
-            },
-            {
-              "id": "c-mtuos8k55tf1",
-              "custom": true,
-              "name": "페네",
-              "type": "리더",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST07-001",
-              "description": "기본면\n 자신의 덱에 카드만 넣을 수 있다.\n 자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다.\n\n각성면\n 자신의 패를 1장 골라 트래시한다. 그러면 그 카드의 코스트 이하이고 《호문클루스》를 가진 필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지 히트+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_tYroARwK_71475a4ef7d4284cab71092e35394bfefc7c9f3d.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "호문클루스",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "에픽세븐"
-              },
-              "nameEn": "Fene",
-              "nameDe": "Fene",
-              "nameJp": "ペネ",
-              "descriptionEn": "Base Side\n You may only put Storm cards in your deck.\n If your Leader Level is 4 or higher, flip this card.\n\nAwakened Side\n Choose 1 card from your hand and trash it. Then all your units on the field with 《Homunculus》and Cost equal to or less than that card get Hit+1 until the end of this turn.",
-              "descriptionDe": "Grundseite\n Du darfst nur Sturm-Karten in dein Deck legen.\n Falls dein Anführer-Level 4 oder höher ist, drehe diese Karte um.\n\nErwachte Seite\n Wähle 1 Karte aus deiner Hand und trashe sie. Dann erhalten alle deine Einheiten auf dem Feld mit 《Homunkulus》und Kosten gleich oder niedriger als diese Karte Treffer+1 bis zum Ende dieses Zuges.",
-              "descriptionJp": "基本面\n 自分のデッキに嵐のカードのみ入れられる。\n 自分のリーダーレベルが4以上なら、このカードを反転する。\n\n覚醒面\n 自分の手札を1枚選びトラッシュする。そうしたら、そのカードのコスト以下で《ホムンクルス》を持つ、フィールドにいるすべての自分のユニットは、このターンが終わるまでヒット+1。",
-              "sortIndex": 107
+              "sortIndex": 53
             },
             {
               "id": "c-mtuos8k5ufp8",
@@ -33311,33 +31907,7 @@
               "descriptionEn": "Choose 1 of your units on the field, and give it Hit+1 until the end of this turn.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び、このターンが終わるまでヒット+1。",
-              "sortIndex": 108
-            },
-            {
-              "id": "c-mtuos8k51ev2",
-              "custom": true,
-              "name": "구원받지 못한 이안",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-010",
-              "description": "필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_SuC4X2JE_2450494aaa437db6984861c1c948212b9345981e.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 1000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 체인지",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Unsaved Ian",
-              "nameDe": "Unerlöster Ian",
-              "nameJp": "救われなかったイアン",
-              "descriptionEn": "Choose 1 of your units on the field, and give it Hit+1 until the end of this turn.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Treffer+1 bis zum Ende dieses Zuges.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び、このターンが終わるまでヒット+1。",
-              "sortIndex": 109
+              "sortIndex": 54
             },
             {
               "id": "c-mtuos8k5e7gj",
@@ -33363,33 +31933,7 @@
               "descriptionEn": "Draw 1 card.",
               "descriptionDe": "Ziehe 1 Karte.",
               "descriptionJp": "カードを1枚ドローする。",
-              "sortIndex": 110
-            },
-            {
-              "id": "c-mtuos8k5hli6",
-              "custom": true,
-              "name": "고스트헌터 혜진",
-              "type": "유닛",
-              "element": "폭풍",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-011",
-              "description": "카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_HtMbQPS4_86633df90a1cdd1238bf6ad7cd9241f7b2475d92.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 고스트헌터",
-                "f-mtao4tlgavot": "엑시트",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Ghosthunter Hyejin",
-              "nameDe": "Geisterjägerin Hyejin",
-              "nameJp": "ゴーストハンター ヘジン",
-              "descriptionEn": "Draw 1 card.",
-              "descriptionDe": "Ziehe 1 Karte.",
-              "descriptionJp": "カードを1枚ドローする。",
-              "sortIndex": 111
+              "sortIndex": 55
             },
             {
               "id": "c-mtuos8k55vhn",
@@ -33415,33 +31959,7 @@
               "descriptionEn": "Infiltrate [1] (if the opposing unit did not block this unit's attack, draw 1 card).",
               "descriptionDe": "Infiltration [1] (falls die gegnerische Einheit den Angriff dieser Einheit nicht blockte, ziehe 1 Karte).",
               "descriptionJp": "浸透[1](相手ユニットがこのユニットの攻撃を防御しなかったなら、カードを1枚ドローする)。",
-              "sortIndex": 112
-            },
-            {
-              "id": "c-mtuos8k5sjyj",
-              "custom": true,
-              "name": "마스트-파이레츠 하트",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-035",
-              "description": "침투[1](상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다).",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_XJcUDlQo_2422482a59a862385b1b1e6b7b5673f77332abdc.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 1500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 엘리시온",
-                "f-mtao4tlgavot": "어태커",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Mast - Pirate's Heart",
-              "nameDe": "Mast - Piratenherz",
-              "nameJp": "マスト-パイレッツハート",
-              "descriptionEn": "Infiltrate [1] (if the opposing unit did not block this unit's attack, draw 1 card).",
-              "descriptionDe": "Infiltration [1] (falls die gegnerische Einheit den Angriff dieser Einheit nicht blockte, ziehe 1 Karte).",
-              "descriptionJp": "浸透[1](相手ユニットがこのユニットの攻撃を防御しなかったなら、カードを1枚ドローする)。",
-              "sortIndex": 113
+              "sortIndex": 56
             },
             {
               "id": "c-mtuos8k57ec0",
@@ -33467,33 +31985,7 @@
               "descriptionEn": "Once per your and the opponent's turn each, when 1 or more cards from your hand are trashed by an effect, draw 1 card.",
               "descriptionDe": "Einmal pro deinem und dem gegnerischen Zug je, wenn 1 oder mehr Karten aus deiner Hand durch einen Effekt getrasht werden, ziehe 1 Karte.",
               "descriptionJp": "自分と相手のターンごとに1回、効果で自分の手札を1枚以上トラッシュすると、カードを1枚ドローする。",
-              "sortIndex": 114
-            },
-            {
-              "id": "c-mtuos8k50s8f",
-              "custom": true,
-              "name": "메어리 : 베이 갓데스",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-045",
-              "description": "자신과 상대의 턴마다 1번씩, 효과로 자신의 패를 1장 이상 트래시하면 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_n0BUm8if_a8ea6b4ee6d20614ee9832f652b5e60495d52374.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 7,
-                "f-mtao4tlgxnyc": 7500,
-                "f-mtao4tlgj7jo": 3,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "패시브",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Mary: Bay Goddess",
-              "nameDe": "Mary: Bucht-Göttin",
-              "nameJp": "メアリー:ベイゴッデス",
-              "descriptionEn": "Once per your and the opponent's turn each, when 1 or more cards from your hand are trashed by an effect, draw 1 card.",
-              "descriptionDe": "Einmal pro deinem und dem gegnerischen Zug je, wenn 1 oder mehr Karten aus deiner Hand durch einen Effekt getrasht werden, ziehe 1 Karte.",
-              "descriptionJp": "自分と相手のターンごとに1回、効果で自分の手札を1枚以上トラッシュすると、カードを1枚ドローする。",
-              "sortIndex": 115
+              "sortIndex": 57
             },
             {
               "id": "c-mtuos8k5ukkp",
@@ -33519,33 +32011,7 @@
               "descriptionEn": "Choose 3 Skill cards other than 〈Daydream Call〉from your Trash Zone without [Trigger] and with different card names, and put them on the bottom of your deck in any order. Then deal 1 damage to the opponent.",
               "descriptionDe": "Wähle 3 Fähigkeitskarten außer 〈Tagtraum-Ruf〉aus deiner Trash-Zone ohne [Trigger] und mit unterschiedlichen Kartennamen, und lege sie in beliebiger Reihenfolge unter dein Deck. Füge dann dem Gegner 1 Schaden zu.",
               "descriptionJp": "自分のトラッシュゾーンから〈デイドリームコール〉以外の【トリガー】を持たず、カード名が異なるスキルカードを3枚選び、デッキの一番下に好きな順番で置く。そうすれば相手に1ダメージを与える。",
-              "sortIndex": 116
-            },
-            {
-              "id": "c-mtuos8k5dbz6",
-              "custom": true,
-              "name": "데이드림 콜",
-              "type": "스킬",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT06-079",
-              "description": "자신의 트래시 존에서 〈데이드림 콜〉 이외의 를 가지지 않고 카드명이 다른 스킬 카드를 3장 골라 덱 맨 아래에 원하는 순서대로 놓는다. 그러면 상대에게 1대미지를 준다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_XhPZLl0f_fa06f744837e46c9a7da10c2e9681e4739de3400.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Daydream Call",
-              "nameDe": "Tagtraum-Ruf",
-              "nameJp": "デイドリームコール",
-              "descriptionEn": "Choose 3 Skill cards other than 〈Daydream Call〉from your Trash Zone without [Trigger] and with different card names, and put them on the bottom of your deck in any order. Then deal 1 damage to the opponent.",
-              "descriptionDe": "Wähle 3 Fähigkeitskarten außer 〈Tagtraum-Ruf〉aus deiner Trash-Zone ohne [Trigger] und mit unterschiedlichen Kartennamen, und lege sie in beliebiger Reihenfolge unter dein Deck. Füge dann dem Gegner 1 Schaden zu.",
-              "descriptionJp": "自分のトラッシュゾーンから〈デイドリームコール〉以外の【トリガー】を持たず、カード名が異なるスキルカードを3枚選び、デッキの一番下に好きな順番で置く。そうすれば相手に1ダメージを与える。",
-              "sortIndex": 117
+              "sortIndex": 58
             },
             {
               "id": "c-mtuos8k52qwb",
@@ -33571,33 +32037,7 @@
               "descriptionEn": "If the engaged unit is cost 5 or higher, return the engaged unit and all Items equipped to it to their owner's hand.",
               "descriptionDe": "Hat die kämpfende Einheit Kosten 5 oder höher, gib die kämpfende Einheit und alle an ihr ausgerüsteten Items an die Hand ihres Besitzers zurück.",
               "descriptionJp": "対面ユニットが5コスト以上なら、対面ユニットとそのユニットが装着したアイテムを全て持ち主の手札に戻す。",
-              "sortIndex": 118
-            },
-            {
-              "id": "c-mtuos8k5dd8d",
-              "custom": true,
-              "name": "메어리 : 베이 갓데스",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT08-059",
-              "description": "조우 유닛이 5코스트 이상이라면 조우 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌린다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_G4O1FW6g_5ba50e3ba4795b684be0149a50d2536463ace316.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "어태커",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Mary: Bay Goddess",
-              "nameDe": "Mary: Bucht-Göttin",
-              "nameJp": "メアリー:ベイゴッデス",
-              "descriptionEn": "If the engaged unit is cost 5 or higher, return the engaged unit and all Items equipped to it to their owner's hand.",
-              "descriptionDe": "Hat die kämpfende Einheit Kosten 5 oder höher, gib die kämpfende Einheit und alle an ihr ausgerüsteten Items an die Hand ihres Besitzers zurück.",
-              "descriptionJp": "対面ユニットが5コスト以上なら、対面ユニットとそのユニットが装着したアイテムを全て持ち主の手札に戻す。",
-              "sortIndex": 119
+              "sortIndex": 59
             },
             {
               "id": "c-mtuos8k5lum4",
@@ -33623,33 +32063,7 @@
               "descriptionEn": "Base Side\n You must put Wave cards in your deck. All cards other than Wave must share the same attribute.\n If your Leader Level is 5 or higher, flip this card. If your field has a card other than Wave, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 of your units on the field. Until the end of your next turn, that unit gains \"[Escape] When your Main Phase begins, put this unit on the bottom of the owner's deck. Deal 1 damage to the opponent.\"",
               "descriptionDe": "Grundseite\n Du musst Welle-Karten in dein Deck legen. Alle Karten außer Welle müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Welle hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 deiner Einheiten auf dem Feld. Bis zum Ende deines nächsten Zuges erhält diese Einheit „[Escape] Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Füge dem Gegner 1 Schaden zu.“",
               "descriptionJp": "基本面\n 自分のデッキに波のカードを入れなければならない。波以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが5以上なら、このカードを反転する。自分のフィールドに波以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n フィールドにいる自分のユニットを1枚選ぶ。そのユニットは次の自分のターンが終わるまで「【エスケープ】自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。相手に1ダメージを与える」を得る。",
-              "sortIndex": 120
-            },
-            {
-              "id": "c-mtuos8k50rsq",
-              "custom": true,
-              "name": "트로피컬 디멘션 아비게일",
-              "type": "리더",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-001",
-              "description": "기본면\n 자신의 덱에  카드를 넣어야 한다.  이외의 카드는 모두 같은 속성이어야 한다.\n 자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다. 자신의 필드에  이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.\n\n각성면\n 필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 다음 자신의 턴이 끝날 때까지 「 자신의 메인 페이즈가 시작할 때 이 유닛을 주인의 덱 맨 아래에 놓는다. 상대에게 1대미지를 준다」를 얻는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_zxmj9Yrl_ebc38bfb3dc700a2af049b6077a606b50243925b.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "스플래쉬",
-                "f-mtao4tlgavot": "액티브",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Tropical Dimension Abigail",
-              "nameDe": "Tropische Dimension Abigail",
-              "nameJp": "トロピカルディメンション アビゲイル",
-              "descriptionEn": "Base Side\n You must put Wave cards in your deck. All cards other than Wave must share the same attribute.\n If your Leader Level is 5 or higher, flip this card. If your field has a card other than Wave, the opponent may draw 1 card.\n\nAwakened Side\n Choose 1 of your units on the field. Until the end of your next turn, that unit gains \"[Escape] When your Main Phase begins, put this unit on the bottom of the owner's deck. Deal 1 damage to the opponent.\"",
-              "descriptionDe": "Grundseite\n Du musst Welle-Karten in dein Deck legen. Alle Karten außer Welle müssen dasselbe Attribut haben.\n Falls dein Anführer-Level 5 oder höher ist, drehe diese Karte um. Falls dein Feld eine Karte außer Welle hat, darf der Gegner 1 Karte ziehen.\n\nErwachte Seite\n Wähle 1 deiner Einheiten auf dem Feld. Bis zum Ende deines nächsten Zuges erhält diese Einheit „[Escape] Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Füge dem Gegner 1 Schaden zu.“",
-              "descriptionJp": "基本面\n 自分のデッキに波のカードを入れなければならない。波以外のカードはすべて同じ属性でなければならない。\n 自分のリーダーレベルが5以上なら、このカードを反転する。自分のフィールドに波以外のカードがあるなら、相手はカードを1枚ドローできる。\n\n覚醒面\n フィールドにいる自分のユニットを1枚選ぶ。そのユニットは次の自分のターンが終わるまで「【エスケープ】自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。相手に1ダメージを与える」を得る。",
-              "sortIndex": 121
+              "sortIndex": 60
             },
             {
               "id": "c-mtuos8k5bix6",
@@ -33675,33 +32089,7 @@
               "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.\n When your Main Phase begins, put this unit on the bottom of the owner's deck. Draw 1 card.",
               "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Ziehe 1 Karte.",
               "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。\n 自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。カードを1枚ドローする。",
-              "sortIndex": 122
-            },
-            {
-              "id": "c-mtuos8k57fl2",
-              "custom": true,
-              "name": "선샤인 마린 일레븐",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-002",
-              "description": "이 유닛이 배치되면 카드를 1장 드로우한다. 이 유닛이 트래시되면 자신의 패를 1장 골라 트래시한다.\n 자신의 메인 페이즈가 시작할 때 이 유닛을 주인의 덱 맨 아래에 놓는다. 카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_Naw8Jv0L_795e04d510a7861335aea7f8f35a6a1dc8625afa.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 1000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 실험체",
-                "f-mtao4tlgavot": "크레딧, 이스케이프",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Sunshine Marine Eleven",
-              "nameDe": "Sunshine Marine Eleven",
-              "nameJp": "サンシャインマリン イレヴン",
-              "descriptionEn": "When this unit is deployed, draw 1 card. When this unit is trashed, choose 1 card from your hand and trash it.\n When your Main Phase begins, put this unit on the bottom of the owner's deck. Draw 1 card.",
-              "descriptionDe": "Wenn diese Einheit platziert wird, ziehe 1 Karte. Wenn diese Einheit getrasht wird, wähle 1 Karte aus deiner Hand und trashe sie.\n Wenn deine Hauptphase beginnt, lege diese Einheit unter das Deck des Besitzers. Ziehe 1 Karte.",
-              "descriptionJp": "このユニットが配置されたら、カードを1枚ドローする。このユニットがトラッシュされたら、自分の手札を1枚選びトラッシュする。\n 自分のメインフェイズが始まる時、このユニットを持ち主のデッキの一番下に置く。カードを1枚ドローする。",
-              "sortIndex": 123
+              "sortIndex": 61
             },
             {
               "id": "c-mtuos8k5kahf",
@@ -33727,33 +32115,7 @@
               "descriptionEn": "If your field has a card other than Wave, gain Infiltrate [2] (if the opposing unit did not block this unit's attack, draw 2 cards).",
               "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalte Infiltration [2] (falls die gegnerische Einheit den Angriff dieser Einheit nicht blockte, ziehe 2 Karten).",
               "descriptionJp": "自分のフィールドに波以外のカードがあるなら、浸透[2](相手ユニットがこのユニットの攻撃を防御しなかったなら、カードを2枚ドローする)を得る。",
-              "sortIndex": 124
-            },
-            {
-              "id": "c-mtuos8k59tlf",
-              "custom": true,
-              "name": "한여름의 꿈 바냐",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-004",
-              "description": "자신의 필드에  이외의 카드가 있다면 침투[2](상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 2장 드로우한다)를 얻는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_xrqBKTMy_8f5326ae3948b3f6ce2f753cdd2b954c240fab03.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 4000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 선셋",
-                "f-mtao4tlgavot": "어태커, 믹스",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Midsummer Dream Vanya",
-              "nameDe": "Mittsommertraum Vanya",
-              "nameJp": "真夏の夢 ヴァーニャ",
-              "descriptionEn": "If your field has a card other than Wave, gain Infiltrate [2] (if the opposing unit did not block this unit's attack, draw 2 cards).",
-              "descriptionDe": "Falls dein Feld eine Karte außer Welle hat, erhalte Infiltration [2] (falls die gegnerische Einheit den Angriff dieser Einheit nicht blockte, ziehe 2 Karten).",
-              "descriptionJp": "自分のフィールドに波以外のカードがあるなら、浸透[2](相手ユニットがこのユニットの攻撃を防御しなかったなら、カードを2枚ドローする)を得る。",
-              "sortIndex": 125
+              "sortIndex": 62
             },
             {
               "id": "c-mtuos8k5l30z",
@@ -33779,33 +32141,7 @@
               "descriptionEn": "Until the end of this turn, whenever your effect deals damage to the opponent, draw 1 card. You cannot activate 〈Dreamlike Butterfly〉until the end of this turn.",
               "descriptionDe": "Bis zum Ende dieses Zuges, immer wenn dein Effekt dem Gegner Schaden zufügt, ziehe 1 Karte. Du kannst bis zum Ende dieses Zuges 〈Traumhafter Schmetterling〉nicht aktivieren.",
               "descriptionJp": "このターン終了時まで、自分の効果で相手にダメージを与えるたびにカードを1枚ドローする。自分はこのターン終了時まで〈夢幻の蝶〉を発動できない。",
-              "sortIndex": 126
-            },
-            {
-              "id": "c-mtuos8k58c3g",
-              "custom": true,
-              "name": "몽환 나비",
-              "type": "스킬",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST09-007",
-              "description": "이 턴이 끝날 때까지 자신의 효과로 상대에게 대미지를 줄 때마다 카드를 1장 드로우한다. 자신은 이 턴이 끝날 때까지 〈몽환 나비〉를 발동할 수 없다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_MdFHXCOw_5456d1ee38b44509a5973bd2b28cfc6a6bf3ff78.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "Dreamlike Butterfly",
-              "nameDe": "Traumhafter Schmetterling",
-              "nameJp": "夢幻の蝶",
-              "descriptionEn": "Until the end of this turn, whenever your effect deals damage to the opponent, draw 1 card. You cannot activate 〈Dreamlike Butterfly〉until the end of this turn.",
-              "descriptionDe": "Bis zum Ende dieses Zuges, immer wenn dein Effekt dem Gegner Schaden zufügt, ziehe 1 Karte. Du kannst bis zum Ende dieses Zuges 〈Traumhafter Schmetterling〉nicht aktivieren.",
-              "descriptionJp": "このターン終了時まで、自分の効果で相手にダメージを与えるたびにカードを1枚ドローする。自分はこのターン終了時まで〈夢幻の蝶〉を発動できない。",
-              "sortIndex": 127
+              "sortIndex": 63
             },
             {
               "id": "c-mtuos8k5qfp9",
@@ -33831,33 +32167,7 @@
               "descriptionEn": "Draw 1 card.",
               "descriptionDe": "Ziehe 1 Karte.",
               "descriptionJp": "カードを1枚ドローする。",
-              "sortIndex": 128
-            },
-            {
-              "id": "c-mtuos8k5c8j3",
-              "custom": true,
-              "name": "푸른 마녀 세헤라자드",
-              "type": "유닛",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST11-006",
-              "description": "카드를 1장 드로우한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_WoQKtcup_803c9e13c044802eee9560edeaefc2aa51eaf572.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 스베른",
-                "f-mtao4tlgavot": "엔트리",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Blue Witch Scheherazade",
-              "nameDe": "Blaue Hexe Scheherazade",
-              "nameJp": "青い魔女 シェヘラザード",
-              "descriptionEn": "Draw 1 card.",
-              "descriptionDe": "Ziehe 1 Karte.",
-              "descriptionJp": "カードを1枚ドローする。",
-              "sortIndex": 129
+              "sortIndex": 64
             },
             {
               "id": "c-mtuos8k5g8wj",
@@ -33883,33 +32193,7 @@
               "descriptionEn": "Choose 1 of your units on the field, and give it Power+1000 until the end of the opponent's turn.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Stärke+1000 bis zum Ende des gegnerischen Zuges.",
               "descriptionJp": "フィールドにいる自分のユニットを1枚選び、相手のターンが終わるまでパワー+1000。",
-              "sortIndex": 130
-            },
-            {
-              "id": "c-mtuos8k5w00l",
-              "custom": true,
-              "name": "테라 드레인",
-              "type": "스킬",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST11-013",
-              "description": "필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+1000.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_vSdrpby2_691faa1a92133d132c55f15480e0e190a4037003.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 0,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Terra Drain",
-              "nameDe": "Terra-Entzug",
-              "nameJp": "テラドレイン",
-              "descriptionEn": "Choose 1 of your units on the field, and give it Power+1000 until the end of the opponent's turn.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld, und gib ihr Stärke+1000 bis zum Ende des gegnerischen Zuges.",
-              "descriptionJp": "フィールドにいる自分のユニットを1枚選び、相手のターンが終わるまでパワー+1000。",
-              "sortIndex": 131
+              "sortIndex": 65
             },
             {
               "id": "c-mtuos8k50ziu",
@@ -33935,33 +32219,7 @@
               "descriptionEn": "Choose 1 unit card from your Trash Zone and add it to your hand.",
               "descriptionDe": "Wähle 1 Einheitenkarte aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "自分のトラッシュゾーンからユニットカードを1枚選び手札に加える。",
-              "sortIndex": 132
-            },
-            {
-              "id": "c-mtuos8k5ykrs",
-              "custom": true,
-              "name": "월야호담",
-              "type": "스킬",
-              "element": "파도",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST11-015",
-              "description": "자신의 트래시 존에서 유닛 카드를 1장 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_wJtHB0E5_9b4404ca28d8535d50e4a5b27edfd6007fda4b1c.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "브라운더스트2"
-              },
-              "nameEn": "Moonlit Night Tiger Tale",
-              "nameDe": "Mondbeschienene Nacht, Tigergeschichte",
-              "nameJp": "月夜虎譚",
-              "descriptionEn": "Choose 1 unit card from your Trash Zone and add it to your hand.",
-              "descriptionDe": "Wähle 1 Einheitenkarte aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "自分のトラッシュゾーンからユニットカードを1枚選び手札に加える。",
-              "sortIndex": 133
+              "sortIndex": 66
             },
             {
               "id": "c-mtuos8k5yy4l",
@@ -33987,33 +32245,7 @@
               "descriptionEn": "If equipped with an item, when this would be trashed by battle or an effect, you may choose 1 equipped item and return it to the owner's hand.",
               "descriptionDe": "Falls mit einem Item ausgerüstet, wenn diese Einheit durch Kampf oder einen Effekt getrasht würde, kannst du 1 ausgerüstetes Item wählen und auf die Hand des Besitzers zurückgeben.",
               "descriptionJp": "アイテムを装備しているなら、戦闘や効果でトラッシュされる時、このユニットが装備しているアイテムを1枚選び持ち主の手札に戻せる。",
-              "sortIndex": 134
-            },
-            {
-              "id": "c-mtuos8k5w9la",
-              "custom": true,
-              "name": "네로",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT02-066",
-              "description": "아이템을 장착하고 있다면 전투나 효과로 트래시될 때 이 유닛이 장착한 아이템을 1장 골라 주인의 패로 되돌릴 수 있다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_U1kdSKXZ_688c50a6d7cfc7ef3b6e5adab93a0b1a71ffa261.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 5000,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "암드",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Nero",
-              "nameDe": "Nero",
-              "nameJp": "ネロ",
-              "descriptionEn": "If equipped with an item, when this would be trashed by battle or an effect, you may choose 1 equipped item and return it to the owner's hand.",
-              "descriptionDe": "Falls mit einem Item ausgerüstet, wenn diese Einheit durch Kampf oder einen Effekt getrasht würde, kannst du 1 ausgerüstetes Item wählen und auf die Hand des Besitzers zurückgeben.",
-              "descriptionJp": "アイテムを装備しているなら、戦闘や効果でトラッシュされる時、このユニットが装備しているアイテムを1枚選び持ち主の手札に戻せる。",
-              "sortIndex": 135
+              "sortIndex": 67
             },
             {
               "id": "c-mtuos8k5l81p",
@@ -34039,33 +32271,7 @@
               "descriptionEn": "Trash 5 cards from the top of your deck. Choose 1 unit card from your Trash Zone and add it to your hand.\n\n\nTrigger / Trash this card. Choose 1 Item card with Cost 1 or less from your deck and add it to your hand. Shuffle your deck.",
               "descriptionDe": "Trashe 5 Karten von der Oberseite deines Decks. Wähle 1 Einheitenkarte aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Item-Karte mit Kosten 1 oder weniger aus deinem Deck und lege sie auf deine Hand. Mische dein Deck.",
               "descriptionJp": "自分のデッキの上からカードを5枚トラッシュする。自分のトラッシュゾーンからユニットカードを1枚選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のデッキからコスト1以下のアイテムカードを1枚選び手札に加える。デッキをシャッフルする。",
-              "sortIndex": 136
-            },
-            {
-              "id": "c-mtuos8k5errj",
-              "custom": true,
-              "name": "거대한 집게",
-              "type": "스킬",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT03-081",
-              "description": "자신의 덱 맨 위에서 카드를 5장 트래시한다. 자신의 트래시 존에서 유닛 카드를 1장 골라 패에 넣는다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 덱에서 1코스트 이하인 아이템 카드를 1장 골라 패에 넣는다. 덱을 섞는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_KG3pQgVu_26b4fc3418842960e34e934f280e0495d1c1a43c.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Giant Pincer",
-              "nameDe": "Riesenzange",
-              "nameJp": "巨大なハサミ",
-              "descriptionEn": "Trash 5 cards from the top of your deck. Choose 1 unit card from your Trash Zone and add it to your hand.\n\n\nTrigger / Trash this card. Choose 1 Item card with Cost 1 or less from your deck and add it to your hand. Shuffle your deck.",
-              "descriptionDe": "Trashe 5 Karten von der Oberseite deines Decks. Wähle 1 Einheitenkarte aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Item-Karte mit Kosten 1 oder weniger aus deinem Deck und lege sie auf deine Hand. Mische dein Deck.",
-              "descriptionJp": "自分のデッキの上からカードを5枚トラッシュする。自分のトラッシュゾーンからユニットカードを1枚選び手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のデッキからコスト1以下のアイテムカードを1枚選び手札に加える。デッキをシャッフルする。",
-              "sortIndex": 137
+              "sortIndex": 68
             },
             {
               "id": "c-mtuos8k5lqkh",
@@ -34091,33 +32297,7 @@
               "descriptionEn": "Draw 2 cards. Then choose 2 cards from your hand and trash them. Choose up to 2 Item cards without [Trigger] and with different card names from your Trash Zone and add them to your hand.\n\n\nTrigger / Trash this card. Choose 1 Item card with Cost 1 or less from your deck and add it to your hand. Shuffle your deck.",
               "descriptionDe": "Ziehe 2 Karten. Wähle dann 2 Karten aus deiner Hand und trashe sie. Wähle bis zu 2 Item-Karten ohne [Trigger] und mit unterschiedlichen Kartennamen aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Item-Karte mit Kosten 1 oder weniger aus deinem Deck und lege sie auf deine Hand. Mische dein Deck.",
               "descriptionJp": "カードを2枚ドローする。そうすれば自分の手札を2枚選びトラッシュする。自分のトラッシュゾーンから【トリガー】を持たず、カード名が異なるアイテムカードを2枚まで選び自分の手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のデッキから1コスト以下のアイテムカードを1枚選び手札に加える。デッキをシャッフルする。",
-              "sortIndex": 138
-            },
-            {
-              "id": "c-mtuos8k5c99c",
-              "custom": true,
-              "name": "마주친 순간!",
-              "type": "스킬",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT05-076",
-              "description": "카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다. 자신의 트래시 존에서 를 가지지 않고 카드명이 다른 아이템 카드를 2장까지 골라 자신의 패에 넣는다.\n\n\n트리거 / 이 카드를 트래시한다. 자신의 덱에서 1코스트 이하인 아이템 카드를 1장 골라 패에 넣는다. 덱을 섞는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_z5alQZFn_ada562b859f4edb2c4d4a0de6e1d231f3e01ac32.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "이터널 리턴"
-              },
-              "nameEn": "The Moment Our Eyes Met!",
-              "nameDe": "Der Moment, in dem sich unsere Blicke trafen!",
-              "nameJp": "出会った瞬間!",
-              "descriptionEn": "Draw 2 cards. Then choose 2 cards from your hand and trash them. Choose up to 2 Item cards without [Trigger] and with different card names from your Trash Zone and add them to your hand.\n\n\nTrigger / Trash this card. Choose 1 Item card with Cost 1 or less from your deck and add it to your hand. Shuffle your deck.",
-              "descriptionDe": "Ziehe 2 Karten. Wähle dann 2 Karten aus deiner Hand und trashe sie. Wähle bis zu 2 Item-Karten ohne [Trigger] und mit unterschiedlichen Kartennamen aus deiner Trash-Zone und lege sie auf deine Hand.\n\n\nTrigger / Trashe diese Karte. Wähle 1 Item-Karte mit Kosten 1 oder weniger aus deinem Deck und lege sie auf deine Hand. Mische dein Deck.",
-              "descriptionJp": "カードを2枚ドローする。そうすれば自分の手札を2枚選びトラッシュする。自分のトラッシュゾーンから【トリガー】を持たず、カード名が異なるアイテムカードを2枚まで選び自分の手札に加える。\n\n\nトリガー/このカードをトラッシュする。自分のデッキから1コスト以下のアイテムカードを1枚選び手札に加える。デッキをシャッフルする。",
-              "sortIndex": 139
+              "sortIndex": 69
             },
             {
               "id": "c-mtuos8k5nvcv",
@@ -34143,33 +32323,7 @@
               "descriptionEn": "If in the Side Unit Zone, you may choose 5 cards without [Trigger] from your Trash Zone and put them on the bottom of your deck in any order. If you do, choose 1 〈Eve〉from your Trash Zone and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size and Cost.",
               "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte auf.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のトラッシュゾーンから【トリガー】を持たないカードを5枚選び、デッキの一番下に好きな順序で置ける。そうしたら、自分のトラッシュゾーンから〈イブ〉を1枚選び、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してそのカードにアップグレードする。",
-              "sortIndex": 140
-            },
-            {
-              "id": "c-mtuos8k5m6w2",
-              "custom": true,
-              "name": "릴리-사이버네틱 본디지",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-054",
-              "description": "사이드 유닛 존에 있다면 자신의 트래시 존에서 를 가지지 않은 카드를 5장 골라 덱 맨 아래에 원하는 순서대로 놓을 수 있다. 그러면 자신의 트래시 존에서 〈이브〉를 1장 골라 자신의 유닛 존에 있는 〈이브〉를 사이즈와 코스트를 무시하고 그 카드로 업그레이드한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_YMtg1BEZ_3dd49d61147f054ace5cc4003610dfec86b1d0d0.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 자이온",
-                "f-mtao4tlgavot": "액티브, 포지션",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Lily - Cybernetic Bondage",
-              "nameDe": "Lily - Kybernetische Fesselung",
-              "nameJp": "リリィ-サイバネティックボンディジ",
-              "descriptionEn": "If in the Side Unit Zone, you may choose 5 cards without [Trigger] from your Trash Zone and put them on the bottom of your deck in any order. If you do, choose 1 〈Eve〉from your Trash Zone and upgrade an 〈Eve〉in your Unit Zone to that card, ignoring Size and Cost.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, kannst du 5 Karten ohne [Trigger] aus deiner Trash-Zone wählen und in beliebiger Reihenfolge unter dein Deck legen. Falls du das tust, wähle 1 〈Eve〉aus deiner Trash-Zone und werte eine 〈Eve〉in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte auf.",
-              "descriptionJp": "サイドユニットゾーンにいるなら、自分のトラッシュゾーンから【トリガー】を持たないカードを5枚選び、デッキの一番下に好きな順序で置ける。そうしたら、自分のトラッシュゾーンから〈イブ〉を1枚選び、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してそのカードにアップグレードする。",
-              "sortIndex": 141
+              "sortIndex": 70
             },
             {
               "id": "c-mtuos8k51tao",
@@ -34195,33 +32349,7 @@
               "descriptionEn": "If in the Side Unit Zone, when 〈Eve〉on your field is trashed, you may trash this unit. If you do, choose 1 〈Eve〉from your hand and deploy it to an empty Unit Zone of yours, ignoring Size. That unit is treated as having been upgraded from 〈Eve〉.",
               "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
               "descriptionJp": "サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉がトラッシュされたら、このユニットをトラッシュできる。そうしたら、自分の手札から〈イブ〉を1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは〈イブ〉からアップグレードされたものとして扱う。",
-              "sortIndex": 142
-            },
-            {
-              "id": "c-mtuos8k5pgaf",
-              "custom": true,
-              "name": "릴리",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-055",
-              "description": "사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉가 트래시되면 이 유닛을 트래시할 수 있다. 그러면 자신의 패에서 〈이브〉를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 그 유닛은 〈이브〉에서 업그레이드된 것으로 취급한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_zlQnB43R_e95f638957550dd14d57719d18f384ed0d090a82.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 3000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 자이온",
-                "f-mtao4tlgavot": "패시브, 포지션",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Lily",
-              "nameDe": "Lily",
-              "nameJp": "リリィ",
-              "descriptionEn": "If in the Side Unit Zone, when 〈Eve〉on your field is trashed, you may trash this unit. If you do, choose 1 〈Eve〉from your hand and deploy it to an empty Unit Zone of yours, ignoring Size. That unit is treated as having been upgraded from 〈Eve〉.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone, wenn 〈Eve〉auf deinem Feld getrasht wird, kannst du diese Einheit trashen. Falls du das tust, wähle 1 〈Eve〉aus deiner Hand und platziere sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir. Diese Einheit wird als von 〈Eve〉aufgewertet behandelt.",
-              "descriptionJp": "サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉がトラッシュされたら、このユニットをトラッシュできる。そうしたら、自分の手札から〈イブ〉を1枚選び、空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットは〈イブ〉からアップグレードされたものとして扱う。",
-              "sortIndex": 143
+              "sortIndex": 71
             },
             {
               "id": "c-mtuos8k5vr1z",
@@ -34247,33 +32375,7 @@
               "descriptionEn": "〈Eve〉 If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand. You may choose 1 Unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Position: Side], and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉 in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
               "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
               "descriptionJp": "〈イブ〉このユニットが〈イブ〉からアップグレードされていたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。自分のトラッシュゾーンからコストが自分のリーダーレベル以下で【ポジション：サイド】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。\n\n\nトリガー／空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。",
-              "sortIndex": 144
-            },
-            {
-              "id": "c-mtuos8k5hjx0",
-              "custom": true,
-              "name": "이브",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-056",
-              "description": "〈이브〉 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 자신의 트래시 존에서 코스트가 자신의 리더 레벨 이하이고 를 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.\n\n\n트리거 / 비어 있는 자신의 유닛 존에 사이즈를 무시하고 이 카드를 배치하거나 자신의 유닛 존에 있는 〈이브〉를 사이즈와 코스트를 무시하고 이 카드로 업그레이드할 수 있다. 배치하지 않았다면 이 카드를 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_p7ge9jYS_e353086f60a9fac9afba75057d48e5fb98293a0f.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 2,
-                "f-mtao4tlgxnyc": 6500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 자이온",
-                "f-mtao4tlgavot": "스위치",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Eve",
-              "nameDe": "Eve",
-              "nameJp": "イヴ",
-              "descriptionEn": "〈Eve〉 If this unit was upgraded from 〈Eve〉, choose up to 2 Item cards from your Trash Zone and add them to your hand. You may choose 1 Unit card from your Trash Zone with Cost equal to or less than your Leader Level and with [Position: Side], and deploy it to an empty Unit Zone of yours, ignoring Size.\n\n\nTrigger / You may deploy this card to an empty Unit Zone of yours ignoring Size, or upgrade an 〈Eve〉 in your Unit Zone to this card ignoring Size and Cost. If not deployed, trash this card.",
-              "descriptionDe": "〈Eve〉 Wenn diese Einheit von 〈Eve〉 aufgewertet wurde, wähle bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand. Du kannst 1 Einheitenkarte aus deiner Trash-Zone mit Kosten gleich oder niedriger als dein Anführer-Level und mit [Position: Seite] wählen und sie ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren.\n\n\nTrigger / Du kannst diese Karte ohne Rücksicht auf die Größe in eine leere Einheitenzone von dir platzieren oder eine 〈Eve〉 in deiner Einheitenzone ohne Rücksicht auf Größe und Kosten zu dieser Karte aufwerten. Falls nicht platziert, trashe diese Karte.",
-              "descriptionJp": "〈イブ〉このユニットが〈イブ〉からアップグレードされていたなら、自分のトラッシュゾーンからアイテムカードを2枚まで選び手札に加える。自分のトラッシュゾーンからコストが自分のリーダーレベル以下で【ポジション：サイド】を持つユニットカードを1枚選び、空いている自分のユニットゾーンにサイズを無視して配置できる。\n\n\nトリガー／空いている自分のユニットゾーンにサイズを無視してこのカードを配置するか、自分のユニットゾーンにいる〈イブ〉をサイズとコストを無視してこのカードにアップグレードできる。配置しなかったなら、このカードをトラッシュする。",
-              "sortIndex": 145
+              "sortIndex": 72
             },
             {
               "id": "c-mtuos8k595lb",
@@ -34299,33 +32401,7 @@
               "descriptionEn": "If the Encountering Unit has Cost 4 or more, you may choose 1 card from your hand and trash it. If you do, the 〈Eve〉upgraded from this unit gains \"[Entry] If this unit's Cost is equal to or less than your Leader Level, it may attack 1 more time during this turn's Attack Phase\" until the end of this turn.\n 〈Eve〉If this unit was upgraded from 〈Eve〉, choose 1 〈Eve〉and up to 2 Item cards from your Trash Zone and add them to your hand.",
               "descriptionDe": "Falls die begegnende Einheit Kosten 4 oder mehr hat, kannst du 1 Karte aus deiner Hand wählen und trashen. Falls du das tust, erhält die von dieser Einheit aufgewertete 〈Eve〉„[Entry] Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, darf sie während der Angriffsphase dieses Zuges noch 1 weiteres Mal angreifen“ bis zum Ende dieses Zuges.\n 〈Eve〉Wenn diese Einheit von 〈Eve〉aufgewertet wurde, wähle 1 〈Eve〉und bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand.",
               "descriptionJp": "対面ユニットが4コスト以上なら、自分の手札を1枚選びトラッシュできる。そうすればこのユニットからアップグレードされた〈イヴ〉はこのターン終了時まで「【エントリー】このユニットのコストが自分のリーダーレベル以下なら、このターンのアタックフェイズ中にもう1回攻撃できる」を得る。\n 〈イヴ〉 このユニットが〈イヴ〉からアップグレードされたなら、自分のトラッシュゾーンから〈イヴ〉1枚とアイテムカード2枚までを選び手札に加える。",
-              "sortIndex": 146
-            },
-            {
-              "id": "c-mtuos8k5gp3d",
-              "custom": true,
-              "name": "이브",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-061",
-              "description": "조우 유닛이 4코스트 이상이라면 자신의 패를 1장 골라 트래시할 수 있다. 그러면 이 유닛에서 업그레이드된 〈이브〉는 이 턴이 끝날 때까지 「 이 유닛의 코스트가 자신의 리더 레벨 이하라면 이 턴의 어택 페이즈 중 1번 더 공격할 수 있다」를 얻는다.\n 〈이브〉 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 〈이브〉 1장과 아이템 카드 2장까지를 골라 패에 넣는다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_NPWe8qJc_04b962305d058ea941a5e1b6780d93198fcdcf2b.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 3,
-                "f-mtao4tlgxnyc": 7000,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 자이온",
-                "f-mtao4tlgavot": "엔트리, 스위치",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Eve",
-              "nameDe": "Eve",
-              "nameJp": "イヴ",
-              "descriptionEn": "If the Encountering Unit has Cost 4 or more, you may choose 1 card from your hand and trash it. If you do, the 〈Eve〉upgraded from this unit gains \"[Entry] If this unit's Cost is equal to or less than your Leader Level, it may attack 1 more time during this turn's Attack Phase\" until the end of this turn.\n 〈Eve〉If this unit was upgraded from 〈Eve〉, choose 1 〈Eve〉and up to 2 Item cards from your Trash Zone and add them to your hand.",
-              "descriptionDe": "Falls die begegnende Einheit Kosten 4 oder mehr hat, kannst du 1 Karte aus deiner Hand wählen und trashen. Falls du das tust, erhält die von dieser Einheit aufgewertete 〈Eve〉„[Entry] Falls die Kosten dieser Einheit gleich oder niedriger als dein Anführer-Level sind, darf sie während der Angriffsphase dieses Zuges noch 1 weiteres Mal angreifen“ bis zum Ende dieses Zuges.\n 〈Eve〉Wenn diese Einheit von 〈Eve〉aufgewertet wurde, wähle 1 〈Eve〉und bis zu 2 Item-Karten aus deiner Trash-Zone und lege sie auf deine Hand.",
-              "descriptionJp": "対面ユニットが4コスト以上なら、自分の手札を1枚選びトラッシュできる。そうすればこのユニットからアップグレードされた〈イヴ〉はこのターン終了時まで「【エントリー】このユニットのコストが自分のリーダーレベル以下なら、このターンのアタックフェイズ中にもう1回攻撃できる」を得る。\n 〈イヴ〉 このユニットが〈イヴ〉からアップグレードされたなら、自分のトラッシュゾーンから〈イヴ〉1枚とアイテムカード2枚までを選び手札に加える。",
-              "sortIndex": 147
+              "sortIndex": 73
             },
             {
               "id": "c-mtuos8k5z7yw",
@@ -34351,33 +32427,7 @@
               "descriptionEn": "If in the Side Unit Zone and your field has 〈Eve〉with Cost equal to or less than your Leader Level, all your units on the field gain [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) until the end of this turn.\n If in the Side Unit Zone, Power+2500 for each item equipped to 〈Eve〉on your field.",
               "descriptionDe": "Falls in der Seiten-Einheitenzone und dein Feld 〈Eve〉mit Kosten gleich oder niedriger als dein Anführer-Level hat, erhalten alle deine Einheiten auf dem Feld [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) bis zum Ende dieses Zuges.\n Falls in der Seiten-Einheitenzone, Stärke+2500 für jedes an 〈Eve〉auf deinem Feld ausgerüstete Item.",
               "descriptionJp": "サイドユニットゾーンにいて、コストが自分のリーダーレベル以下の〈イブ〉が自分のフィールドにいるなら、フィールドにいるすべての自分のユニットは、このターンが終わるまで【アタッカー】貫通[1]（このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える）を得る。\n サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉が装備しているアイテム1枚につきパワー+2500。",
-              "sortIndex": 148
-            },
-            {
-              "id": "c-mtuos8k5t23y",
-              "custom": true,
-              "name": "타키-화이트 펄",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT07-066",
-              "description": "사이드 유닛 존에 있고 코스트가 자신의 리더 레벨 이하인 〈이브〉가 자신의 필드에 있다면 필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지  관통[1](이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.\n 사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉가 장착한 아이템 1장마다 파워+2500.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_IHe5O2JT_870a95b8bdbd70fc9514d969803bb48554e4c26e.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 5,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 2,
-                "f-mtao4tlg7yji": "이펙트 / 콜로니",
-                "f-mtao4tlgavot": "엔트리, 포지션",
-                "f-mtao4tlggrhz": "스텔라 블레이드"
-              },
-              "nameEn": "Taki - White Pearl",
-              "nameDe": "Taki - Weiße Perle",
-              "nameJp": "タキ-ホワイトパール",
-              "descriptionEn": "If in the Side Unit Zone and your field has 〈Eve〉with Cost equal to or less than your Leader Level, all your units on the field gain [Attacker] Piercing [1] (if this unit attacks and trashes an opposing unit in battle, deal 1 damage to the opponent) until the end of this turn.\n If in the Side Unit Zone, Power+2500 for each item equipped to 〈Eve〉on your field.",
-              "descriptionDe": "Falls in der Seiten-Einheitenzone und dein Feld 〈Eve〉mit Kosten gleich oder niedriger als dein Anführer-Level hat, erhalten alle deine Einheiten auf dem Feld [Angreifer] Durchbohren [1] (falls diese Einheit angreift und eine gegnerische Einheit im Kampf trasht, füge dem Gegner 1 Schaden zu) bis zum Ende dieses Zuges.\n Falls in der Seiten-Einheitenzone, Stärke+2500 für jedes an 〈Eve〉auf deinem Feld ausgerüstete Item.",
-              "descriptionJp": "サイドユニットゾーンにいて、コストが自分のリーダーレベル以下の〈イブ〉が自分のフィールドにいるなら、フィールドにいるすべての自分のユニットは、このターンが終わるまで【アタッカー】貫通[1]（このユニットが攻撃して相手ユニットを戦闘でトラッシュしたなら、相手に1ダメージを与える）を得る。\n サイドユニットゾーンにいるなら、自分のフィールドにいる〈イブ〉が装備しているアイテム1枚につきパワー+2500。",
-              "sortIndex": 149
+              "sortIndex": 74
             },
             {
               "id": "c-mtuos8k5jwrf",
@@ -34403,33 +32453,7 @@
               "descriptionEn": "Reveal the top card of your deck and add it to your hand. If that card is not a 0-cost Item card, choose 1 card from your hand and trash it.",
               "descriptionDe": "Decke die oberste Karte deines Decks auf und nimm sie auf die Hand. Ist diese Karte keine 0-Kosten-Item-Karte, wähle 1 Karte aus deiner Hand und lege sie in den Trash.",
               "descriptionJp": "自分のデッキの上からカードを1枚公開し手札に加える。そのカードがコスト0のアイテムカードでないなら、手札を1枚選びトラッシュする。",
-              "sortIndex": 150
-            },
-            {
-              "id": "c-mtuos8k5zdxu",
-              "custom": true,
-              "name": "에이드 : 에이전트 바니",
-              "type": "유닛",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "BT08-071",
-              "description": "자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 0코스트인 아이템 카드가 아니라면 패를 1장 골라 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_2DThrcPs_4d9b3a18d087f68a342b3e590ac8ec30c2cfcd10.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 1,
-                "f-mtao4tlgxnyc": 2500,
-                "f-mtao4tlgj7jo": 1,
-                "f-mtao4tlg7yji": "이펙트 / 테트라",
-                "f-mtao4tlgavot": "어태커",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "Aid: Agent Bunny",
-              "nameDe": "Aid: Agenten-Bunny",
-              "nameJp": "エイド : エージェントバニー",
-              "descriptionEn": "Reveal the top card of your deck and add it to your hand. If that card is not a 0-cost Item card, choose 1 card from your hand and trash it.",
-              "descriptionDe": "Decke die oberste Karte deines Decks auf und nimm sie auf die Hand. Ist diese Karte keine 0-Kosten-Item-Karte, wähle 1 Karte aus deiner Hand und lege sie in den Trash.",
-              "descriptionJp": "自分のデッキの上からカードを1枚公開し手札に加える。そのカードがコスト0のアイテムカードでないなら、手札を1枚選びトラッシュする。",
-              "sortIndex": 151
+              "sortIndex": 75
             },
             {
               "id": "c-mtuos8k5p036",
@@ -34455,33 +32479,7 @@
               "descriptionEn": "Choose 1 of your units on the field equipped with 2 or more items and trash it. Then choose 1 opposing unit on the field and trash it.\n\n\nTrigger / Trash this card. Draw 2 cards. Then choose 2 cards from your hand and trash them.",
               "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit 2 oder mehr ausgerüsteten Items und trashe sie. Wähle dann 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Trashe diese Karte. Ziehe 2 Karten. Wähle dann 2 Karten aus deiner Hand und trashe sie.",
               "descriptionJp": "フィールドにいるアイテムを2枚以上装着した自分のユニットを1枚選びトラッシュする。それならフィールドにいる相手ユニットを1枚選びトラッシュする。\n\n\nトリガー / このカードをトラッシュする。カードを2枚ドローする。それなら自分の手札を2枚選びトラッシュする。",
-              "sortIndex": 152
-            },
-            {
-              "id": "c-mtuos8k54kbl",
-              "custom": true,
-              "name": "원 포 올",
-              "type": "스킬",
-              "element": "번개",
-              "rarityId": "r-mtun9tl3iwff",
-              "number": "ST05-014",
-              "description": "필드에 있는 아이템을 2장 이상 장착한 자신 유닛을 1장 골라 트래시한다. 그러면 필드에 있는 상대 유닛을 1장 골라 트래시한다.\n\n\n트리거 / 이 카드를 트래시한다. 카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다.",
-              "image": "nivel/CARDS/P/cfbf01727a7e461ec5930f5d552f8bff_4os6k0fP_29b45393fb33835f1acafd620f7e6add97f1a8a8.webp",
-              "stats": {
-                "f-mtao4tlgdbbn": 4,
-                "f-mtao4tlgxnyc": 0,
-                "f-mtao4tlgj7jo": 0,
-                "f-mtao4tlg7yji": "-",
-                "f-mtao4tlgavot": "-",
-                "f-mtao4tlggrhz": "승리의 여신: 니케"
-              },
-              "nameEn": "One for All",
-              "nameDe": "Einer für alle",
-              "nameJp": "ワン・フォー・オール",
-              "descriptionEn": "Choose 1 of your units on the field equipped with 2 or more items and trash it. Then choose 1 opposing unit on the field and trash it.\n\n\nTrigger / Trash this card. Draw 2 cards. Then choose 2 cards from your hand and trash them.",
-              "descriptionDe": "Wähle 1 deiner Einheiten auf dem Feld mit 2 oder mehr ausgerüsteten Items und trashe sie. Wähle dann 1 gegnerische Einheit auf dem Feld und trashe sie.\n\n\nTrigger / Trashe diese Karte. Ziehe 2 Karten. Wähle dann 2 Karten aus deiner Hand und trashe sie.",
-              "descriptionJp": "フィールドにいるアイテムを2枚以上装着した自分のユニットを1枚選びトラッシュする。それならフィールドにいる相手ユニットを1枚選びトラッシュする。\n\n\nトリガー / このカードをトラッシュする。カードを2枚ドローする。それなら自分の手札を2枚選びトラッシュする。",
-              "sortIndex": 153
+              "sortIndex": 76
             }
           ],
           "divider": {
