@@ -5241,7 +5241,7 @@
             "showCardList": true
           },
           "nameEn": "<The Kingdom>",
-          "nameDe": "<The Kingdom>",
+          "nameDe": "<Das Königreich>",
           "nameJp": "<ザ・キングダム>"
         },
         {
@@ -7891,7 +7891,7 @@
             "showCardList": true
           },
           "nameEn": "<Unbreakable>",
-          "nameDe": "<Unbreakable>",
+          "nameDe": "<Unzerbrechlich>",
           "nameJp": "<アンブレイカブル>"
         },
         {
@@ -15841,7 +15841,7 @@
             "showCardList": true
           },
           "nameEn": "<Golden Tamago>",
-          "nameDe": "<Golden Tamago>",
+          "nameDe": "<Goldenes Tamago>",
           "nameJp": "<ゴールデンたまご>"
         },
         {
@@ -17426,7 +17426,7 @@
               "nameDe": "Kaya",
               "nameJp": "カヤ",
               "descriptionEn": "If this is in the Side Unit Zone, draw 1 card. Then choose 1 card from your hand and trash it.",
-              "descriptionDe": "Befindet sich diese Karte in der Side-Unit-Zone, ziehe 1 Karte. Wähle dann 1 Karte aus deiner Hand und lege sie in den Trash.",
+              "descriptionDe": "Befindet sich diese Karte in der Seiten-Einheitenzone, ziehe 1 Karte. Wähle dann 1 Karte aus deiner Hand und lege sie in den Trash.",
               "descriptionJp": "サイドユニットゾーンにいるなら、カードを1枚ドローする。そうしたら、自分の手札を1枚選びトラッシュする。"
             },
             {
@@ -21516,7 +21516,7 @@
             "showCardList": true
           },
           "nameEn": "<Wave to You>",
-          "nameDe": "<Wave to You>",
+          "nameDe": "<Eine Welle für dich>",
           "nameJp": "<ウェーブ・トゥ・ユー>"
         },
         {
