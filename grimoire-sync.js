@@ -211,7 +211,24 @@
     });
   }
 
+  // ---------- earlier copies ----------
+  // The database keeps a copy of the collection from each night it changed. Read only.
+  var COPIES = '/rest/v1/collection_snapshots';
+  async function snapshots() {
+    var res = await rest(COPIES + '?select=day,taken_at,cards,copies&order=day.desc', { method: 'GET' }, await accessToken());
+    return res.json();
+  }
+  // [[gameId, cardId, qty, addedAtMs], ...] of the copy taken on `day`
+  async function snapshot(day) {
+    var res = await rest(COPIES + '?select=rows&day=eq.' + encodeURIComponent(day), { method: 'GET' }, await accessToken());
+    var found = await res.json();
+    if (!found.length) throw fail('gone');
+    return found[0].rows;
+  }
+
   var api = {
+    snapshots: snapshots,
+    snapshot: snapshot,
     user: function () { var s = getSession(); return s ? s.user : null; },
     signIn: signIn,
     signOut: signOut,
