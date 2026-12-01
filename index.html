@@ -493,6 +493,7 @@
     .binder-frame{ width:100%; aspect-ratio:auto; }
     .binder-page{ flex:none !important; width:100%; min-height:200px; border-radius:12px !important; }
     .binder-page:has(> *){ aspect-ratio:0.78; min-height:0; }
+    .binder-page:has(> .cover-inside){ display:none; }
     .page-fill{ padding:8px; }
     .binder-rings{ display:none !important; }
 
@@ -970,7 +971,7 @@
             <div class="binder-frame" style="{{ binderFrameStyle }}">
               <div class="binder-page" style="{{ leftPanelStyle }}">
                 <sc-if value="{{ showCoverPages }}" hint-placeholder-val="{{ false }}">
-                  <div style="width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ coverInsideBg }}"></div>
+                  <div class="cover-inside" style="width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ coverInsideBg }}"></div>
                 </sc-if>
                 <sc-if value="{{ showDivider }}" hint-placeholder-val="{{ false }}">
                   <div class="divider-page {{ dividerPage.cls }}" style="--rows:{{ dividerPage.rows }};width:100%;height:100%;min-height:200px;border-radius:18px 6px 6px 18px;background:{{ dividerPage.bg }};color:{{ dividerPage.textColor }};display:flex;flex-direction:column;align-items:center;justify-content:{{ dividerPage.containerJustify }};text-align:center">
