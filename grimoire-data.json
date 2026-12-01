@@ -2795,7 +2795,11 @@
           },
           "nameEn": "<Encounter>",
           "nameDe": "<Begegnung>",
-          "nameJp": "<エンカウンター>"
+          "nameJp": "<エンカウンター>",
+          "cover": {
+            "image": "nivel/COVERS/BT01.webp",
+            "color": "#000000"
+          }
         },
         {
           "id": "exp-mtao5g2nroyo",
@@ -5242,7 +5246,11 @@
           },
           "nameEn": "<The Kingdom>",
           "nameDe": "<Das Königreich>",
-          "nameJp": "<ザ・キングダム>"
+          "nameJp": "<ザ・キングダム>",
+          "cover": {
+            "image": "nivel/COVERS/BT02.webp",
+            "color": "#0c0004"
+          }
         },
         {
           "id": "exp-mtao869a7u9p",
@@ -7892,7 +7900,11 @@
           },
           "nameEn": "<Unbreakable>",
           "nameDe": "<Unzerbrechlich>",
-          "nameJp": "<アンブレイカブル>"
+          "nameJp": "<アンブレイカブル>",
+          "cover": {
+            "image": "nivel/COVERS/BT03.webp",
+            "color": "#03091d"
+          }
         },
         {
           "id": "exp-mtao8qcbp831",
@@ -10517,7 +10529,11 @@
           },
           "nameEn": "<Days of Bitter Cold>",
           "nameDe": "<Tage bitterer Kälte>",
-          "nameJp": "<酷寒の日々>"
+          "nameJp": "<酷寒の日々>",
+          "cover": {
+            "image": "nivel/COVERS/BT04.webp",
+            "color": "#262456"
+          }
         },
         {
           "id": "exp-mtao99wlrttu",
@@ -13167,7 +13183,11 @@
           },
           "nameEn": "<Matsuri>",
           "nameDe": "<Matsuri>",
-          "nameJp": "<祭り>"
+          "nameJp": "<祭り>",
+          "cover": {
+            "image": "nivel/COVERS/BT05.webp",
+            "color": "#80386c"
+          }
         },
         {
           "id": "exp-mtao9s7p9985",
@@ -15842,7 +15862,11 @@
           },
           "nameEn": "<Golden Tamago>",
           "nameDe": "<Goldenes Tamago>",
-          "nameJp": "<ゴールデンたまご>"
+          "nameJp": "<ゴールデンたまご>",
+          "cover": {
+            "image": "nivel/COVERS/BT06.webp",
+            "color": "#6e6a75"
+          }
         },
         {
           "id": "exp-mtaoaehnl368",
@@ -18617,7 +18641,11 @@
           },
           "nameEn": "<Eve Protocol>",
           "nameDe": "<Eve-Protokoll>",
-          "nameJp": "<イヴプロトコル>"
+          "nameJp": "<イヴプロトコル>",
+          "cover": {
+            "image": "nivel/COVERS/BT07.webp",
+            "color": "#151e3f"
+          }
         },
         {
           "id": "exp-mtaob75peu29",
@@ -21517,7 +21545,11 @@
           },
           "nameEn": "<Wave to You>",
           "nameDe": "<Winke dir zu>",
-          "nameJp": "<ウェーブ・トゥ・ユー>"
+          "nameJp": "<ウェーブ・トゥ・ユー>",
+          "cover": {
+            "image": "nivel/COVERS/BT08.webp",
+            "color": "#423731"
+          }
         },
         {
           "name": "<람과천청>",
@@ -25742,7 +25774,11 @@
           ],
           "nameEn": "<After the Storm, Clear Skies>",
           "nameDe": "<Nach dem Sturm blauer Himmel>",
-          "nameJp": "<嵐過天青>"
+          "nameJp": "<嵐過天青>",
+          "cover": {
+            "image": "nivel/COVERS/BT09.webp",
+            "color": "#3d4059"
+          }
         },
         {
           "id": "exp-3f9a1c7d2b10",
@@ -28027,7 +28063,11 @@
           },
           "nameEn": "Special Booster 2025",
           "nameDe": "Spezial-Booster 2025",
-          "nameJp": "スペシャルブースター2025"
+          "nameJp": "スペシャルブースター2025",
+          "cover": {
+            "image": "nivel/COVERS/SB01.webp",
+            "color": "#455893"
+          }
         },
         {
           "id": "exp-mtuopg0hl906",
@@ -30522,7 +30562,11 @@
           },
           "nameEn": "Special Booster 2026",
           "nameDe": "Spezial-Booster 2026",
-          "nameJp": "スペシャルブースター2026"
+          "nameJp": "スペシャルブースター2026",
+          "cover": {
+            "image": "nivel/COVERS/SB02.webp",
+            "color": "#ccb39c"
+          }
         },
         {
           "id": "exp-b6d0527ea303",

@@ -4551,6 +4551,12 @@ class Component extends DCLogic {
     const band=(arr)=>arr.map((row,i)=>({...row,rowBg:i%2===0?'rgba(255,255,255,.07)':'rgba(255,255,255,.02)'}));
     return [band(colA),band(colB)];
   }
+  // a set's cover art (booster design): the whole picture, the frame colour filling what is left
+  setCoverOf(o){
+    const color=o.color||'#161116';
+    return {bg:`url("${String(o.image).replace(/"/g,'')}") center/contain no-repeat, ${color}`,
+      title:'',subtitle:'',hasSubtitle:false,textColor:'#ffffff'};
+  }
   // cards+sys are only passed for a divider (never the system-wide cover) - official-style
   // checklist table: one row per card, a colored bar per row keyed to that card's element so
   // consecutive same-element runs read as one continuous stripe, ID + localized name columns,
@@ -4816,8 +4822,10 @@ class Component extends DCLogic {
           v.showCoverPages=showCover;
           v.coverToggleStyle=this.parseStyle(`width:34px;height:30px;border-radius:6px;cursor:pointer;font-size:13px;background:${showCover?'var(--accent)':'transparent'};border:1px solid ${showCover?'var(--accent)':'var(--line)'};color:${showCover?'var(--on-accent)':'var(--ink3)'}`);
           v.toggleCoverView=()=>this.setState({collectorShowCover:!showCover});
-          v.coverPage=this.coverPreviewOf(cs.cover, cs.name, '');
-          v.coverInsideBg=this.coverBg({bgType:'color',color1:(cs.cover&&cs.cover.color1)||'#5a2632'});
+          // a set with its own cover art shows it; the others keep the system's cover
+          const setArt=cexp.cover&&cexp.cover.image?cexp.cover:null;
+          v.coverPage=setArt?this.setCoverOf(setArt):this.coverPreviewOf(cs.cover, cs.name, '');
+          v.coverInsideBg=this.coverBg({bgType:'color',color1:setArt?setArt.color:(cs.cover&&cs.cover.color1)||'#5a2632'});
           v.dividerPage=this.coverPreviewOf(cexp.divider, this.packName(cexp), cexp.abbreviation, cexp.cards, cs);
           // ---- binder-only controls: pocket size + stack variants ----
           const pocketSize=S.collectorPocketSize||9;
