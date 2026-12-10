@@ -2798,7 +2798,8 @@
           "nameJp": "<エンカウンター>",
           "cover": {
             "image": "nivel/COVERS/BT01.webp",
-            "color": "#000000"
+            "color": "#000000",
+            "box": "nivel/BOXES/BT01.webp"
           }
         },
         {
@@ -5249,7 +5250,8 @@
           "nameJp": "<ザ・キングダム>",
           "cover": {
             "image": "nivel/COVERS/BT02.webp",
-            "color": "#0c0004"
+            "color": "#0c0004",
+            "box": "nivel/BOXES/BT02.webp"
           }
         },
         {
@@ -7903,7 +7905,8 @@
           "nameJp": "<アンブレイカブル>",
           "cover": {
             "image": "nivel/COVERS/BT03.webp",
-            "color": "#03091d"
+            "color": "#03091d",
+            "box": "nivel/BOXES/BT03.webp"
           }
         },
         {
@@ -10532,7 +10535,8 @@
           "nameJp": "<酷寒の日々>",
           "cover": {
             "image": "nivel/COVERS/BT04.webp",
-            "color": "#262456"
+            "color": "#262456",
+            "box": "nivel/BOXES/BT04.webp"
           }
         },
         {
@@ -13186,7 +13190,8 @@
           "nameJp": "<祭り>",
           "cover": {
             "image": "nivel/COVERS/BT05.webp",
-            "color": "#461f3b"
+            "color": "#461f3b",
+            "box": "nivel/BOXES/BT05.webp"
           }
         },
         {
@@ -15865,7 +15870,8 @@
           "nameJp": "<ゴールデンたまご>",
           "cover": {
             "image": "nivel/COVERS/BT06.webp",
-            "color": "#6e6a75"
+            "color": "#6e6a75",
+            "box": "nivel/BOXES/BT06.webp"
           }
         },
         {
@@ -18644,7 +18650,8 @@
           "nameJp": "<イヴプロトコル>",
           "cover": {
             "image": "nivel/COVERS/BT07.webp",
-            "color": "#151e3f"
+            "color": "#151e3f",
+            "box": "nivel/BOXES/BT07.webp"
           }
         },
         {
@@ -21548,7 +21555,8 @@
           "nameJp": "<ウェーブ・トゥ・ユー>",
           "cover": {
             "image": "nivel/COVERS/BT08.webp",
-            "color": "#423731"
+            "color": "#423731",
+            "box": "nivel/BOXES/BT08.webp"
           }
         },
         {
@@ -25777,7 +25785,8 @@
           "nameJp": "<嵐過天青>",
           "cover": {
             "image": "nivel/COVERS/BT09.webp",
-            "color": "#3d4059"
+            "color": "#3d4059",
+            "box": "nivel/BOXES/BT09.webp"
           }
         },
         {
@@ -28066,7 +28075,8 @@
           "nameJp": "スペシャルブースター2025",
           "cover": {
             "image": "nivel/COVERS/SB01.webp",
-            "color": "#455893"
+            "color": "#455893",
+            "box": "nivel/BOXES/SB01.webp"
           }
         },
         {
@@ -30565,7 +30575,8 @@
           "nameJp": "スペシャルブースター2026",
           "cover": {
             "image": "nivel/COVERS/SB02.webp",
-            "color": "#ccb39c"
+            "color": "#ccb39c",
+            "box": "nivel/BOXES/SB02.webp"
           }
         },
         {
@@ -32879,7 +32890,12 @@
           "name": "Special Booster 2026",
           "nameEn": "Special Booster 2026",
           "nameDe": "Spezial-Booster 2026",
-          "nameJp": "スペシャルブースター2026"
+          "nameJp": "スペシャルブースター2026",
+          "cover": {
+            "image": "nivel/COVERS/SB03.webp",
+            "color": "#c38682",
+            "box": "nivel/BOXES/SB03.webp"
+          }
         },
         {
           "id": "exp-d17a9f3c8404",

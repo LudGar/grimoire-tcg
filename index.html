@@ -2652,13 +2652,14 @@ class Component extends DCLogic {
     // ---- one tile per set, faced with the set's rarest card ----
     const faceOf=(e)=>e.cards.filter(c=>c.image&&!/리더|leader/i.test(c.type||'')).sort((a,b)=>rankOf(a)-rankOf(b))[0];
     const setTiles=R('div',{className:'home-sets'},
-      sets.map(s=>{ const face=faceOf(s.e), art=face?this.artNode(face,false,cs):null;
+      sets.map(s=>{ const face=faceOf(s.e), boxIcon=s.e.cover&&s.e.cover.box, art=!boxIcon&&face?this.artNode(face,false,cs):null;
         return R('div',{key:s.e.id,className:'home-set',onClick:()=>pickSet(s.e.id),style:{...box,padding:0,overflow:'hidden',cursor:'pointer'}},
-          R('div',{style:{position:'relative',height:'104px',overflow:'hidden',background:this.artStyle(face&&face.type,cs),display:'flex',alignItems:'center',justifyContent:'center'}},
+          R('div',{style:{position:'relative',height:'104px',overflow:'hidden',background:boxIcon?'radial-gradient(ellipse at 50% 60%,'+(s.e.cover.color||'#3a2a30')+'55,rgba(8,6,10,.9) 75%)':this.artStyle(face&&face.type,cs),display:'flex',alignItems:'center',justifyContent:'center'}},
             // greyed out until you own something from it
             R('div',{style:{position:'absolute',inset:0,filter:s.have?'none':'grayscale(1) brightness(.8)'}},
-              art&&art.type==='img'?React.cloneElement(art,{alt:'',style:{...art.props.style,objectPosition:'50% 24%'}}):art),
-            R('div',{style:{position:'absolute',inset:0,background:'linear-gradient(180deg,rgba(8,6,10,0) 40%,rgba(8,6,10,.82))'}}),
+              boxIcon?R('img',{src:boxIcon,alt:'',loading:'lazy',style:{position:'absolute',left:'50%',top:'5px',height:'94px',transform:'translateX(-50%)',objectFit:'contain'}})
+                :art&&art.type==='img'?React.cloneElement(art,{alt:'',style:{...art.props.style,objectPosition:'50% 24%'}}):art),
+            boxIcon?null:R('div',{style:{position:'absolute',inset:0,background:'linear-gradient(180deg,rgba(8,6,10,0) 40%,rgba(8,6,10,.82))'}}),
             R('span',{style:{position:'absolute',left:'12px',bottom:'8px',display:'flex',alignItems:'center',gap:'7px',fontFamily:'var(--mono)',fontSize:'11px',fontWeight:700,color:'#fff'}},
               R('span',{style:{width:'8px',height:'8px',borderRadius:'50%',background:this.packIPColor(s.e,cs)}}),s.e.abbreviation),
             R('span',{style:{position:'absolute',right:'12px',bottom:'5px',fontFamily:'var(--display)',fontSize:'19px',fontWeight:700,color:s.missing?'#fff':'var(--ok)'}},s.pct+'%')),
