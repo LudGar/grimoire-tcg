@@ -447,6 +447,9 @@
   .mine-grid.s{ --w:130px; }
   .mine-grid.l{ --w:260px; }
   .mine-list{ display:grid; column-gap:24px; grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr)); }
+  /* a card you do not have is dark and grey until the mouse is on it */
+  .mine-dim{ transition:filter .2s; }
+  .mine-card:hover .mine-dim, .home-row:hover .mine-dim{ filter:none !important; }
   .mine-badge{ position:absolute; top:6px; z-index:3; padding:2px 7px; border-radius:6px; background:rgba(10,8,14,.82); color:#fff; font-size:11px; font-weight:700; pointer-events:none; }
   @media (max-width:700px){
     .mine-row{ flex-direction:column; gap:4px; }
@@ -1754,6 +1757,23 @@ function HoloTile({args}){
   return React.createElement('div', { ref, className:'holo-tile' });
 }
 
+// For a card that has no holo face yet (the holo switch is off, or the card is one you do not have):
+// the face is built the first time the mouse is on the tile, then it behaves like any holo tile.
+function HoverHoloTile({args}){
+  const ref = React.useRef(null);
+  const [on, setOn] = React.useState(false);
+  React.useEffect(()=>{
+    if(on) return;
+    const host = ref.current && ref.current.parentElement;   // the tile the picture sits in
+    if(!host) return;
+    const go = ()=>setOn(true);
+    host.addEventListener('pointerenter', go, {once:true});
+    return ()=>host.removeEventListener('pointerenter', go);
+  }, [on]);
+  if(on) return React.createElement(HoloTile, {args});
+  return React.createElement('span', {ref, style:{display:'none'}});
+}
+
 // A card shown large. A leader printed sideways is turned a quarter, into a landscape frame.
 function FeatureCard({leader, rarity, urls, art, background}){
   const [sideways, setSideways] = React.useState(false);
@@ -2947,7 +2967,7 @@ class Component extends DCLogic {
     const tile=(x)=>{ const c=x.card, rr=rarityOf(c), m=median(c), q=own(c), when=added(c);
       return R('div',{key:c.id,className:'mine-card',onClick:()=>open(x),style:{cursor:'pointer',minWidth:0}},
         R('div',{style:{position:'relative',aspectRatio:'5/7',borderRadius:'5.5%',overflow:'hidden',background:this.artStyle(c.type,cs),boxShadow:'0 10px 24px rgba(0,0,0,.35)',display:'flex',alignItems:'center',justifyContent:'center'}},
-          R('div',{style:{position:'absolute',inset:0,filter:q?'none':'grayscale(1) brightness(.6)'}},this.tileArt(c,cs,holo&&q>0)),
+          R('div',{className:q?undefined:'mine-dim',style:{position:'absolute',inset:0,filter:q?'none':'grayscale(1) brightness(.6)'}},this.tileArt(c,cs,holo,!q)),
           q>1?R('span',{className:'mine-badge',style:{right:'6px'}},'×'+q):null,
           q?null:R('span',{className:'mine-badge',style:{left:'6px'}},this.t('missingLabel'))),
         R('div',{style:{...line,fontSize:'12.5px',fontWeight:600,marginTop:'7px'}},this.cardName(c)),
@@ -2959,7 +2979,7 @@ class Component extends DCLogic {
     };
     const listRow=(x)=>{ const c=x.card, rr=rarityOf(c), m=median(c), q=own(c), when=added(c);
       return R('div',{key:c.id,className:'home-row',onClick:()=>open(x),style:{display:'flex',alignItems:'center',gap:'10px',padding:'6px 4px',borderRadius:'8px',cursor:'pointer',borderBottom:'1px solid var(--line)',minWidth:0}},
-        R('div',{style:{position:'relative',width:'38px',height:'53px',borderRadius:'4px',overflow:'hidden',flexShrink:0,background:this.artStyle(c.type,cs),display:'flex',alignItems:'center',justifyContent:'center',filter:q?'none':'grayscale(1) brightness(.65)'}},this.artNode(c,false,cs)),
+        R('div',{className:q?undefined:'mine-dim',style:{position:'relative',width:'38px',height:'53px',borderRadius:'4px',overflow:'hidden',flexShrink:0,background:this.artStyle(c.type,cs),display:'flex',alignItems:'center',justifyContent:'center',filter:q?'none':'grayscale(1) brightness(.65)'}},this.artNode(c,false,cs)),
         R('div',{style:{flex:1,minWidth:0}},
           R('div',{style:{...line,fontSize:'13px',fontWeight:600,color:q?'var(--ink)':'var(--ink3)'}},this.cardName(c)),
           R('div',{style:{...line,...small,fontSize:'11px'}},[c.number,rr&&(rr.abbr||rr.name),this.packName(x.exp),x.ip&&this.statText(cs,x.ip)].filter(Boolean).join(' · '))),
@@ -3217,10 +3237,12 @@ class Component extends DCLogic {
     return [card, this.rarityById(sys,card.rarityId), fields, urls, this.state.lang, sys.terms, labels];
   }
   // list and binder tiles: the plain scan, with the holo face over it when that is switched on
-  tileArt(card, sys, holo){
+  // hoverHolo: no holo face until the mouse is on the tile (for cards you do not have)
+  tileArt(card, sys, holo, hoverHolo){
     const scan=this.artNode(card,true,sys);
-    if(!holo || !card.image) return scan;
-    return React.createElement(React.Fragment, null, scan, React.createElement(HoloTile,{key:'holo', args:this.holoArgs(card,sys)}));
+    if(!card.image || (!holo && !hoverHolo)) return scan;
+    return React.createElement(React.Fragment, null, scan,
+      React.createElement(holo?HoloTile:HoverHoloTile,{key:'holo', args:this.holoArgs(card,sys)}));
   }
   holoTilesOn(){
     if(this.state.holoTiles!=null) return this.state.holoTiles;
@@ -5250,7 +5272,7 @@ class Component extends DCLogic {
               baseRarityName:brr?brr.name:'—',baseRarityAbbr:brr?(brr.abbr||brr.name):'—',baseRarityColor:brr?brr.color:'var(--ink3)',
               owned,pullLabel:groupCopies?this.fmt(this.t('pulledL'),this.dec(groupPct,1),groupCopies):'',
               missing:!owned,hasDupes:dupeCopies>0,theoLabel:theo!=null?this.fmt(this.t('expectedL'),this.dec(theo,theo<1?2:1)):'',
-              artStyle:this.artStyle(displayCard.type,cs),art:this.tileArt(displayCard,cs,holoTiles),artOpacity:owned?'1':'0.4',
+              artStyle:this.artStyle(displayCard.type,cs),art:this.tileArt(displayCard,cs,holoTiles,!owned),artOpacity:owned?'1':'0.4',
               variants,typeChips,hasTypeChips:typeChips.length>0,
               onOpen:()=>this.openCollectorCard(base,null,listOrder,undefined,v.isBinder)};
           };
