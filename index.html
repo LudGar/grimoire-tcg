@@ -586,6 +586,16 @@
     mask-position:0 0, 0 var(--ny,0), 50% var(--ay,0);
   }
   .hf-veil-img{ position:absolute; background-size:100% 100%; filter:blur(1.15cqh) saturate(1.1); }
+  /* the speech bubble drawn into the artwork of signature cards: a heavier blur over the printed
+     Korean, feathered at its edges, with the translation set on top */
+  .hf-qveil{ position:absolute; overflow:hidden;
+    mask-image:linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent), linear-gradient(0deg, transparent, #000 22%, #000 78%, transparent);
+    mask-composite:intersect; -webkit-mask-composite:source-in; }
+  .hf-qveil-in{ position:absolute; }
+  .hf-qveil .hf-veil-img{ filter:blur(2.3cqh) saturate(1.08); }
+  .hf-quote{ position:absolute; box-sizing:border-box; display:flex; align-items:center; color:#fff; font-weight:700; line-height:1.18; letter-spacing:-.01em;
+    overflow-wrap:anywhere; -webkit-text-stroke:.2em rgba(16,12,22,.92); paint-order:stroke fill; text-shadow:0 0 .5em rgba(16,12,22,.55); }
+  .hf-quote:lang(ja){ line-height:1.3; letter-spacing:0; }
 
   /* ---- effect text ---- */
   .hf-desc{ position:absolute; box-sizing:border-box; display:flex; flex-direction:column; justify-content:flex-end; line-height:1.22; letter-spacing:-.02em; overflow-wrap:anywhere; }
@@ -1463,13 +1473,15 @@ class HoloCard {
         this._addFace({...common, ...base, kind:'leader', top:0, height:49.6, desc:'box', bars:'solid', boxed:true, src});
         this._addFace({...common, ...awake, ...look, kind:'leader', top:50.4, height:49.6, src});
       } else {
-        this._addFace({...common, ...awake, ...look, kind:'leader', sideways:true, src});
+        const quote = this._quoteSpec(card, l, pick('quote'));
+        this._addFace({...common, ...awake, ...look, kind:'leader', sideways:true, quote, src});
       }
       return;
     }
     // items are printed with white lettering on every rarity; full art outlines the trigger box
     const item = card.type === '아이템';
-    this._addFace({...common, kind:'card', top:0, height:100,
+    const quote = this._quoteSpec(card, l, pick('quote'));
+    this._addFace({...common, kind:'card', top:0, height:100, quote,
       lines:String(desc||'').split('\n').map(s=>s.trim()).filter(s=>s && s!=='-'),
       ko:String(card.description||'').split('\n').map(s=>s.trim()).filter(Boolean),
       tags:keywords, item,
@@ -1477,6 +1489,15 @@ class HoloCard {
       trigger: style.desc==='art' ? 'line' : 'fill',
       // common and rare units and skills have a fixed text box
       boxed: style.desc==='box' && !item, src});
+  }
+  // where the drawn-in quote sits (boxes in % of the face) and its translation, one piece per box
+  _quoteSpec(card, l, text){
+    const boxes = card.quoteBox;
+    if(!text || !boxes || !boxes.length) return null;
+    const parts = String(text).split('\n').map(t=>t.trim()).filter(Boolean);
+    if(!parts.length) return null;
+    const lines = boxes.length===parts.length ? parts : [parts.join(' ')];
+    return { boxes: boxes.length===parts.length ? boxes : [boxes[0]], lines, lang:l };
   }
   _addFace(f){
     const g = HOLO_FACES[f.kind];
@@ -1497,11 +1518,22 @@ class HoloCard {
     place(back); place(front);
 
     const veil = el('hf-veil', back), img = el('hf-veil-img', veil);
+    const artPos = f.sideways
+      ? ';left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(-90deg)'
+      : ';left:0;width:100%;top:'+(-f.top/f.height*100)+'%;height:'+(10000/f.height)+'%';
     img.style.backgroundImage = 'url("'+f.src+'")';
-    if(f.sideways){
-      img.style.cssText += ';left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(-90deg)';
-    } else {
-      img.style.cssText += ';left:0;width:100%;top:'+(-f.top/f.height*100)+'%;height:'+(10000/f.height)+'%';
+    img.style.cssText += artPos;
+    let quotes = null;
+    if(f.quote){
+      quotes = f.quote.boxes.map((box, i)=>{
+        const qv = el('hf-qveil', back), inner = el('hf-qveil-in', qv), qi = el('hf-veil-img', inner);
+        qi.style.backgroundImage = 'url("'+f.src+'")';
+        qi.style.cssText += artPos;
+        const qt = el('hf-quote', front);
+        qt.lang = f.quote.lang==='jp' ? 'ja' : f.quote.lang;
+        el('', qt, 'span').textContent = f.quote.lines[i];
+        return { box, qv, inner, qt };
+      });
     }
 
     const name = el('hf-name', front);
@@ -1529,7 +1561,7 @@ class HoloCard {
       desc.style.minHeight = (descEnd - printedTop)+'%';
       this._fillDesc(desc, f);
     }
-    this._faces.push({ back, front, veil, desc, name, aff, g, descEnd, printedTop, bars:f.bars });
+    this._faces.push({ back, front, veil, desc, name, aff, g, descEnd, printedTop, bars:f.bars, quotes });
   }
   _fillDesc(desc, f){
     const el = (cls, parent, tag)=>{ const d=document.createElement(tag||'div'); d.className=cls; parent.appendChild(d); return d; };
@@ -1621,6 +1653,7 @@ class HoloCard {
         // the name stays clear of the element emblem on its right
         for(let i=0; i<30 && span.offsetWidth > box.clientWidth*(box===face.name?0.76:0.94); i++){ size *= 0.96; box.style.fontSize = size+'cqh'; }
       });
+      if(face.quotes) this._fitQuotes(face);
       const v = (k, n)=>face.veil.style.setProperty(k, n.toFixed(2)+'%');
       v('--vt', top); v('--vd', descEnd);
       // solid bars cover their own text; the see-through ones need it blurred too.
@@ -1629,6 +1662,33 @@ class HoloCard {
         v('--nw', 89); v('--nh', g.nameH); v('--ny', g.nameTop / (100-g.nameH) * 100);
         v('--aw', 70); v('--ah', g.affH); v('--ay', g.affTop / (100-g.affH) * 100);
       }
+    });
+  }
+  // the translation goes where the printed quote is, as large as fits; the blurred patch is the
+  // printed box plus whatever the translation needs (both a little larger than the text)
+  _fitQuotes(face){
+    const W = face.front.clientWidth, H = face.front.clientHeight;
+    if(!W || !H) return;
+    const pad = H * .018;
+    face.quotes.forEach(q=>{
+      const [x0, y0, x1, y1] = q.box;
+      const bx = x0/100*W, by = y0/100*H, bw = Math.max((x1-x0)/100*W, W*.16), bh = (y1-y0)/100*H;
+      const t = q.qt;
+      t.style.left = bx+'px'; t.style.width = bw+'px'; t.style.top = by+'px'; t.style.height = 'auto';
+      let size = 2.25;
+      t.style.fontSize = size+'cqh';
+      for(let i=0; i<40 && size > 1.2 && (t.offsetHeight > bh*1.12 || t.firstChild.offsetWidth > bw+1); i++){
+        size -= .05; t.style.fontSize = size+'cqh';
+      }
+      const th = t.offsetHeight;
+      let top = by + bh/2 - th/2, left = bx;
+      top = Math.max(2, Math.min(H-th-2, top)); left = Math.max(2, Math.min(W-bw-2, left));
+      t.style.top = top+'px'; t.style.left = left+'px';
+      // cover the printed box and the new text
+      const ux0 = Math.max(0, Math.min(bx, left)-pad), uy0 = Math.max(0, Math.min(by, top)-pad);
+      const ux1 = Math.min(W, Math.max(bx+bw, left+bw)+pad), uy1 = Math.min(H, Math.max(by+bh, top+th)+pad);
+      Object.assign(q.qv.style, { left:ux0+'px', top:uy0+'px', width:(ux1-ux0)+'px', height:(uy1-uy0)+'px' });
+      Object.assign(q.inner.style, { left:(-ux0)+'px', top:(-uy0)+'px', width:W+'px', height:H+'px' });
     });
   }
   // text is fitted to the box, so fit again when the box or the web font changes

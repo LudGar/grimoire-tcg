@@ -434,7 +434,15 @@
               "quote": "아쉽지만, 여기까지야!",
               "quoteEn": "Sadly, this is as far as it goes!",
               "quoteDe": "Leider ist hier Schluss!",
-              "quoteJp": "残念だけど、ここまでよ!"
+              "quoteJp": "残念だけど、ここまでよ!",
+              "quoteBox": [
+                [
+                  2.1,
+                  16.2,
+                  19.0,
+                  28.0
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlg0prz",
@@ -588,7 +596,15 @@
               "quote": "당신의 눈동자에 건배~!",
               "quoteEn": "Cheers to your eyes~!",
               "quoteDe": "Prost auf deine Augen~!",
-              "quoteJp": "あなたの瞳に乾杯~!"
+              "quoteJp": "あなたの瞳に乾杯~!",
+              "quoteBox": [
+                [
+                  12.2,
+                  8.5,
+                  39.7,
+                  16.2
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgco1u",
@@ -817,7 +833,15 @@
               "quote": "화무십일홍. 만개(滿開)!",
               "quoteEn": "No flower blooms for ten days. Full bloom!",
               "quoteDe": "Keine Blume blüht zehn Tage lang. In voller Blüte!",
-              "quoteJp": "花の命は短いもの。満開!"
+              "quoteJp": "花の命は短いもの。満開!",
+              "quoteBox": [
+                [
+                  8.0,
+                  14.1,
+                  31.0,
+                  21.3
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgds70",
@@ -921,7 +945,15 @@
               "quote": "자기야~ 시작해도 돼?",
               "quoteEn": "Darling~ may I start?",
               "quoteDe": "Schatz~ darf ich anfangen?",
-              "quoteJp": "ダーリン~ 始めてもいい?"
+              "quoteJp": "ダーリン~ 始めてもいい?",
+              "quoteBox": [
+                [
+                  69.5,
+                  16.8,
+                  92.7,
+                  23.7
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlggzmi",
@@ -1000,7 +1032,15 @@
               "quote": "넌 좋은 녀석이야. 계속 그렇게 살아.",
               "quoteEn": "You're a good one. Keep living like that.",
               "quoteDe": "Du bist ein guter Kerl. Leb einfach weiter so.",
-              "quoteJp": "あんたはいい奴だよ。そのまま生きな。"
+              "quoteJp": "あんたはいい奴だよ。そのまま生きな。",
+              "quoteBox": [
+                [
+                  7.8,
+                  10.6,
+                  36.8,
+                  18.0
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlg9k9x",
@@ -1254,7 +1294,15 @@
               "quote": "좋은 사람과 한잔 나누는 것만큼 행복한 일은 없지. ...딸꾹.",
               "quoteEn": "There is no happiness like sharing a drink with someone good. …*hic*.",
               "quoteDe": "Nichts macht so glücklich, wie mit einem guten Menschen ein Glas zu teilen. … *hicks*.",
-              "quoteJp": "いい人と一杯酌み交わす幸せに勝るものはないさ。…ひっく。"
+              "quoteJp": "いい人と一杯酌み交わす幸せに勝るものはないさ。…ひっく。",
+              "quoteBox": [
+                [
+                  3.3,
+                  12.9,
+                  41.4,
+                  30.9
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgfeve",
@@ -1433,7 +1481,15 @@
               "quote": "교관⋯ 내 차례인 거 같아⋯.",
               "quoteEn": "Instructor… I think it's my turn…",
               "quoteDe": "Ausbilder … ich glaube, ich bin dran …",
-              "quoteJp": "教官… 私の番みたい…"
+              "quoteJp": "教官… 私の番みたい…",
+              "quoteBox": [
+                [
+                  5.0,
+                  15.3,
+                  33.1,
+                  23.1
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgkqb1",
@@ -1612,7 +1668,15 @@
               "quote": "오빠만 믿고 갈게.",
               "quoteEn": "I'm counting on you, big brother.",
               "quoteDe": "Ich verlasse mich ganz auf dich, großer Bruder.",
-              "quoteJp": "お兄さんだけを信じてついていくね。"
+              "quoteJp": "お兄さんだけを信じてついていくね。",
+              "quoteBox": [
+                [
+                  6.7,
+                  21.5,
+                  31.1,
+                  25.0
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlg1sqs",
@@ -1741,7 +1805,15 @@
               "quote": "그 걸음걸이의 옆을 지킬게요.",
               "quoteEn": "I'll stay at your side as you walk.",
               "quoteDe": "Ich bleibe an deiner Seite, wohin du auch gehst.",
-              "quoteJp": "あなたの歩みの傍らを守ります。"
+              "quoteJp": "あなたの歩みの傍らを守ります。",
+              "quoteBox": [
+                [
+                  10.5,
+                  8.3,
+                  33.1,
+                  15.7
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgpcm5",
@@ -1820,7 +1892,15 @@
               "quote": "천지만물을 벤다는 건 이런 것일세.",
               "quoteEn": "This is what it means to cut through all of creation.",
               "quoteDe": "So fühlt es sich an, die ganze Schöpfung zu zerschneiden.",
-              "quoteJp": "天地万物を斬るとは、こういうことよ。"
+              "quoteJp": "天地万物を斬るとは、こういうことよ。",
+              "quoteBox": [
+                [
+                  63.2,
+                  12.3,
+                  97.6,
+                  20.4
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgk0cf",
@@ -2074,7 +2154,15 @@
               "quote": "왕자님, 지금이야.",
               "quoteEn": "My prince, now's the time.",
               "quoteDe": "Mein Prinz, jetzt ist es soweit.",
-              "quoteJp": "王子様、今だよ。"
+              "quoteJp": "王子様、今だよ。",
+              "quoteBox": [
+                [
+                  13.6,
+                  10.6,
+                  35.0,
+                  17.4
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlginsq",
@@ -2253,7 +2341,15 @@
               "quote": "군이 원하시는 바, 제가 이루어드리죠.",
               "quoteEn": "What my lord desires, I shall fulfil.",
               "quoteDe": "Was mein Herr wünscht, werde ich erfüllen.",
-              "quoteJp": "君の望むところ、私が叶えてあげましょう。"
+              "quoteJp": "君の望むところ、私が叶えてあげましょう。",
+              "quoteBox": [
+                [
+                  5.8,
+                  18.2,
+                  35.7,
+                  28.6
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgzc7a",
@@ -2482,7 +2578,15 @@
               "quote": "날 감당할 수 있겠어?",
               "quoteEn": "Think you can handle me?",
               "quoteDe": "Glaubst du, du kommst mit mir klar?",
-              "quoteJp": "私を受け止められる?"
+              "quoteJp": "私を受け止められる?",
+              "quoteBox": [
+                [
+                  9.8,
+                  9.1,
+                  31.4,
+                  17.5
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlg4kmr",
@@ -2561,7 +2665,15 @@
               "quote": "어때? 이 수영복, 마음에 들어?",
               "quoteEn": "How do you like this swimsuit?",
               "quoteDe": "Na, wie gefällt dir dieser Badeanzug?",
-              "quoteJp": "どう? この水着、気に入った?"
+              "quoteJp": "どう? この水着、気に入った?",
+              "quoteBox": [
+                [
+                  12.6,
+                  10.5,
+                  37.2,
+                  23.1
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgfvgi",
@@ -2640,7 +2752,15 @@
               "quote": "가장 아름다운 시간이야.",
               "quoteEn": "This is the most beautiful time.",
               "quoteDe": "Das ist die schönste Zeit.",
-              "quoteJp": "一番美しい時間よ。"
+              "quoteJp": "一番美しい時間よ。",
+              "quoteBox": [
+                [
+                  69.5,
+                  9.9,
+                  97.2,
+                  18.6
+                ]
+              ]
             },
             {
               "id": "c-mtao4tlgp8za",
@@ -2974,7 +3094,15 @@
               "quote": "나 오늘 어때? 좀⋯ 섹시한가~?",
               "quoteEn": "How do I look today? A little… sexy~?",
               "quoteDe": "Wie sehe ich heute aus? Ein bisschen … sexy~?",
-              "quoteJp": "今日の私どう? ちょっと… セクシーかな~?"
+              "quoteJp": "今日の私どう? ちょっと… セクシーかな~?",
+              "quoteBox": [
+                [
+                  7.7,
+                  12.0,
+                  32.7,
+                  19.5
+                ]
+              ]
             },
             {
               "id": "c-mtao8012x4rl",
@@ -3078,7 +3206,15 @@
               "quote": "내 사랑이야. 받아줄래?",
               "quoteEn": "This is my love. Will you take it?",
               "quoteDe": "Das ist meine Liebe. Nimmst du sie an?",
-              "quoteJp": "私の愛よ。受け取ってくれる?"
+              "quoteJp": "私の愛よ。受け取ってくれる?",
+              "quoteBox": [
+                [
+                  8.7,
+                  18.8,
+                  29.7,
+                  25.9
+                ]
+              ]
             },
             {
               "id": "c-mtao8012f4ug",
@@ -3257,7 +3393,15 @@
               "quote": "오늘은 루피가 쏜다! 럭셔리 래빗 샷!",
               "quoteEn": "Today Lupi's treating! Luxury Rabbit Shot!",
               "quoteDe": "Heute spendiert Lupi! Luxury Rabbit Shot!",
-              "quoteJp": "今日はルピのおごり! ラグジュアリーラビットショット!"
+              "quoteJp": "今日はルピのおごり! ラグジュアリーラビットショット!",
+              "quoteBox": [
+                [
+                  24.5,
+                  12.0,
+                  47.4,
+                  22.1
+                ]
+              ]
             },
             {
               "id": "c-mtao8012wkav",
@@ -3336,7 +3480,15 @@
               "quote": "눈 깜짝할 새 뺏길걸~?",
               "quoteEn": "Blink and it's gone~!",
               "quoteDe": "Wenn du blinzelst, ist es schon weg~!",
-              "quoteJp": "瞬きしてる間に奪っちゃうよ~?"
+              "quoteJp": "瞬きしてる間に奪っちゃうよ~?",
+              "quoteBox": [
+                [
+                  3.1,
+                  40.7,
+                  28.0,
+                  48.9
+                ]
+              ]
             },
             {
               "id": "c-mtao8012y9bb",
@@ -3540,7 +3692,15 @@
               "quote": "진짜, 진짜 좋아해요⋯!",
               "quoteEn": "I really, really like it…!",
               "quoteDe": "Ich mag es wirklich, wirklich gern …!",
-              "quoteJp": "本当に、本当に好きです…!"
+              "quoteJp": "本当に、本当に好きです…!",
+              "quoteBox": [
+                [
+                  66.6,
+                  18.0,
+                  96.9,
+                  25.2
+                ]
+              ]
             },
             {
               "id": "c-mtao80128mwu",
@@ -3594,7 +3754,15 @@
               "quote": "이야기를 다시 쓸 준비는 끝났다.",
               "quoteEn": "I'm ready to write the story anew.",
               "quoteDe": "Ich bin bereit, die Geschichte neu zu schreiben.",
-              "quoteJp": "物語をもう一度綴る準備はできた。"
+              "quoteJp": "物語をもう一度綴る準備はできた。",
+              "quoteBox": [
+                [
+                  63.5,
+                  12.8,
+                  93.2,
+                  20.2
+                ]
+              ]
             },
             {
               "id": "c-mtao80121jx2",
@@ -3773,7 +3941,15 @@
               "quote": "이지스 캐논! 전심전력! 포격 개시!",
               "quoteEn": "Aegis Cannon! All-out power! Commence bombardment!",
               "quoteDe": "Aegis-Kanone! Volle Kraft! Beschuss beginnt!",
-              "quoteJp": "イージスキャノン! 全力全開! 砲撃開始!"
+              "quoteJp": "イージスキャノン! 全力全開! 砲撃開始!",
+              "quoteBox": [
+                [
+                  64.7,
+                  10.0,
+                  88.5,
+                  26.1
+                ]
+              ]
             },
             {
               "id": "c-mtao8012fthv",
@@ -4077,7 +4253,15 @@
               "quote": "둘만의 파티는 지금부터 시작인 거군요?",
               "quoteEn": "So our private party starts now?",
               "quoteDe": "Dann beginnt unsere Party zu zweit jetzt?",
-              "quoteJp": "二人だけのパーティーは、ここから始まるのですね?"
+              "quoteJp": "二人だけのパーティーは、ここから始まるのですね?",
+              "quoteBox": [
+                [
+                  64.5,
+                  12.7,
+                  92.9,
+                  24.5
+                ]
+              ]
             },
             {
               "id": "c-mtao80129czt",
@@ -4156,7 +4340,15 @@
               "quote": "이 시간이 영원하기를.",
               "quoteEn": "May this moment last forever.",
               "quoteDe": "Möge dieser Augenblick ewig währen.",
-              "quoteJp": "この時間が永遠に続きますように。"
+              "quoteJp": "この時間が永遠に続きますように。",
+              "quoteBox": [
+                [
+                  60.1,
+                  11.8,
+                  93.2,
+                  16.5
+                ]
+              ]
             },
             {
               "id": "c-mtao80126dul",
@@ -4210,7 +4402,15 @@
               "quote": "길을 잃었을 땐 이 등불을 기억하거라.",
               "quoteEn": "If you ever lose your way, remember this lantern.",
               "quoteDe": "Wenn du dich verirrst, erinnere dich an diese Laterne.",
-              "quoteJp": "道に迷った時は、この灯りを思い出しなさい。"
+              "quoteJp": "道に迷った時は、この灯りを思い出しなさい。",
+              "quoteBox": [
+                [
+                  15.5,
+                  5.7,
+                  42.6,
+                  17.8
+                ]
+              ]
             },
             {
               "id": "c-mtao80125iwi",
@@ -4339,7 +4539,15 @@
               "quote": "바닷물은 차가운데 내 볼은 왜 이렇게 뜨거운 건지⋯.",
               "quoteEn": "The sea is cold, so why are my cheeks so hot…?",
               "quoteDe": "Das Meerwasser ist kalt, warum sind meine Wangen dann so heiß …?",
-              "quoteJp": "海水は冷たいのに、どうして私の頬はこんなに熱いの…?"
+              "quoteJp": "海水は冷たいのに、どうして私の頬はこんなに熱いの…?",
+              "quoteBox": [
+                [
+                  3.8,
+                  15.1,
+                  35.2,
+                  26.2
+                ]
+              ]
             },
             {
               "id": "c-mtao8012owsv",
@@ -4593,7 +4801,15 @@
               "quote": "무릎 꿇으세요.",
               "quoteEn": "Kneel.",
               "quoteDe": "Auf die Knie.",
-              "quoteJp": "跪きなさい。"
+              "quoteJp": "跪きなさい。",
+              "quoteBox": [
+                [
+                  11.5,
+                  9.0,
+                  33.6,
+                  15.5
+                ]
+              ]
             },
             {
               "id": "c-mtao8012kiuv",
@@ -4672,7 +4888,15 @@
               "quote": "오늘은 좀 달리고 싶은 날이네.",
               "quoteEn": "Feels like a day for a good run.",
               "quoteDe": "Heute ist so ein Tag, an dem ich richtig Lust zu rennen habe.",
-              "quoteJp": "今日はちょっと走りたい気分ね。"
+              "quoteJp": "今日はちょっと走りたい気分ね。",
+              "quoteBox": [
+                [
+                  67.2,
+                  15.7,
+                  98.9,
+                  23.1
+                ]
+              ]
             },
             {
               "id": "c-mtao8012kb5y",
@@ -4776,7 +5000,15 @@
               "quote": "히히, BOOM한 기분이네!",
               "quoteEn": "Hehe, I'm in a BOOM kind of mood!",
               "quoteDe": "Hihi, ich bin in BOOM-Stimmung!",
-              "quoteJp": "ふふっ、BOOMな気分だね!"
+              "quoteJp": "ふふっ、BOOMな気分だね!",
+              "quoteBox": [
+                [
+                  17.4,
+                  11.4,
+                  37.8,
+                  23.1
+                ]
+              ]
             },
             {
               "id": "c-mtao8012q4w6",
@@ -4980,7 +5212,15 @@
               "quote": "당신의 바람에 따라 움직이죠.",
               "quoteEn": "I move as you wish.",
               "quoteDe": "Ich bewege mich, wie du es willst.",
-              "quoteJp": "あなたの望むままに動きます。"
+              "quoteJp": "あなたの望むままに動きます。",
+              "quoteBox": [
+                [
+                  14.8,
+                  8.4,
+                  48.0,
+                  16.6
+                ]
+              ]
             },
             {
               "id": "c-mtao8012qasy",
@@ -5109,7 +5349,15 @@
               "quote": "흐엑! 보신 분 계신가요?",
               "quoteEn": "Hyaa! Did anyone see that?",
               "quoteDe": "Hyaa! Hat mich jemand gesehen?",
-              "quoteJp": "ひえっ! 見た人いませんか?"
+              "quoteJp": "ひえっ! 見た人いませんか?",
+              "quoteBox": [
+                [
+                  10.3,
+                  18.1,
+                  42.9,
+                  25.1
+                ]
+              ]
             },
             {
               "id": "c-mtao8012jp14",
@@ -5440,7 +5688,15 @@
               "quote": "앞으로 함께, 뭘 하든 뭐든 기대됩니다.",
               "quoteEn": "From now on, together… I look forward to whatever we do.",
               "quoteDe": "Von nun an gemeinsam … ich freue mich auf alles, was wir tun.",
-              "quoteJp": "これからも一緒に、何をするのか楽しみです。"
+              "quoteJp": "これからも一緒に、何をするのか楽しみです。",
+              "quoteBox": [
+                [
+                  64.7,
+                  7.7,
+                  93.8,
+                  23.6
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokc3o4",
@@ -5594,7 +5850,15 @@
               "quote": "꽃 필 때가 왔군.",
               "quoteEn": "The time for blossoms has come.",
               "quoteDe": "Die Zeit der Blüte ist gekommen.",
-              "quoteJp": "花咲く時が来たな。"
+              "quoteJp": "花咲く時が来たな。",
+              "quoteBox": [
+                [
+                  18.5,
+                  13.9,
+                  37.5,
+                  21.4
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokf0a8",
@@ -5698,7 +5962,15 @@
               "quote": "잔뜩 핥아줄게.",
               "quoteEn": "I'll lick you all over.",
               "quoteDe": "Ich lecke dich ordentlich ab.",
-              "quoteJp": "たっぷり舐めてあげる。"
+              "quoteJp": "たっぷり舐めてあげる。",
+              "quoteBox": [
+                [
+                  21.6,
+                  14.2,
+                  36.7,
+                  20.7
+                ]
+              ]
             },
             {
               "id": "c-mtao8koklkly",
@@ -5777,7 +6049,15 @@
               "quote": "기대에 보답하겠습니다. 예, 반드시.",
               "quoteEn": "I'll live up to your expectations. Yes, without fail.",
               "quoteDe": "Ich werde Ihre Erwartungen erfüllen. Ja, ganz bestimmt.",
-              "quoteJp": "ご期待に応えます。はい、必ず。"
+              "quoteJp": "ご期待に応えます。はい、必ず。",
+              "quoteBox": [
+                [
+                  68.6,
+                  12.8,
+                  96.7,
+                  24.7
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokv0j7",
@@ -5981,7 +6261,15 @@
               "quote": "어른이 될 때까지, 기다려줘.",
               "quoteEn": "Wait for me until I grow up.",
               "quoteDe": "Warte auf mich, bis ich erwachsen bin.",
-              "quoteJp": "大人になるまで、待っててね。"
+              "quoteJp": "大人になるまで、待っててね。",
+              "quoteBox": [
+                [
+                  61.4,
+                  8.1,
+                  84.2,
+                  20.3
+                ]
+              ]
             },
             {
               "id": "c-mtao8koks78a",
@@ -6060,7 +6348,15 @@
               "quote": "자연은⋯ 아름다운 것입니다.",
               "quoteEn": "Nature is… beautiful.",
               "quoteDe": "Die Natur ist … wunderschön.",
-              "quoteJp": "自然は… 美しいものです。"
+              "quoteJp": "自然は… 美しいものです。",
+              "quoteBox": [
+                [
+                  73.3,
+                  19.7,
+                  92.6,
+                  31.0
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokd4oc",
@@ -6264,7 +6560,15 @@
               "quote": "본격적으로 해볼까?",
               "quoteEn": "Shall we get serious?",
               "quoteDe": "Wollen wir es richtig angehen?",
-              "quoteJp": "本格的にやってみる?"
+              "quoteJp": "本格的にやってみる?",
+              "quoteBox": [
+                [
+                  69.5,
+                  13.4,
+                  89.1,
+                  22.2
+                ]
+              ]
             },
             {
               "id": "c-mtao8kok8yds",
@@ -6318,7 +6622,15 @@
               "quote": "선생님만 믿을게, 많이 알려줘.",
               "quoteEn": "I'm counting on you, Sensei. Teach me a lot.",
               "quoteDe": "Ich verlasse mich auf dich, Sensei. Bring mir viel bei.",
-              "quoteJp": "先生だけを信じてるよ、いっぱい教えてね。"
+              "quoteJp": "先生だけを信じてるよ、いっぱい教えてね。",
+              "quoteBox": [
+                [
+                  6.8,
+                  17.3,
+                  38.3,
+                  24.2
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokp2as",
@@ -6522,7 +6834,15 @@
               "quote": "물거품, 준비됐어.",
               "quoteEn": "Sea foam, ready.",
               "quoteDe": "Meeresschaum, bereit.",
-              "quoteJp": "泡沫、準備できたよ。"
+              "quoteJp": "泡沫、準備できたよ。",
+              "quoteBox": [
+                [
+                  3.0,
+                  16.8,
+                  16.1,
+                  29.0
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokeprh",
@@ -6651,7 +6971,15 @@
               "quote": "왕자님, 준비됐어.",
               "quoteEn": "My prince, I'm ready.",
               "quoteDe": "Mein Prinz, ich bin bereit.",
-              "quoteJp": "王子様、準備できたよ。"
+              "quoteJp": "王子様、準備できたよ。",
+              "quoteBox": [
+                [
+                  63.2,
+                  15.6,
+                  82.4,
+                  23.8
+                ]
+              ]
             },
             {
               "id": "c-mtao8koknuu2",
@@ -6730,7 +7058,15 @@
               "quote": "조용히, 깊게 속박시켜 줘.",
               "quoteEn": "Quietly, bind me deeply.",
               "quoteDe": "Fessle mich leise, ganz tief.",
-              "quoteJp": "静かに、深く縛って。"
+              "quoteJp": "静かに、深く縛って。",
+              "quoteBox": [
+                [
+                  13.6,
+                  12.3,
+                  38.6,
+                  20.7
+                ]
+              ]
             },
             {
               "id": "c-mtao8kok51zv",
@@ -6834,7 +7170,15 @@
               "quote": "빛을 향해, 힘껏 헤엄치는 거야⋯!",
               "quoteEn": "Toward the light, swim with all your strength…!",
               "quoteDe": "Dem Licht entgegen, schwimm mit aller Kraft …!",
-              "quoteJp": "光に向かって、力いっぱい泳ぐのよ…!"
+              "quoteJp": "光に向かって、力いっぱい泳ぐのよ…!",
+              "quoteBox": [
+                [
+                  11.6,
+                  8.1,
+                  34.8,
+                  19.8
+                ]
+              ]
             },
             {
               "id": "c-mtao8kok1n57",
@@ -7063,7 +7407,15 @@
               "quote": "하하하! 내 로망을 보여주겠수다!",
               "quoteEn": "Hahaha! I'll show you my romance!",
               "quoteDe": "Hahaha! Ich zeige dir meine Romantik!",
-              "quoteJp": "はっはっは! 俺のロマンを見せてやるぜ!"
+              "quoteJp": "はっはっは! 俺のロマンを見せてやるぜ!",
+              "quoteBox": [
+                [
+                  1.1,
+                  11.9,
+                  21.8,
+                  29.0
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokr7my",
@@ -7217,7 +7569,15 @@
               "quote": "어떡하죠? 너무 좋으니까 땀이 엄청나요!",
               "quoteEn": "What do I do? It feels so good I'm sweating buckets!",
               "quoteDe": "Was mache ich nur? Es ist so schön, dass ich total ins Schwitzen komme!",
-              "quoteJp": "どうしよう? 気持ちよすぎて汗びっしょり!"
+              "quoteJp": "どうしよう? 気持ちよすぎて汗びっしょり!",
+              "quoteBox": [
+                [
+                  64.0,
+                  12.0,
+                  90.5,
+                  23.8
+                ]
+              ]
             },
             {
               "id": "c-mtao8koklp7m",
@@ -7321,7 +7681,15 @@
               "quote": "교관, 함께⋯ 해줄 거야?",
               "quoteEn": "Instructor, will you… do it with me?",
               "quoteDe": "Ausbilder, machst du … mit mir zusammen?",
-              "quoteJp": "教官、一緒に… してくれる?"
+              "quoteJp": "教官、一緒に… してくれる?",
+              "quoteBox": [
+                [
+                  18.4,
+                  6.1,
+                  41.7,
+                  16.0
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokcv86",
@@ -7375,7 +7743,15 @@
               "quote": "로망이 차오르고 있수다!",
               "quoteEn": "My romance is overflowing!",
               "quoteDe": "Meine Romantik läuft über!",
-              "quoteJp": "ロマンが溢れてくるぜ!"
+              "quoteJp": "ロマンが溢れてくるぜ!",
+              "quoteBox": [
+                [
+                  66.5,
+                  12.6,
+                  91.9,
+                  19.9
+                ]
+              ]
             },
             {
               "id": "c-mtao8koklrql",
@@ -7604,7 +7980,15 @@
               "quote": "외형으로 판단하지 마, 남자. 진짜 질색이야 그거.",
               "quoteEn": "Don't judge by appearances, mister. That's what I really hate.",
               "quoteDe": "Urteile nicht nach dem Aussehen, Mann. Genau das kann ich wirklich nicht ausstehen.",
-              "quoteJp": "見た目で判断しないで、男。それが本当に嫌いなの。"
+              "quoteJp": "見た目で判断しないで、男。それが本当に嫌いなの。",
+              "quoteBox": [
+                [
+                  64.0,
+                  16.2,
+                  98.6,
+                  28.0
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokjhrq",
@@ -7808,7 +8192,15 @@
               "quote": "훈련을 시작해 볼까?",
               "quoteEn": "Shall we start the training?",
               "quoteDe": "Sollen wir mit dem Training anfangen?",
-              "quoteJp": "訓練を始めようか?"
+              "quoteJp": "訓練を始めようか?",
+              "quoteBox": [
+                [
+                  72.6,
+                  9.2,
+                  95.9,
+                  19.5
+                ]
+              ]
             },
             {
               "id": "c-mtao8kok1u3t",
@@ -7862,7 +8254,15 @@
               "quote": "까하하! 지, 진짜 웃긴다!",
               "quoteEn": "Kahaha! Th-that's seriously funny!",
               "quoteDe": "Kahaha! D-das ist echt witzig!",
-              "quoteJp": "かははっ! ほ、本当におかしい!"
+              "quoteJp": "かははっ! ほ、本当におかしい!",
+              "quoteBox": [
+                [
+                  62.2,
+                  13.4,
+                  89.5,
+                  21.5
+                ]
+              ]
             },
             {
               "id": "c-mtao8kokui0y",
@@ -7941,7 +8341,15 @@
               "quote": "오, 뭔데? 나 재밌는 거 좋아해.",
               "quoteEn": "Oh, what is it? I like fun things.",
               "quoteDe": "Oh, was ist es? Ich mag Spaßiges.",
-              "quoteJp": "お、何それ? 面白いことは大好きだよ。"
+              "quoteJp": "お、何それ? 面白いことは大好きだよ。",
+              "quoteBox": [
+                [
+                  64.9,
+                  13.9,
+                  97.5,
+                  22.2
+                ]
+              ]
             },
             {
               "id": "c-mtao8kok4lzx",
@@ -8175,7 +8583,15 @@
               "quote": "벗어날 수 없을 것이다.",
               "quoteEn": "There will be no escape.",
               "quoteDe": "Es wird kein Entkommen geben.",
-              "quoteJp": "逃れることはできないだろう。"
+              "quoteJp": "逃れることはできないだろう。",
+              "quoteBox": [
+                [
+                  49.6,
+                  8.7,
+                  62.7,
+                  20.3
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjum3g",
@@ -8229,7 +8645,15 @@
               "quote": "너냐? 내 식구 건드린 놈이.",
               "quoteEn": "You? The one who messed with my family?",
               "quoteDe": "Du? Du hast dich an meiner Familie vergriffen?",
-              "quoteJp": "お前か? 私の家族に手を出したのは。"
+              "quoteJp": "お前か? 私の家族に手を出したのは。",
+              "quoteBox": [
+                [
+                  81.4,
+                  20.2,
+                  99.3,
+                  38.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjwz5t",
@@ -8708,7 +9132,15 @@
               "quote": "모두를 지킬 겁니다.",
               "quoteEn": "I will protect everyone.",
               "quoteDe": "Ich werde alle beschützen.",
-              "quoteJp": "みんなを守ります。"
+              "quoteJp": "みんなを守ります。",
+              "quoteBox": [
+                [
+                  64.6,
+                  18.5,
+                  92.6,
+                  22.2
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjspmy",
@@ -8762,7 +9194,15 @@
               "quote": "나를 부른 대가를, 치러야지?",
               "quoteEn": "You'll pay the price for calling me, won't you?",
               "quoteDe": "Du musst den Preis dafür zahlen, mich gerufen zu haben, oder?",
-              "quoteJp": "私を呼んだ代償、払ってもらうわよ?"
+              "quoteJp": "私を呼んだ代償、払ってもらうわよ?",
+              "quoteBox": [
+                [
+                  66.8,
+                  15.2,
+                  96.0,
+                  22.1
+                ]
+              ]
             },
             {
               "id": "c-mtao95vj3xtl",
@@ -8816,7 +9256,15 @@
               "quote": "체벌이 필요해 보이는 군요.",
               "quoteEn": "You look like you need a punishment.",
               "quoteDe": "Sie sehen aus, als bräuchten Sie eine Strafe.",
-              "quoteJp": "体罰が必要なようですね。"
+              "quoteJp": "体罰が必要なようですね。",
+              "quoteBox": [
+                [
+                  12.4,
+                  17.7,
+                  50.5,
+                  21.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjqclo",
@@ -8920,7 +9368,15 @@
               "quote": "같이 달릴 사람을 찾나?",
               "quoteEn": "Looking for someone to run with?",
               "quoteDe": "Suchst du jemanden zum gemeinsamen Laufen?",
-              "quoteJp": "一緒に走る相手を探してるの?"
+              "quoteJp": "一緒に走る相手を探してるの?",
+              "quoteBox": [
+                [
+                  10.6,
+                  20.0,
+                  41.2,
+                  24.7
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjc0k2",
@@ -8999,7 +9455,15 @@
               "quote": "세상에 내가 가지 못하는 길은 없어.",
               "quoteEn": "There is no road in this world I can't walk.",
               "quoteDe": "Es gibt keinen Weg auf der Welt, den ich nicht gehen kann.",
-              "quoteJp": "この世に私が行けない道はないわ。"
+              "quoteJp": "この世に私が行けない道はないわ。",
+              "quoteBox": [
+                [
+                  67.7,
+                  16.1,
+                  94.3,
+                  27.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vj4cqr",
@@ -9053,7 +9517,15 @@
               "quote": "⋯오랜만에 힘 좀 써볼까.",
               "quoteEn": "…Shall I flex some muscle for the first time in a while?",
               "quoteDe": "… Soll ich nach langer Zeit mal wieder etwas Kraft zeigen?",
-              "quoteJp": "…久しぶりに力を出してみようか。"
+              "quoteJp": "…久しぶりに力を出してみようか。",
+              "quoteBox": [
+                [
+                  6.6,
+                  10.1,
+                  31.2,
+                  18.2
+                ]
+              ]
             },
             {
               "id": "c-mtao95vjmsvq",
@@ -9107,7 +9579,15 @@
               "quote": "귀찮게 구는군.",
               "quoteEn": "How annoying.",
               "quoteDe": "Wie lästig.",
-              "quoteJp": "面倒な奴だな。"
+              "quoteJp": "面倒な奴だな。",
+              "quoteBox": [
+                [
+                  17.6,
+                  14.0,
+                  29.1,
+                  18.2
+                ]
+              ]
             },
             {
               "id": "c-mtao95vj58i2",
@@ -9336,7 +9816,15 @@
               "quote": "두려움은 잊은 이에게 영광을!",
               "quoteEn": "Glory to those who've forgotten fear!",
               "quoteDe": "Ruhm denen, die die Furcht vergessen haben!",
-              "quoteJp": "恐れを忘れた者に栄光を!"
+              "quoteJp": "恐れを忘れた者に栄光を!",
+              "quoteBox": [
+                [
+                  0.5,
+                  18.1,
+                  22.8,
+                  29.5
+                ]
+              ]
             },
             {
               "id": "c-mtao95vk1w51",
@@ -9465,7 +9953,15 @@
               "quote": "저의 비밀을 안 이상 돌려보낼 수 없어요.",
               "quoteEn": "Now that you know my secret, I can't let you go back.",
               "quoteDe": "Jetzt, da du mein Geheimnis kennst, kann ich dich nicht zurückkehren lassen.",
-              "quoteJp": "私の秘密を知った以上、帰すわけにはいきません。"
+              "quoteJp": "私の秘密を知った以上、帰すわけにはいきません。",
+              "quoteBox": [
+                [
+                  47.8,
+                  16.8,
+                  76.6,
+                  28.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkdige",
@@ -10169,7 +10665,15 @@
               "quote": "라비가 잘 해줄게⋯ 내일도 또 와!",
               "quoteEn": "Rabi will take good care of you… come again tomorrow!",
               "quoteDe": "Rabi kümmert sich gut um dich … komm morgen wieder!",
-              "quoteJp": "ラビがちゃんとしてあげる… 明日もまた来てね!"
+              "quoteJp": "ラビがちゃんとしてあげる… 明日もまた来てね!",
+              "quoteBox": [
+                [
+                  65.5,
+                  16.3,
+                  97.6,
+                  25.3
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkxg1n",
@@ -10223,7 +10727,15 @@
               "quote": "아픈 거 좋아해?",
               "quoteEn": "Do you like it when it hurts?",
               "quoteDe": "Magst du es, wenn es wehtut?",
-              "quoteJp": "痛いのが好きなの?"
+              "quoteJp": "痛いのが好きなの?",
+              "quoteBox": [
+                [
+                  5.7,
+                  22.9,
+                  22.8,
+                  29.4
+                ]
+              ]
             },
             {
               "id": "c-mtao95vk2om0",
@@ -10277,7 +10789,15 @@
               "quote": "들리나요? 당신을 위한 진혼곡.",
               "quoteEn": "Can you hear it? A requiem for you.",
               "quoteDe": "Hörst du es? Ein Requiem für dich.",
-              "quoteJp": "聞こえますか? あなたのための鎮魂歌。"
+              "quoteJp": "聞こえますか? あなたのための鎮魂歌。",
+              "quoteBox": [
+                [
+                  3.4,
+                  14.8,
+                  34.6,
+                  21.9
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkwa80",
@@ -10331,7 +10851,15 @@
               "quote": "네, 당신의 신부입니다.",
               "quoteEn": "Yes, I am your bride.",
               "quoteDe": "Ja, ich bin deine Braut.",
-              "quoteJp": "はい、あなたの花嫁です。"
+              "quoteJp": "はい、あなたの花嫁です。",
+              "quoteBox": [
+                [
+                  74.3,
+                  9.0,
+                  92.2,
+                  19.4
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkn9en",
@@ -10410,7 +10938,15 @@
               "quote": "제가 두렵나요?",
               "quoteEn": "Are you afraid of me?",
               "quoteDe": "Hast du Angst vor mir?",
-              "quoteJp": "私が怖いですか?"
+              "quoteJp": "私が怖いですか?",
+              "quoteBox": [
+                [
+                  40.5,
+                  8.6,
+                  59.5,
+                  15.8
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkxnr3",
@@ -10489,7 +11025,15 @@
               "quote": "이 향기가, 영원히 기억되길.",
               "quoteEn": "May this fragrance be remembered forever.",
               "quoteDe": "Möge dieser Duft für immer in Erinnerung bleiben.",
-              "quoteJp": "この香りが、永遠に記憶されますように。"
+              "quoteJp": "この香りが、永遠に記憶されますように。",
+              "quoteBox": [
+                [
+                  3.4,
+                  25.6,
+                  34.7,
+                  32.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vko2nm",
@@ -10543,7 +11087,15 @@
               "quote": "비명을 질러도 좋아요",
               "quoteEn": "Go ahead and scream.",
               "quoteDe": "Du darfst ruhig schreien.",
-              "quoteJp": "悲鳴を上げてもいいですよ。"
+              "quoteJp": "悲鳴を上げてもいいですよ。",
+              "quoteBox": [
+                [
+                  69.5,
+                  15.1,
+                  97.6,
+                  23.6
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkh1yx",
@@ -10747,7 +11299,15 @@
               "quote": "이 묵직함⋯ 뭐가 됐든 한 방에 갈라버릴 수 있을 것 같아!",
               "quoteEn": "This heft… whatever it is, I feel like I could split it in one blow!",
               "quoteDe": "Dieses Gewicht … egal, was es ist, ich könnte es mit einem Schlag spalten!",
-              "quoteJp": "この重み… 何だろうと一撃で叩き割れそう!"
+              "quoteJp": "この重み… 何だろうと一撃で叩き割れそう!",
+              "quoteBox": [
+                [
+                  61.4,
+                  23.1,
+                  95.0,
+                  40.2
+                ]
+              ]
             },
             {
               "id": "c-mtao95vkdcx3",
@@ -11006,7 +11566,15 @@
               "quote": "더 즐겁게 해주겠니?",
               "quoteEn": "Will you please me even more?",
               "quoteDe": "Willst du mir noch mehr Freude bereiten?",
-              "quoteJp": "もっと楽しませてくれる?"
+              "quoteJp": "もっと楽しませてくれる?",
+              "quoteBox": [
+                [
+                  71.4,
+                  23.3,
+                  92.1,
+                  31.5
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhoear",
@@ -11110,7 +11678,15 @@
               "quote": "벌써 내가 나설 차례인가?",
               "quoteEn": "Is it my turn to step up already?",
               "quoteDe": "Bin ich schon an der Reihe?",
-              "quoteJp": "もう私の出番かな?"
+              "quoteJp": "もう私の出番かな?",
+              "quoteBox": [
+                [
+                  58.7,
+                  16.6,
+                  89.1,
+                  25.3
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhoifp",
@@ -11214,7 +11790,15 @@
               "quote": "모두 주목. 내가 왔어.",
               "quoteEn": "Attention, everyone. I've arrived.",
               "quoteDe": "Alle mal herhören. Ich bin da.",
-              "quoteJp": "みんな注目。私が来たわ。"
+              "quoteJp": "みんな注目。私が来たわ。",
+              "quoteBox": [
+                [
+                  62.5,
+                  11.8,
+                  84.5,
+                  20.2
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhjszm",
@@ -11568,7 +12152,15 @@
               "quote": "절대 지울 수 없는 기억을 같이 남기는 거야.",
               "quoteEn": "We'll make a memory together that can never be erased.",
               "quoteDe": "Wir schaffen gemeinsam eine Erinnerung, die nie gelöscht werden kann.",
-              "quoteJp": "絶対に消せない思い出を一緒に残すのよ。"
+              "quoteJp": "絶対に消せない思い出を一緒に残すのよ。",
+              "quoteBox": [
+                [
+                  47.5,
+                  11.1,
+                  86.0,
+                  18.7
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhtang",
@@ -11622,7 +12214,15 @@
               "quote": "왜 그렇게 비밀이 많냐고? 음⋯ 그것도 비밀이야.",
               "quoteEn": "Why do I have so many secrets? Hmm… that's a secret too.",
               "quoteDe": "Warum ich so viele Geheimnisse habe? Hm … das ist auch ein Geheimnis.",
-              "quoteJp": "どうして秘密が多いのかって? うーん… それも秘密。"
+              "quoteJp": "どうして秘密が多いのかって? うーん… それも秘密。",
+              "quoteBox": [
+                [
+                  1.5,
+                  18.5,
+                  33.8,
+                  29.7
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhjuzg",
@@ -11726,7 +12326,15 @@
               "quote": "가자, 우리만을 위한 축제로.",
               "quoteEn": "Let's go, to a festival just for the two of us.",
               "quoteDe": "Komm, auf ein Fest nur für uns beide.",
-              "quoteJp": "行こう、私たちだけのお祭りへ。"
+              "quoteJp": "行こう、私たちだけのお祭りへ。",
+              "quoteBox": [
+                [
+                  5.7,
+                  18.8,
+                  29.0,
+                  29.6
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhwtw3",
@@ -11855,7 +12463,21 @@
               "quote": "귀찮게 하지 마~\n그래서... 무슨 일인데?",
               "quoteEn": "Don't bother me~\nSo… what's this about?",
               "quoteDe": "Nerv mich nicht~\nAlso … worum geht es?",
-              "quoteJp": "うるさくしないで~\nそれで… 何の用?"
+              "quoteJp": "うるさくしないで~\nそれで… 何の用?",
+              "quoteBox": [
+                [
+                  75.4,
+                  13.3,
+                  94.1,
+                  20.3
+                ],
+                [
+                  69.3,
+                  19.3,
+                  88.2,
+                  30.9
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnh4n10",
@@ -12059,7 +12681,15 @@
               "quote": "나, 다트 한번 어떠신가요?",
               "quoteEn": "How about a round of darts?",
               "quoteDe": "Wie wäre es mit einer Runde Darts?",
-              "quoteJp": "ねえ、ダーツ一回どうですか?"
+              "quoteJp": "ねえ、ダーツ一回どうですか?",
+              "quoteBox": [
+                [
+                  19.5,
+                  9.1,
+                  44.3,
+                  15.6
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhy0gi",
@@ -12138,7 +12768,15 @@
               "quote": "어, 어쩔 수 없이 입는 거니까..! 이번 한 번뿐이야!",
               "quoteEn": "I-I'm only wearing it because I have to..! Just this once!",
               "quoteDe": "I-ich trage das nur, weil es nicht anders geht ..! Nur dieses eine Mal!",
-              "quoteJp": "し、仕方なく着てるだけだから..! 今回だけだよ!"
+              "quoteJp": "し、仕方なく着てるだけだから..! 今回だけだよ!",
+              "quoteBox": [
+                [
+                  1.7,
+                  25.0,
+                  32.4,
+                  39.3
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhx47w",
@@ -12242,7 +12880,15 @@
               "quote": "토끼와 함께, 준비됐나요?",
               "quoteEn": "Together with the rabbit, are you ready?",
               "quoteDe": "Zusammen mit dem Hasen – bist du bereit?",
-              "quoteJp": "うさぎさんと一緒に、準備はいいですか?"
+              "quoteJp": "うさぎさんと一緒に、準備はいいですか?",
+              "quoteBox": [
+                [
+                  72.7,
+                  16.8,
+                  94.9,
+                  23.8
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhz8gv",
@@ -12496,7 +13142,15 @@
               "quote": "한 조각 먹어볼까?",
               "quoteEn": "Shall I have a slice?",
               "quoteDe": "Soll ich mir ein Stück nehmen?",
-              "quoteJp": "一切れ食べてみようかな?"
+              "quoteJp": "一切れ食べてみようかな?",
+              "quoteBox": [
+                [
+                  45.2,
+                  19.9,
+                  64.2,
+                  28.1
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnheylc",
@@ -12575,7 +13229,15 @@
               "quote": "이번엔 해변에서 인형극을 할 거야. 보러 올래?",
               "quoteEn": "This time I'll put on a puppet show on the beach. Want to watch?",
               "quoteDe": "Diesmal gebe ich am Strand ein Puppenspiel. Willst du zuschauen?",
-              "quoteJp": "今回は浜辺で人形劇をするの。見に来る?"
+              "quoteJp": "今回は浜辺で人形劇をするの。見に来る?",
+              "quoteBox": [
+                [
+                  65.2,
+                  16.8,
+                  96.7,
+                  28.5
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnh6a0m",
@@ -12654,7 +13316,15 @@
               "quote": "비기, 수박 절단.",
               "quoteEn": "Secret technique: Watermelon Splitting.",
               "quoteDe": "Geheimtechnik: Wassermelonenspalten.",
-              "quoteJp": "秘技、スイカ割り。"
+              "quoteJp": "秘技、スイカ割り。",
+              "quoteBox": [
+                [
+                  16.9,
+                  3.0,
+                  35.9,
+                  9.4
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhouh1",
@@ -12833,7 +13503,15 @@
               "quote": "빵야빵야~",
               "quoteEn": "Bang bang~",
               "quoteDe": "Peng peng~",
-              "quoteJp": "バンバン~"
+              "quoteJp": "バンバン~",
+              "quoteBox": [
+                [
+                  50.6,
+                  9.2,
+                  63.1,
+                  14.3
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhyzo1",
@@ -12912,7 +13590,15 @@
               "quote": "괜찮은 술이 있다면 가야지~",
               "quoteEn": "If there's good booze, I'm in~",
               "quoteDe": "Wenn es guten Alkohol gibt, bin ich dabei~",
-              "quoteJp": "いいお酒があるなら行くよ~"
+              "quoteJp": "いいお酒があるなら行くよ~",
+              "quoteBox": [
+                [
+                  17.5,
+                  7.1,
+                  49.2,
+                  14.8
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnh4049",
@@ -12991,7 +13677,15 @@
               "quote": "정의를 위해, 최선을 다하겠어요!",
               "quoteEn": "I'll do my best for justice!",
               "quoteDe": "Ich gebe alles für die Gerechtigkeit!",
-              "quoteJp": "正義のために、全力を尽くします!"
+              "quoteJp": "正義のために、全力を尽くします!",
+              "quoteBox": [
+                [
+                  66.8,
+                  23.9,
+                  98.3,
+                  32.7
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhjtjl",
@@ -13145,7 +13839,15 @@
               "quote": "잡히면, 내 마음대로 할 거다?",
               "quoteEn": "If you get caught, I'll do whatever I want with you!",
               "quoteDe": "Wenn du erwischt wirst, mache ich mit dir, was ich will!",
-              "quoteJp": "捕まったら、私の好きにさせてもらうからね?"
+              "quoteJp": "捕まったら、私の好きにさせてもらうからね?",
+              "quoteBox": [
+                [
+                  3.6,
+                  19.2,
+                  28.0,
+                  29.2
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhw3z8",
@@ -13199,7 +13901,15 @@
               "quote": "도망갈 생각은 말아요.",
               "quoteEn": "Don't even think about running away.",
               "quoteDe": "Denk gar nicht erst ans Weglaufen.",
-              "quoteJp": "逃げようなんて思わないでね。"
+              "quoteJp": "逃げようなんて思わないでね。",
+              "quoteBox": [
+                [
+                  5.7,
+                  21.4,
+                  29.9,
+                  27.8
+                ]
+              ]
             },
             {
               "id": "c-mtao9mnhejw2",
@@ -13608,7 +14318,15 @@
               "quote": "강한 놈은 싫지 않아.",
               "quoteEn": "I don't dislike strong guys.",
               "quoteDe": "Ich habe nichts gegen Starke.",
-              "quoteJp": "強い奴は嫌いじゃないよ。"
+              "quoteJp": "強い奴は嫌いじゃないよ。",
+              "quoteBox": [
+                [
+                  3.3,
+                  10.0,
+                  21.4,
+                  21.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzea8g",
@@ -13637,7 +14355,15 @@
               "quote": "리벤지 매치는 언제든 환영이다!",
               "quoteEn": "A rematch is always welcome!",
               "quoteDe": "Eine Revanche ist jederzeit willkommen!",
-              "quoteJp": "リベンジマッチはいつでも歓迎だ!"
+              "quoteJp": "リベンジマッチはいつでも歓迎だ!",
+              "quoteBox": [
+                [
+                  26.0,
+                  4.2,
+                  51.2,
+                  16.8
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzcvlj",
@@ -13666,7 +14392,15 @@
               "quote": "리벤지 매치는 언제든 환영이다!",
               "quoteEn": "A rematch is always welcome!",
               "quoteDe": "Eine Revanche ist jederzeit willkommen!",
-              "quoteJp": "リベンジマッチはいつでも歓迎だ!"
+              "quoteJp": "リベンジマッチはいつでも歓迎だ!",
+              "quoteBox": [
+                [
+                  25.9,
+                  4.2,
+                  51.1,
+                  16.8
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gz1dfi",
@@ -13820,7 +14554,15 @@
               "quote": "지루해 죽겠네~ 어디 센 놈 없나?",
               "quoteEn": "I'm bored to death~ Isn't there a tough one around?",
               "quoteDe": "Ich sterbe vor Langeweile~ Gibt es hier keinen Starken?",
-              "quoteJp": "退屈で死にそう~ どこかに強い奴いない?"
+              "quoteJp": "退屈で死にそう~ どこかに強い奴いない?",
+              "quoteBox": [
+                [
+                  10.2,
+                  14.2,
+                  39.5,
+                  21.6
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gz54e4",
@@ -13999,7 +14741,15 @@
               "quote": "우, 우유는 나오지 않아요....",
               "quoteEn": "M-milk doesn't come out….",
               "quoteDe": "M-Milch kommt da keine raus ….",
-              "quoteJp": "ミ、ミルクは出ませんよ…."
+              "quoteJp": "ミ、ミルクは出ませんよ….",
+              "quoteBox": [
+                [
+                  63.4,
+                  24.4,
+                  93.7,
+                  31.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzni03",
@@ -14253,7 +15003,15 @@
               "quote": "계란 없는 온천은, 존재할 가치가 없다.",
               "quoteEn": "A hot spring without eggs has no reason to exist.",
               "quoteDe": "Eine heiße Quelle ohne Eier hat keine Daseinsberechtigung.",
-              "quoteJp": "卵のない温泉に、存在する価値はない。"
+              "quoteJp": "卵のない温泉に、存在する価値はない。",
+              "quoteBox": [
+                [
+                  56.0,
+                  14.6,
+                  92.2,
+                  23.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzpuzq",
@@ -14307,7 +15065,15 @@
               "quote": "최후의 수단을, 꺼내야겠네요.",
               "quoteEn": "Looks like it's time to pull out the last resort.",
               "quoteDe": "Dann muss ich wohl das letzte Mittel ziehen.",
-              "quoteJp": "最後の手段を出すしかなさそうですね。"
+              "quoteJp": "最後の手段を出すしかなさそうですね。",
+              "quoteBox": [
+                [
+                  6.2,
+                  14.8,
+                  32.2,
+                  21.9
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzej7x",
@@ -14361,7 +15127,15 @@
               "quote": "얼어붙을 각오는 돼있겠지?",
               "quoteEn": "Are you prepared to freeze?",
               "quoteDe": "Bist du darauf gefasst, zu erfrieren?",
-              "quoteJp": "凍りつく覚悟はできてるよね?"
+              "quoteJp": "凍りつく覚悟はできてるよね?",
+              "quoteBox": [
+                [
+                  10.6,
+                  7.4,
+                  37.2,
+                  15.8
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzyrfc",
@@ -14415,7 +15189,15 @@
               "quote": "눈토끼 옷까지 입은 건... 역시 조금 과했으려나.",
               "quoteEn": "Even wearing the snow-rabbit outfit… it was a bit much, wasn't it.",
               "quoteDe": "Selbst das Schneehasen-Kostüm anzuziehen … war wohl doch etwas zu viel.",
-              "quoteJp": "雪うさぎの服まで着たのは… やっぱりちょっとやりすぎだったかな。"
+              "quoteJp": "雪うさぎの服まで着たのは… やっぱりちょっとやりすぎだったかな。",
+              "quoteBox": [
+                [
+                  9.7,
+                  16.0,
+                  35.8,
+                  30.9
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzwxh2",
@@ -14469,7 +15251,15 @@
               "quote": "후우... 조금 더 놀까요?",
               "quoteEn": "Phew… shall we play a little longer?",
               "quoteDe": "Puh … sollen wir noch ein bisschen spielen?",
-              "quoteJp": "ふぅ… もう少し遊びましょうか?"
+              "quoteJp": "ふぅ… もう少し遊びましょうか?",
+              "quoteBox": [
+                [
+                  7.9,
+                  22.1,
+                  30.6,
+                  28.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzoefx",
@@ -14598,7 +15388,15 @@
               "quote": "후훗... 시원해라.",
               "quoteEn": "Hehe… how refreshing.",
               "quoteDe": "Hihi … wie erfrischend.",
-              "quoteJp": "ふふっ… 涼しいわね。"
+              "quoteJp": "ふふっ… 涼しいわね。",
+              "quoteBox": [
+                [
+                  68.2,
+                  7.5,
+                  87.2,
+                  16.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzkq0u",
@@ -14977,7 +15775,15 @@
               "quote": "오직 당신만의 것.",
               "quoteEn": "Yours and yours alone.",
               "quoteDe": "Nur deins, und von niemand sonst.",
-              "quoteJp": "あなただけのもの。"
+              "quoteJp": "あなただけのもの。",
+              "quoteBox": [
+                [
+                  73.6,
+                  48.6,
+                  91.8,
+                  60.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzel2f",
@@ -15006,7 +15812,15 @@
               "quote": "둘만의 공간으로.",
               "quoteEn": "Into a space for just the two of us.",
               "quoteDe": "In einen Raum nur für uns beide.",
-              "quoteJp": "二人だけの空間へ。"
+              "quoteJp": "二人だけの空間へ。",
+              "quoteBox": [
+                [
+                  67.5,
+                  14.8,
+                  83.8,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzufb5",
@@ -15035,7 +15849,15 @@
               "quote": "둘만의 공간으로.",
               "quoteEn": "Into a space for just the two of us.",
               "quoteDe": "In einen Raum nur für uns beide.",
-              "quoteJp": "二人だけの空間へ。"
+              "quoteJp": "二人だけの空間へ。",
+              "quoteBox": [
+                [
+                  67.7,
+                  13.9,
+                  83.9,
+                  26.1
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzmnyi",
@@ -15414,7 +16236,15 @@
               "quote": "구미호 같다구? 후후, 그런 말 자주 들어~",
               "quoteEn": "Like a nine-tailed fox, you say? Hehe, I hear that a lot~",
               "quoteDe": "Wie ein Neunschwänziger Fuchs, sagst du? Hihi, das höre ich oft~",
-              "quoteJp": "九尾の狐みたいだって? ふふ、よく言われるわ~"
+              "quoteJp": "九尾の狐みたいだって? ふふ、よく言われるわ~",
+              "quoteBox": [
+                [
+                  60.1,
+                  13.8,
+                  93.2,
+                  25.6
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzaidr",
@@ -15468,7 +16298,15 @@
               "quote": "쳇, 달아올라 버렸네.",
               "quoteEn": "Tch, I've gotten all heated up.",
               "quoteDe": "Tsk, jetzt bin ich ganz heiß geworden.",
-              "quoteJp": "ちっ、熱くなっちゃったわね。"
+              "quoteJp": "ちっ、熱くなっちゃったわね。",
+              "quoteBox": [
+                [
+                  64.9,
+                  14.8,
+                  94.5,
+                  23.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzwad6",
@@ -15547,7 +16385,15 @@
               "quote": "신심의 날개가, 부름에 응답합니다.",
               "quoteEn": "The wings of faith answer the call.",
               "quoteDe": "Die Flügel des Glaubens folgen dem Ruf.",
-              "quoteJp": "信心の翼が、呼び声に応えます。"
+              "quoteJp": "信心の翼が、呼び声に応えます。",
+              "quoteBox": [
+                [
+                  13.5,
+                  13.8,
+                  39.4,
+                  21.0
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzhgp4",
@@ -15601,7 +16447,15 @@
               "quote": "노출이란 구원을 통해, 저는 새로이 태어났습니다.",
               "quoteEn": "Through the salvation called exposure, I was born anew.",
               "quoteDe": "Durch die Erlösung namens Entblößung wurde ich neu geboren.",
-              "quoteJp": "露出という救いを通じて、私は生まれ変わりました。"
+              "quoteJp": "露出という救いを通じて、私は生まれ変わりました。",
+              "quoteBox": [
+                [
+                  9.5,
+                  11.6,
+                  35.1,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzzway",
@@ -15655,7 +16509,15 @@
               "quote": "이 가게에서 가장 맛있는 메뉴? 후훗, 글쎄요.",
               "quoteEn": "The tastiest item in this shop? Hehe, who knows.",
               "quoteDe": "Das leckerste Gericht in diesem Laden? Hihi, mal sehen.",
-              "quoteJp": "このお店で一番おいしいメニュー? ふふっ、さあどうでしょう。"
+              "quoteJp": "このお店で一番おいしいメニュー? ふふっ、さあどうでしょう。",
+              "quoteBox": [
+                [
+                  11.0,
+                  16.1,
+                  43.5,
+                  26.9
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gz0hbt",
@@ -15709,7 +16571,15 @@
               "quote": "오래도록 이 날만을 기다려왔어요.",
               "quoteEn": "I've waited for this day for so long.",
               "quoteDe": "Auf diesen Tag habe ich so lange gewartet.",
-              "quoteJp": "ずっとこの日を待ち望んでいました。"
+              "quoteJp": "ずっとこの日を待ち望んでいました。",
+              "quoteBox": [
+                [
+                  10.7,
+                  18.2,
+                  28.1,
+                  28.7
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzipxn",
@@ -15763,7 +16633,15 @@
               "quote": "해... 행운의 토끼 로엔, 지금 나가요!",
               "quoteEn": "R-Lucky Rabbit Loen, heading out now!",
               "quoteDe": "L-Glückshase Loen, rückt jetzt aus!",
-              "quoteJp": "ラ、ラッキーラビットのロエン、今出ます!"
+              "quoteJp": "ラ、ラッキーラビットのロエン、今出ます!",
+              "quoteBox": [
+                [
+                  2.6,
+                  11.0,
+                  41.4,
+                  18.4
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzxf3r",
@@ -16242,7 +17120,15 @@
               "quote": "소, 손님에게는 특별히 서비스를 드릴게요!",
               "quoteEn": "F-for customers, I'll give special service!",
               "quoteDe": "F-für Gäste gibt es ganz besonderen Service!",
-              "quoteJp": "お、お客様には特別にサービスをいたします!"
+              "quoteJp": "お、お客様には特別にサービスをいたします!",
+              "quoteBox": [
+                [
+                  7.8,
+                  28.8,
+                  41.9,
+                  36.7
+                ]
+              ]
             },
             {
               "id": "c-mtaoa9gzu6mk",
@@ -16376,7 +17262,15 @@
               "quote": "베어주마...! 모두 다!",
               "quoteEn": "I'll cut you down…! All of you!",
               "quoteDe": "Ich werde euch niederstrecken …! Alle!",
-              "quoteJp": "斬ってやる…! 全員だ!"
+              "quoteJp": "斬ってやる…! 全員だ!",
+              "quoteBox": [
+                [
+                  46.3,
+                  24.5,
+                  70.9,
+                  31.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9j3c9",
@@ -16405,7 +17299,15 @@
               "quote": "나의 칼자루는 오직 그분뿐이다.",
               "quoteEn": "My sword's hilt belongs only to that person.",
               "quoteDe": "Der Griff meines Schwertes gehört nur diesem einen Menschen.",
-              "quoteJp": "私の剣の柄は、あの方だけのものだ。"
+              "quoteJp": "私の剣の柄は、あの方だけのものだ。",
+              "quoteBox": [
+                [
+                  67.0,
+                  29.3,
+                  93.2,
+                  41.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9or96",
@@ -16434,7 +17336,15 @@
               "quote": "나의 칼자루는 오직 그분뿐이다.",
               "quoteEn": "My sword's hilt belongs only to that person.",
               "quoteDe": "Der Griff meines Schwertes gehört nur diesem einen Menschen.",
-              "quoteJp": "私の剣の柄は、あの方だけのものだ。"
+              "quoteJp": "私の剣の柄は、あの方だけのものだ。",
+              "quoteBox": [
+                [
+                  66.8,
+                  29.3,
+                  93.1,
+                  41.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9lysx",
@@ -17013,7 +17923,15 @@
               "quote": "진실을 깨닫고 여기까지 온 걸 축하해.",
               "quoteEn": "Congratulations on realizing the truth and making it this far.",
               "quoteDe": "Glückwunsch, dass du die Wahrheit erkannt und es bis hierher geschafft hast.",
-              "quoteJp": "真実に気づいてここまで来たこと、祝福するわ。"
+              "quoteJp": "真実に気づいてここまで来たこと、祝福するわ。",
+              "quoteBox": [
+                [
+                  66.9,
+                  13.5,
+                  91.2,
+                  24.1
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9woki",
@@ -17067,7 +17985,15 @@
               "quote": "자, 죽을 시간이다.",
               "quoteEn": "Come now, it's time to die.",
               "quoteDe": "Nun denn, es ist Zeit zu sterben.",
-              "quoteJp": "さあ、死ぬ時間だ。"
+              "quoteJp": "さあ、死ぬ時間だ。",
+              "quoteBox": [
+                [
+                  62.7,
+                  19.8,
+                  90.9,
+                  24.2
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9ayd3",
@@ -17121,7 +18047,15 @@
               "quote": "모든 것은...! 그분을 위해...!",
               "quoteEn": "Everything is…! For that person…!",
               "quoteDe": "Alles ist …! Für diese Person …!",
-              "quoteJp": "すべては…! あの方のために…!"
+              "quoteJp": "すべては…! あの方のために…!",
+              "quoteBox": [
+                [
+                  64.9,
+                  36.2,
+                  95.9,
+                  44.6
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9ch8e",
@@ -17225,7 +18159,15 @@
               "quote": "기다렸어... 이 순간을...",
               "quoteEn": "I waited… for this moment…",
               "quoteDe": "Ich habe gewartet … auf diesen Moment …",
-              "quoteJp": "待っていた… この瞬間を…"
+              "quoteJp": "待っていた… この瞬間を…",
+              "quoteBox": [
+                [
+                  63.8,
+                  16.0,
+                  82.3,
+                  23.9
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz94kvh",
@@ -17329,7 +18271,15 @@
               "quote": "단숨에 박살 내주지.",
               "quoteEn": "I'll smash you in one go.",
               "quoteDe": "Ich zerschmettere dich auf einen Schlag.",
-              "quoteJp": "一気に叩き潰してやる。"
+              "quoteJp": "一気に叩き潰してやる。",
+              "quoteBox": [
+                [
+                  62.2,
+                  20.9,
+                  92.2,
+                  24.8
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz986uo",
@@ -17408,7 +18358,15 @@
               "quote": "난 알고 있었어... 처음부터.",
               "quoteEn": "I knew… from the very beginning.",
               "quoteDe": "Ich wusste es … von Anfang an.",
-              "quoteJp": "わかってた… 最初から。"
+              "quoteJp": "わかってた… 最初から。",
+              "quoteBox": [
+                [
+                  70.9,
+                  17.1,
+                  97.5,
+                  24.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9usmh",
@@ -17462,7 +18420,15 @@
               "quote": "우린 뒤틀어진 장기판의 말이었음을...",
               "quoteEn": "That we were pieces on a twisted game board…",
               "quoteDe": "Dass wir Figuren auf einem verdrehten Spielbrett waren …",
-              "quoteJp": "私たちが歪んだ将棋盤の駒だったことを…"
+              "quoteJp": "私たちが歪んだ将棋盤の駒だったことを…",
+              "quoteBox": [
+                [
+                  3.6,
+                  22.9,
+                  32.0,
+                  34.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz92rkd",
@@ -17516,7 +18482,15 @@
               "quote": "내게 명령하지 마.",
               "quoteEn": "Don't order me around.",
               "quoteDe": "Befiehl mir nichts.",
-              "quoteJp": "私に命令しないで。"
+              "quoteJp": "私に命令しないで。",
+              "quoteBox": [
+                [
+                  69.7,
+                  36.8,
+                  90.6,
+                  43.6
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9wxk4",
@@ -17820,7 +18794,15 @@
               "quote": "싸울 준비는 언제든지 되어있어.",
               "quoteEn": "I'm always ready to fight.",
               "quoteDe": "Ich bin jederzeit kampfbereit.",
-              "quoteJp": "戦う準備ならいつでもできてる。"
+              "quoteJp": "戦う準備ならいつでもできてる。",
+              "quoteBox": [
+                [
+                  68.9,
+                  33.8,
+                  93.5,
+                  46.4
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9n63s",
@@ -17849,7 +18831,15 @@
               "quote": "싸울 준비는 언제든지 되어있어.",
               "quoteEn": "I'm always ready to fight.",
               "quoteDe": "Ich bin jederzeit kampfbereit.",
-              "quoteJp": "戦う準備ならいつでもできてる。"
+              "quoteJp": "戦う準備ならいつでもできてる。",
+              "quoteBox": [
+                [
+                  69.0,
+                  34.1,
+                  93.6,
+                  46.4
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9tpm4",
@@ -18203,7 +19193,15 @@
               "quote": "이건 분명 제 최고의 걸작이에요!",
               "quoteEn": "This is definitely my best masterpiece!",
               "quoteDe": "Das ist ganz sicher mein bestes Meisterwerk!",
-              "quoteJp": "これは間違いなく私の最高傑作です!"
+              "quoteJp": "これは間違いなく私の最高傑作です!",
+              "quoteBox": [
+                [
+                  62.2,
+                  10.4,
+                  84.8,
+                  22.6
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz923nh",
@@ -18257,7 +19255,15 @@
               "quote": "...끝이 보여.",
               "quoteEn": "…I can see the end.",
               "quoteDe": "… Ich sehe das Ende.",
-              "quoteJp": "…終わりが見える。"
+              "quoteJp": "…終わりが見える。",
+              "quoteBox": [
+                [
+                  75.6,
+                  25.8,
+                  95.6,
+                  28.9
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9zphl",
@@ -18361,7 +19367,15 @@
               "quote": "좋아. 벨 수 있어.",
               "quoteEn": "All right. I can cut it.",
               "quoteDe": "Gut. Ich kann es zerschneiden.",
-              "quoteJp": "よし。斬れる。"
+              "quoteJp": "よし。斬れる。",
+              "quoteBox": [
+                [
+                  67.9,
+                  12.0,
+                  89.5,
+                  20.7
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9o4rs",
@@ -18440,7 +19454,15 @@
               "quote": "난 그러기 위해 태어난 거야.",
               "quoteEn": "I was born to do this.",
               "quoteDe": "Dafür wurde ich geboren.",
-              "quoteJp": "私はそのために生まれたの。"
+              "quoteJp": "私はそのために生まれたの。",
+              "quoteBox": [
+                [
+                  9.7,
+                  16.9,
+                  35.6,
+                  24.1
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9afgx",
@@ -18544,7 +19566,15 @@
               "quote": "이건... 나의 싸움이니까.",
               "quoteEn": "This… is my fight.",
               "quoteDe": "Das … ist mein Kampf.",
-              "quoteJp": "これは… 私の戦いだから。"
+              "quoteJp": "これは… 私の戦いだから。",
+              "quoteBox": [
+                [
+                  67.2,
+                  21.5,
+                  97.6,
+                  30.5
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9arj8",
@@ -18648,7 +19678,15 @@
               "quote": "그래. 어차피 가야 할 길이니까.",
               "quoteEn": "Right. It's a road I have to walk anyway.",
               "quoteDe": "Genau. Es ist ohnehin ein Weg, den ich gehen muss.",
-              "quoteJp": "そうね。どうせ進まなきゃいけない道だから。"
+              "quoteJp": "そうね。どうせ進まなきゃいけない道だから。",
+              "quoteBox": [
+                [
+                  11.4,
+                  15.6,
+                  32.8,
+                  26.7
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz9n1uy",
@@ -18702,7 +19740,15 @@
               "quote": "여기야, 친구. 네 상대는 나야.",
               "quoteEn": "Over here, friend. Your opponent is me.",
               "quoteDe": "Hier drüben, Freund. Dein Gegner bin ich.",
-              "quoteJp": "こっちよ、友よ。あなたの相手は私。"
+              "quoteJp": "こっちよ、友よ。あなたの相手は私。",
+              "quoteBox": [
+                [
+                  69.0,
+                  19.2,
+                  98.3,
+                  28.3
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz95bvi",
@@ -18756,7 +19802,15 @@
               "quote": "당신의 기억이 이어지기를...",
               "quoteEn": "May your memories live on…",
               "quoteDe": "Mögen deine Erinnerungen weiterleben …",
-              "quoteJp": "あなたの記憶が受け継がれますように…"
+              "quoteJp": "あなたの記憶が受け継がれますように…",
+              "quoteBox": [
+                [
+                  67.2,
+                  21.6,
+                  96.9,
+                  30.8
+                ]
+              ]
             },
             {
               "id": "c-mtaoatz945z4",
@@ -19240,7 +20294,15 @@
               "quote": "별보다 눈부시게, 빛보다 빠르게!",
               "quoteEn": "More dazzling than stars, faster than light!",
               "quoteDe": "Strahlender als Sterne, schneller als das Licht!",
-              "quoteJp": "星よりまぶしく、光より速く!"
+              "quoteJp": "星よりまぶしく、光より速く!",
+              "quoteBox": [
+                [
+                  51.6,
+                  7.1,
+                  75.1,
+                  18.9
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0r54cq",
@@ -19269,7 +20331,15 @@
               "quote": "이왕 별이 된 거 가장 반짝 빛나볼게!",
               "quoteEn": "If I'm going to be a star, I'll shine the brightest!",
               "quoteDe": "Wenn ich schon ein Stern werde, dann strahle ich am hellsten!",
-              "quoteJp": "どうせ星になるなら、一番きらきら輝いてみせるわ!"
+              "quoteJp": "どうせ星になるなら、一番きらきら輝いてみせるわ!",
+              "quoteBox": [
+                [
+                  5.7,
+                  36.5,
+                  28.7,
+                  48.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0r8e8x",
@@ -19298,7 +20368,15 @@
               "quote": "이왕 별이 된 거 가장 반짝 빛나볼게!",
               "quoteEn": "If I'm going to be a star, I'll shine the brightest!",
               "quoteDe": "Wenn ich schon ein Stern werde, dann strahle ich am hellsten!",
-              "quoteJp": "どうせ星になるなら、一番きらきら輝いてみせるわ!"
+              "quoteJp": "どうせ星になるなら、一番きらきら輝いてみせるわ!",
+              "quoteBox": [
+                [
+                  3.0,
+                  36.5,
+                  26.5,
+                  48.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0rkoum",
@@ -19477,7 +20555,15 @@
               "quote": "지휘관이 보기에 저는 어떻게 보이십니까?",
               "quoteEn": "How do I look in the Commander's eyes?",
               "quoteDe": "Wie sehe ich in den Augen des Kommandanten aus?",
-              "quoteJp": "指揮官から見て、私はどう見えますか?"
+              "quoteJp": "指揮官から見て、私はどう見えますか?",
+              "quoteBox": [
+                [
+                  4.8,
+                  17.0,
+                  32.3,
+                  28.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0r9uug",
@@ -19581,7 +20667,15 @@
               "quote": "너를 믿는다. 그러니 너도 나를 믿어라.",
               "quoteEn": "I trust you. So trust me too.",
               "quoteDe": "Ich vertraue dir. Also vertrau auch mir.",
-              "quoteJp": "お前を信じる。だからお前も私を信じろ。"
+              "quoteJp": "お前を信じる。だからお前も私を信じろ。",
+              "quoteBox": [
+                [
+                  59.1,
+                  12.9,
+                  89.1,
+                  24.8
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0rl72q",
@@ -19635,7 +20729,15 @@
               "quote": "눈부신 아니스의 미소를 보여드리겠습니다! 히~",
               "quoteEn": "I'll show you Anis's dazzling smile! Hee~",
               "quoteDe": "Ich zeige dir Anis' strahlendes Lächeln! Hihi~",
-              "quoteJp": "まぶしいアニスの笑顔をお見せします! ひー~"
+              "quoteJp": "まぶしいアニスの笑顔をお見せします! ひー~",
+              "quoteBox": [
+                [
+                  7.4,
+                  9.5,
+                  40.3,
+                  20.8
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0r8nzh",
@@ -19839,7 +20941,15 @@
               "quote": "제가 좋아하는 스타일을 너무 잘 알고 계시네요.",
               "quoteEn": "You know exactly the kind of style I like.",
               "quoteDe": "Du kennst genau den Stil, den ich mag.",
-              "quoteJp": "私の好きなスタイルをよくわかってますね。"
+              "quoteJp": "私の好きなスタイルをよくわかってますね。",
+              "quoteBox": [
+                [
+                  24.2,
+                  11.6,
+                  58.6,
+                  21.6
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sqeaf",
@@ -19868,7 +20978,15 @@
               "quote": "이게 왜 이렇게 안 되는... 보, 보지 마세요!",
               "quoteEn": "Why won't this work…? D-don't look!",
               "quoteDe": "Warum klappt das nicht …? S-schau nicht hin!",
-              "quoteJp": "どうしてうまくいかないの…? み、見ないでください!"
+              "quoteJp": "どうしてうまくいかないの…? み、見ないでください!",
+              "quoteBox": [
+                [
+                  70.7,
+                  34.7,
+                  98.6,
+                  51.2
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sfbuk",
@@ -19897,7 +21015,15 @@
               "quote": "이게 왜 이렇게 안 되는... 보, 보지 마세요!",
               "quoteEn": "Why won't this work…? D-don't look!",
               "quoteDe": "Warum klappt das nicht …? S-schau nicht hin!",
-              "quoteJp": "どうしてうまくいかないの…? み、見ないでください!"
+              "quoteJp": "どうしてうまくいかないの…? み、見ないでください!",
+              "quoteBox": [
+                [
+                  70.4,
+                  34.7,
+                  98.1,
+                  51.6
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sr3bl",
@@ -20151,7 +21277,15 @@
               "quote": "그... 펭귄이라고 부르지 말아 주세요.",
               "quoteEn": "Um… please don't call it a penguin.",
               "quoteDe": "Äh … bitte nennen Sie es nicht Pinguin.",
-              "quoteJp": "あの… ペンギンと呼ばないでください。"
+              "quoteJp": "あの… ペンギンと呼ばないでください。",
+              "quoteBox": [
+                [
+                  61.4,
+                  13.3,
+                  95.9,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sjmkc",
@@ -20205,7 +21339,15 @@
               "quote": "혹시... 오늘 따로 만나러 가도 될까?",
               "quoteEn": "Um… may I come meet you separately today?",
               "quoteDe": "Äh … darf ich dich heute separat besuchen kommen?",
-              "quoteJp": "あの… 今日、別に会いに行ってもいいかな?"
+              "quoteJp": "あの… 今日、別に会いに行ってもいいかな?",
+              "quoteBox": [
+                [
+                  11.0,
+                  10.8,
+                  38.5,
+                  21.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0slw7g",
@@ -20259,7 +21401,15 @@
               "quote": "모든 죄는 소인이 짊어진 채, 나아갈 것이오.",
               "quoteEn": "I shall carry all sins myself and move forward.",
               "quoteDe": "Ich werde alle Sünden selbst tragen und weitergehen.",
-              "quoteJp": "あらゆる罪は、私めが背負ったまま、進んでゆきましょう。"
+              "quoteJp": "あらゆる罪は、私めが背負ったまま、進んでゆきましょう。",
+              "quoteBox": [
+                [
+                  5.5,
+                  10.8,
+                  32.9,
+                  22.1
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0ssmm8",
@@ -20438,7 +21588,15 @@
               "quote": "꿈에서 깰 시간이야.",
               "quoteEn": "Time to wake up from the dream.",
               "quoteDe": "Zeit, aus dem Traum aufzuwachen.",
-              "quoteJp": "夢から覚める時間よ。"
+              "quoteJp": "夢から覚める時間よ。",
+              "quoteBox": [
+                [
+                  77.2,
+                  38.4,
+                  95.9,
+                  50.2
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s27m6",
@@ -20467,7 +21625,15 @@
               "quote": "제법, 만족스러운 꿈이었어.",
               "quoteEn": "Not bad, that was a satisfying dream.",
               "quoteDe": "Nicht schlecht, das war ein zufriedenstellender Traum.",
-              "quoteJp": "なかなか、満足のいく夢だったわ。"
+              "quoteJp": "なかなか、満足のいく夢だったわ。",
+              "quoteBox": [
+                [
+                  0,
+                  44.4,
+                  23.2,
+                  56.4
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sibzh",
@@ -20496,7 +21662,15 @@
               "quote": "제법, 만족스러운 꿈이었어.",
               "quoteEn": "Not bad, that was a satisfying dream.",
               "quoteDe": "Nicht schlecht, das war ein zufriedenstellender Traum.",
-              "quoteJp": "なかなか、満足のいく夢だったわ。"
+              "quoteJp": "なかなか、満足のいく夢だったわ。",
+              "quoteBox": [
+                [
+                  3.0,
+                  44.4,
+                  23.1,
+                  56.4
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sw6p1",
@@ -20650,7 +21824,15 @@
               "quote": "왕자님이 옆에 있으니, 더 이상 외롭지 않아.",
               "quoteEn": "With my prince beside me, I'm not lonely anymore.",
               "quoteDe": "Mit meinem Prinzen an meiner Seite bin ich nicht mehr einsam.",
-              "quoteJp": "王子様がそばにいるから、もう寂しくないよ。"
+              "quoteJp": "王子様がそばにいるから、もう寂しくないよ。",
+              "quoteBox": [
+                [
+                  62.8,
+                  15.6,
+                  97.6,
+                  28.5
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s4dri",
@@ -20729,7 +21911,15 @@
               "quote": "모두, 꿈속에 초대할게.",
               "quoteEn": "Everyone, I invite you into my dream.",
               "quoteDe": "Ihr alle, ich lade euch in meinen Traum ein.",
-              "quoteJp": "みんな、夢の中に招待するね。"
+              "quoteJp": "みんな、夢の中に招待するね。",
+              "quoteBox": [
+                [
+                  65.2,
+                  16.1,
+                  93.2,
+                  23.6
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sewa4",
@@ -20833,7 +22023,15 @@
               "quote": "바다에서도 함께 하자, 왕자님.",
               "quoteEn": "Let's be together at sea too, my prince.",
               "quoteDe": "Lass uns auch auf dem Meer zusammen sein, mein Prinz.",
-              "quoteJp": "海でも一緒にいようね、王子様。"
+              "quoteJp": "海でも一緒にいようね、王子様。",
+              "quoteBox": [
+                [
+                  8.0,
+                  16.1,
+                  30.0,
+                  26.9
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0savb0",
@@ -21037,7 +22235,15 @@
               "quote": "토끼 씨~ 행복한 꿈을 꾸고 계신가요?",
               "quoteEn": "Mr. Bunny~ are you having a happy dream?",
               "quoteDe": "Hasi~ träumst du einen glücklichen Traum?",
-              "quoteJp": "うさぎさん~ 幸せな夢を見ていますか?"
+              "quoteJp": "うさぎさん~ 幸せな夢を見ていますか?",
+              "quoteBox": [
+                [
+                  27.4,
+                  5.2,
+                  52.6,
+                  21.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sp8bd",
@@ -21066,7 +22272,15 @@
               "quote": "그리고 토끼 씨랑 평생 행복하게 살았답니다.",
               "quoteEn": "And so she lived happily with Mr. Bunny for the rest of her life.",
               "quoteDe": "Und so lebte sie mit Hasi für den Rest ihres Lebens glücklich.",
-              "quoteJp": "そしてうさぎさんと一生幸せに暮らしましたとさ。"
+              "quoteJp": "そしてうさぎさんと一生幸せに暮らしましたとさ。",
+              "quoteBox": [
+                [
+                  75.4,
+                  16.8,
+                  97.3,
+                  33.8
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0savcc",
@@ -21095,7 +22309,15 @@
               "quote": "그리고 토끼 씨랑 평생 행복하게 살았답니다.",
               "quoteEn": "And so she lived happily with Mr. Bunny for the rest of her life.",
               "quoteDe": "Und so lebte sie mit Hasi für den Rest ihres Lebens glücklich.",
-              "quoteJp": "そしてうさぎさんと一生幸せに暮らしましたとさ。"
+              "quoteJp": "そしてうさぎさんと一生幸せに暮らしましたとさ。",
+              "quoteBox": [
+                [
+                  76.0,
+                  16.2,
+                  97.4,
+                  33.8
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s9e03",
@@ -21324,7 +22546,15 @@
               "quote": "푸른 별을 구하는 것. 그것이 제 사명.",
               "quoteEn": "To save the blue star. That is my mission.",
               "quoteDe": "Den blauen Stern zu retten. Das ist meine Mission.",
-              "quoteJp": "青い星を救うこと。それが私の使命。"
+              "quoteJp": "青い星を救うこと。それが私の使命。",
+              "quoteBox": [
+                [
+                  67.2,
+                  11.8,
+                  95.3,
+                  25.1
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0soxb2",
@@ -21378,7 +22608,15 @@
               "quote": "거기 손님들, 나와 같이 해적이 될 생각 없수?",
               "quoteEn": "Hey there, customers, wanna become pirates with me?",
               "quoteDe": "Hallo ihr Gäste, habt ihr Lust, mit mir Piraten zu werden?",
-              "quoteJp": "そこのお客さん、あたしと一緒に海賊になる気はないかい?"
+              "quoteJp": "そこのお客さん、あたしと一緒に海賊になる気はないかい?",
+              "quoteBox": [
+                [
+                  15.6,
+                  15.3,
+                  42.7,
+                  26.5
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0ssr77",
@@ -21432,7 +22670,15 @@
               "quote": "토끼씨 자리는, 제 바로 옆자리예요!",
               "quoteEn": "The bunny's seat is right next to me!",
               "quoteDe": "Der Platz für Hasi ist direkt neben mir!",
-              "quoteJp": "うさぎさんの席は、私のすぐ隣ですよ!"
+              "quoteJp": "うさぎさんの席は、私のすぐ隣ですよ!",
+              "quoteBox": [
+                [
+                  10.5,
+                  12.5,
+                  37.1,
+                  20.4
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0shted",
@@ -21636,7 +22882,15 @@
               "quote": "너희들 나랑 아는 사이야?",
               "quoteEn": "Do you guys know me from somewhere?",
               "quoteDe": "Kennt ihr mich von irgendwoher?",
-              "quoteJp": "君たち、私と知り合いなの?"
+              "quoteJp": "君たち、私と知り合いなの?",
+              "quoteBox": [
+                [
+                  3.7,
+                  36.1,
+                  19.6,
+                  49.8
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s9av5",
@@ -21665,7 +22919,15 @@
               "quote": "나 버리면 안 돼. 알았지?",
               "quoteEn": "You can't abandon me. Got it?",
               "quoteDe": "Du darfst mich nicht verlassen. Verstanden?",
-              "quoteJp": "私を捨てちゃダメだよ。わかった?"
+              "quoteJp": "私を捨てちゃダメだよ。わかった?",
+              "quoteBox": [
+                [
+                  75.3,
+                  33.8,
+                  96.0,
+                  46.4
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0siii2",
@@ -21694,7 +22956,15 @@
               "quote": "나 버리면 안 돼. 알았지?",
               "quoteEn": "You can't abandon me. Got it?",
               "quoteDe": "Du darfst mich nicht verlassen. Verstanden?",
-              "quoteJp": "私を捨てちゃダメだよ。わかった?"
+              "quoteJp": "私を捨てちゃダメだよ。わかった?",
+              "quoteBox": [
+                [
+                  75.4,
+                  33.8,
+                  95.9,
+                  46.4
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s6rgb",
@@ -21898,7 +23168,15 @@
               "quote": "자꾸 그러면 나 못참는데♥",
               "quoteEn": "If you keep that up, I won't be able to hold back♥",
               "quoteDe": "Wenn du so weitermachst, kann ich mich nicht mehr zurückhalten♥",
-              "quoteJp": "そんなことされたら我慢できなくなっちゃう♥"
+              "quoteJp": "そんなことされたら我慢できなくなっちゃう♥",
+              "quoteBox": [
+                [
+                  9.4,
+                  7.3,
+                  34.9,
+                  14.5
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0sqmmw",
@@ -21952,7 +23230,15 @@
               "quote": "잘, 잘하면 칭찬해 줘야 된다? 알겠지?",
               "quoteEn": "If I do well, you have to praise me, okay? Got it?",
               "quoteDe": "Wenn ich es gut mache, musst du mich loben, ja? Verstanden?",
-              "quoteJp": "う、上手にできたら褒めてくれなきゃダメだよ? わかった?"
+              "quoteJp": "う、上手にできたら褒めてくれなきゃダメだよ? わかった?",
+              "quoteBox": [
+                [
+                  58.2,
+                  13.8,
+                  90.9,
+                  25.6
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0s5238",
@@ -22006,7 +23292,15 @@
               "quote": "너, 똑똑한 바하무트와 비슷한 느낌이 든다.",
               "quoteEn": "You… give off a vibe similar to the clever Bahamut.",
               "quoteDe": "Du … hast eine ähnliche Ausstrahlung wie der kluge Bahamut.",
-              "quoteJp": "あなた、賢いバハムートに似た感じがするわ。"
+              "quoteJp": "あなた、賢いバハムートに似た感じがするわ。",
+              "quoteBox": [
+                [
+                  9.1,
+                  16.8,
+                  45.3,
+                  28.3
+                ]
+              ]
             },
             {
               "id": "c-mua9jk0svv5t",
@@ -22275,7 +23569,15 @@
               "quote": "후우...... 햇볕이 강하구나. 자, 선생. 이쪽으로......",
               "quoteEn": "Phew…… the sun is strong. Come, Sensei. This way……",
               "quoteDe": "Puh …… die Sonne ist stark. Komm, Sensei. Hier entlang ……",
-              "quoteJp": "ふぅ…… 日差しが強いわね。さ、先生。こちらへ……"
+              "quoteJp": "ふぅ…… 日差しが強いわね。さ、先生。こちらへ……",
+              "quoteBox": [
+                [
+                  39.2,
+                  3.3,
+                  62.7,
+                  24.7
+                ]
+              ]
             },
             {
               "id": "c-cb84dcdf3e45",
@@ -22304,7 +23606,15 @@
               "quote": "후우...... 햇볕이 강하구나. 자, 선생. 이쪽으로......",
               "quoteEn": "Phew…… the sun is strong. Come, Sensei. This way……",
               "quoteDe": "Puh …… die Sonne ist stark. Komm, Sensei. Hier entlang ……",
-              "quoteJp": "ふぅ…… 日差しが強いわね。さ、先生。こちらへ……"
+              "quoteJp": "ふぅ…… 日差しが強いわね。さ、先生。こちらへ……",
+              "quoteBox": [
+                [
+                  39.1,
+                  3.3,
+                  62.6,
+                  24.7
+                ]
+              ]
             },
             {
               "id": "c-fc56cb566bca",
@@ -22808,7 +24118,15 @@
               "quote": "후훗, 네. 오늘은 수영복이랍니다?",
               "quoteEn": "Hehe, yes. It's a swimsuit today, you know?",
               "quoteDe": "Hihi, ja. Heute ist es ein Badeanzug, weißt du?",
-              "quoteJp": "ふふっ、はい。今日は水着なんですよ?"
+              "quoteJp": "ふふっ、はい。今日は水着なんですよ?",
+              "quoteBox": [
+                [
+                  66.3,
+                  14.3,
+                  97.2,
+                  26.5
+                ]
+              ]
             },
             {
               "id": "c-d8cec8ff1fd3",
@@ -22962,7 +24280,15 @@
               "quote": "다음은 어떤 업무지?",
               "quoteEn": "What's the next assignment?",
               "quoteDe": "Was ist die nächste Aufgabe?",
-              "quoteJp": "次はどんな任務?"
+              "quoteJp": "次はどんな任務?",
+              "quoteBox": [
+                [
+                  10.5,
+                  14.6,
+                  32.9,
+                  22.1
+                ]
+              ]
             },
             {
               "id": "c-0bd1a4144785",
@@ -23166,7 +24492,15 @@
               "quote": "후훗♥ 만족하셨는지요? 당신?",
               "quoteEn": "Hehe♥ Are you satisfied? Darling?",
               "quoteDe": "Hihi♥ Bist du zufrieden? Liebling?",
-              "quoteJp": "ふふっ♥ ご満足いただけましたか? あなた?"
+              "quoteJp": "ふふっ♥ ご満足いただけましたか? あなた?",
+              "quoteBox": [
+                [
+                  26.4,
+                  9.3,
+                  53.1,
+                  21.0
+                ]
+              ]
             },
             {
               "id": "c-de540c82f4c1",
@@ -23220,7 +24554,15 @@
               "quote": "선생을 위한 서비스, 같은 것이다. 후후",
               "quoteEn": "It's like a service for the teacher. Hehe.",
               "quoteDe": "Sozusagen ein Service für den Lehrer. Hihi.",
-              "quoteJp": "先生のためのサービス、みたいなものだ。ふふ。"
+              "quoteJp": "先生のためのサービス、みたいなものだ。ふふ。",
+              "quoteBox": [
+                [
+                  60.5,
+                  15.9,
+                  96.3,
+                  27.9
+                ]
+              ]
             },
             {
               "id": "c-88162bf64db9",
@@ -23249,7 +24591,15 @@
               "quote": "어떤가, 잘 어울리는가? 후훗, 천천히 보아도 좋다.",
               "quoteEn": "How is it, does it suit me? Hehe, feel free to take your time looking.",
               "quoteDe": "Wie ist es, steht es mir? Hihi, du darfst dir ruhig Zeit zum Anschauen nehmen.",
-              "quoteJp": "どうだ、似合っているか? ふふっ、ゆっくり見てもいいぞ。"
+              "quoteJp": "どうだ、似合っているか? ふふっ、ゆっくり見てもいいぞ。",
+              "quoteBox": [
+                [
+                  62.1,
+                  19.0,
+                  98.4,
+                  34.9
+                ]
+              ]
             },
             {
               "id": "c-4203bfbfc9f1",
@@ -23453,7 +24803,15 @@
               "quote": "가슴이, 두근거려......!",
               "quoteEn": "My heart… is pounding……!",
               "quoteDe": "Mein Herz … pocht ……!",
-              "quoteJp": "胸が、ドキドキする……!"
+              "quoteJp": "胸が、ドキドキする……!",
+              "quoteBox": [
+                [
+                  70.4,
+                  24.3,
+                  96.9,
+                  33.0
+                ]
+              ]
             },
             {
               "id": "c-6edf8a41633a",
@@ -23707,7 +25065,15 @@
               "quote": "역시, 아리스는 선생님이 좋습니다!",
               "quoteEn": "As expected, Arisu likes Sensei!",
               "quoteDe": "Wie erwartet, Arisu mag Sensei!",
-              "quoteJp": "やっぱり、アリスは先生が好きです!"
+              "quoteJp": "やっぱり、アリスは先生が好きです!",
+              "quoteBox": [
+                [
+                  63.5,
+                  18.7,
+                  89.8,
+                  30.9
+                ]
+              ]
             },
             {
               "id": "c-4a74af84eb84",
@@ -23736,7 +25102,15 @@
               "quote": "역시, 아리스는 선생님이 좋습니다!",
               "quoteEn": "As expected, Arisu likes Sensei!",
               "quoteDe": "Wie erwartet, Arisu mag Sensei!",
-              "quoteJp": "やっぱり、アリスは先生が好きです!"
+              "quoteJp": "やっぱり、アリスは先生が好きです!",
+              "quoteBox": [
+                [
+                  63.4,
+                  18.7,
+                  89.6,
+                  30.9
+                ]
+              ]
             },
             {
               "id": "c-21e2e4f44993",
@@ -24390,7 +25764,15 @@
               "quote": "선생님. 제 활약, 잘 지켜봐 주셔야 해요?",
               "quoteEn": "Sensei. You have to watch me closely, okay?",
               "quoteDe": "Sensei. Du musst mir gut zuschauen, ja?",
-              "quoteJp": "先生。私の活躍、しっかり見ていてくださいね?"
+              "quoteJp": "先生。私の活躍、しっかり見ていてくださいね?",
+              "quoteBox": [
+                [
+                  7.0,
+                  17.2,
+                  38.1,
+                  24.1
+                ]
+              ]
             },
             {
               "id": "c-9ca23506b7f3",
@@ -24444,7 +25826,15 @@
               "quote": "반해버리셨나요?",
               "quoteEn": "Did I steal your heart?",
               "quoteDe": "Habe ich dein Herz erobert?",
-              "quoteJp": "見とれちゃいましたか?"
+              "quoteJp": "見とれちゃいましたか?",
+              "quoteBox": [
+                [
+                  12.9,
+                  19.5,
+                  38.6,
+                  23.3
+                ]
+              ]
             },
             {
               "id": "c-76195a2c33f3",
@@ -24548,7 +25938,15 @@
               "quote": "이번에도 즐겁게 놀아보죠, 주인님!",
               "quoteEn": "Let's have fun again this time, Master!",
               "quoteDe": "Lass uns auch diesmal Spaß haben, Meister!",
-              "quoteJp": "今回も楽しく遊びましょう、ご主人様!"
+              "quoteJp": "今回も楽しく遊びましょう、ご主人様!",
+              "quoteBox": [
+                [
+                  5.2,
+                  14.5,
+                  31.1,
+                  25.6
+                ]
+              ]
             },
             {
               "id": "c-229993d0bc6a",
@@ -24602,7 +26000,15 @@
               "quote": "선생님도 함께 나서겠어요?",
               "quoteEn": "Won't you come along too, Sensei?",
               "quoteDe": "Kommst du auch mit, Sensei?",
-              "quoteJp": "先生も一緒に出ませんか?"
+              "quoteJp": "先生も一緒に出ませんか?",
+              "quoteBox": [
+                [
+                  6.9,
+                  15.3,
+                  28.7,
+                  22.2
+                ]
+              ]
             },
             {
               "id": "c-69d7aa76c715",
@@ -24631,7 +26037,15 @@
               "quote": "이것이 아리스의 전력......! 빛이여!",
               "quoteEn": "This is Arisu's full power……! Let there be light!",
               "quoteDe": "Das ist Arisus ganze Kraft ……! Es werde Licht!",
-              "quoteJp": "これがアリスの全力……! 光よ!"
+              "quoteJp": "これがアリスの全力……! 光よ!",
+              "quoteBox": [
+                [
+                  10.2,
+                  9.7,
+                  31.4,
+                  21.4
+                ]
+              ]
             },
             {
               "id": "c-2ed9b408e24e",
@@ -24985,7 +26399,15 @@
               "quote": "짜잔-! 이것 봐, 주인님! 토끼 아스나입니다!",
               "quoteEn": "Ta-da-! Look at this, Master! It's Bunny Asuna!",
               "quoteDe": "Tadaa-! Schau mal, Meister! Das ist Hasen-Asuna!",
-              "quoteJp": "じゃーん! 見て、ご主人様! バニーアスナです!"
+              "quoteJp": "じゃーん! 見て、ご主人様! バニーアスナです!",
+              "quoteBox": [
+                [
+                  53.1,
+                  18.4,
+                  87.2,
+                  29.7
+                ]
+              ]
             },
             {
               "id": "c-f04fd8efd948",
@@ -25139,7 +26561,15 @@
               "quote": "나...... 이런 광경을 선생님과 볼 수 있어서 다행이야.",
               "quoteEn": "I…… I'm glad I could see a view like this with Sensei.",
               "quoteDe": "Ich …… ich bin froh, dass ich so eine Aussicht mit Sensei sehen konnte.",
-              "quoteJp": "私…… こんな景色を先生と見られて良かった。"
+              "quoteJp": "私…… こんな景色を先生と見られて良かった。",
+              "quoteBox": [
+                [
+                  4.8,
+                  20.6,
+                  34.3,
+                  43.5
+                ]
+              ]
             },
             {
               "id": "c-26269c2ecd3a",
@@ -25168,7 +26598,15 @@
               "quote": "나...... 이런 광경을 선생님과 볼 수 있어서 다행이야.",
               "quoteEn": "I…… I'm glad I could see a view like this with Sensei.",
               "quoteDe": "Ich …… ich bin froh, dass ich so eine Aussicht mit Sensei sehen konnte.",
-              "quoteJp": "私…… こんな景色を先生と見られて良かった。"
+              "quoteJp": "私…… こんな景色を先生と見られて良かった。",
+              "quoteBox": [
+                [
+                  5.1,
+                  20.6,
+                  34.1,
+                  43.5
+                ]
+              ]
             },
             {
               "id": "c-4bf14ac25948",
@@ -25772,7 +27210,15 @@
               "quote": "어머나...... 이렇게나 흠뻑.......♡",
               "quoteEn": "Oh my…… I'm so drenched…….♡",
               "quoteDe": "Ach du meine Güte …… ich bin ja ganz durchnässt …….♡",
-              "quoteJp": "あらあら…… こんなにびしょ濡れ…….♡"
+              "quoteJp": "あらあら…… こんなにびしょ濡れ…….♡",
+              "quoteBox": [
+                [
+                  6.3,
+                  13.6,
+                  26.0,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-2b2f26a78eea",
@@ -25926,7 +27372,15 @@
               "quote": "선생님께서 즐기셨다면 그것으로 충분합니다.",
               "quoteEn": "If you enjoyed yourself, Sensei, that's enough for me.",
               "quoteDe": "Wenn du dich amüsiert hast, Sensei, genügt mir das.",
-              "quoteJp": "先生がお楽しみになれたのなら、それで十分です。"
+              "quoteJp": "先生がお楽しみになれたのなら、それで十分です。",
+              "quoteBox": [
+                [
+                  4.2,
+                  21.3,
+                  38.4,
+                  31.6
+                ]
+              ]
             },
             {
               "id": "c-6ff88a825895",
@@ -26030,7 +27484,15 @@
               "quote": "와~오☆ 많이 기다렸어?",
               "quoteEn": "Wow~ yeah☆ Did you wait long?",
               "quoteDe": "Wow~ yeah☆ Hast du lange gewartet?",
-              "quoteJp": "わ~お☆ 待たせちゃった?"
+              "quoteJp": "わ~お☆ 待たせちゃった?",
+              "quoteBox": [
+                [
+                  9.2,
+                  6.1,
+                  30.8,
+                  13.2
+                ]
+              ]
             },
             {
               "id": "c-810768cdc5c2",
@@ -26059,7 +27521,15 @@
               "quote": "얏호~ 선생님, 즐기고 있어?",
               "quoteEn": "Yahoo~ Sensei, are you having fun?",
               "quoteDe": "Jippie~ Sensei, hast du Spaß?",
-              "quoteJp": "やっほ~ 先生、楽しんでる?"
+              "quoteJp": "やっほ~ 先生、楽しんでる?",
+              "quoteBox": [
+                [
+                  12.0,
+                  20.8,
+                  29.4,
+                  31.7
+                ]
+              ]
             },
             {
               "id": "c-6211480c0e29",
@@ -26113,7 +27583,15 @@
               "quote": "네? 귀엽다니...... 그런, 과찬이십니다.",
               "quoteEn": "Huh? Cute?…… Y-you're flattering me.",
               "quoteDe": "Hä? Süß?…… D-du schmeichelst mir.",
-              "quoteJp": "えっ? かわいいなんて…… そ、そんな、恐れ入ります。"
+              "quoteJp": "えっ? かわいいなんて…… そ、そんな、恐れ入ります。",
+              "quoteBox": [
+                [
+                  52.9,
+                  16.9,
+                  87.3,
+                  24.6
+                ]
+              ]
             },
             {
               "id": "c-33ac96338754",
@@ -26317,7 +27795,15 @@
               "quote": "잊을 수 없는 시간을 만들어 드리죠.",
               "quoteEn": "I'll make you a time you'll never forget.",
               "quoteDe": "Ich schenke dir eine Zeit, die du nie vergessen wirst.",
-              "quoteJp": "忘れられない時間を作って差し上げましょう。"
+              "quoteJp": "忘れられない時間を作って差し上げましょう。",
+              "quoteBox": [
+                [
+                  73.3,
+                  17.8,
+                  93.7,
+                  28.4
+                ]
+              ]
             },
             {
               "id": "c-4b0ac850abca",
@@ -26617,7 +28103,15 @@
               "quote": "늘 감사합니다. 지휘관.",
               "quoteEn": "Thank you, always. Commander.",
               "quoteDe": "Danke, wie immer. Kommandant.",
-              "quoteJp": "いつもありがとうございます。指揮官。"
+              "quoteJp": "いつもありがとうございます。指揮官。",
+              "quoteBox": [
+                [
+                  26.0,
+                  4.2,
+                  46.8,
+                  16.8
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uz97h",
@@ -26647,7 +28141,15 @@
               "quote": "늘 감사합니다. 지휘관.",
               "quoteEn": "Thank you, always. Commander.",
               "quoteDe": "Danke, wie immer. Kommandant.",
-              "quoteJp": "いつもありがとうございます。指揮官。"
+              "quoteJp": "いつもありがとうございます。指揮官。",
+              "quoteBox": [
+                [
+                  27.3,
+                  4.2,
+                  46.6,
+                  16.8
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uw8yr",
@@ -26703,7 +28205,15 @@
               "quote": "뭐야, 왜 이렇게 설레! 왜 이렇게 두근거려!",
               "quoteEn": "What's this, why am I so flustered! Why is my heart pounding like this!",
               "quoteDe": "Was ist das, warum bin ich so aufgeregt! Warum klopft mein Herz so!",
-              "quoteJp": "何これ、どうしてこんなにときめくの! どうしてこんなにドキドキするの!"
+              "quoteJp": "何これ、どうしてこんなにときめくの! どうしてこんなにドキドキするの!",
+              "quoteBox": [
+                [
+                  65.9,
+                  12.4,
+                  97.6,
+                  24.4
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uuc28",
@@ -26733,7 +28243,15 @@
               "quote": "보여주신 호의만큼 꼭 보답하겠습니다.",
               "quoteEn": "I'll repay the kindness you've shown me without fail.",
               "quoteDe": "Ich werde die Freundlichkeit, die du mir erwiesen hast, auf jeden Fall erwidern.",
-              "quoteJp": "お見せいただいた厚意の分、必ずお返しします。"
+              "quoteJp": "お見せいただいた厚意の分、必ずお返しします。",
+              "quoteBox": [
+                [
+                  64.9,
+                  12.9,
+                  98.6,
+                  21.3
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uxwdu",
@@ -26893,7 +28411,15 @@
               "quote": "제가 플레이어님만의 행운의 토끼가 되어드릴게요.",
               "quoteEn": "I'll become your very own lucky rabbit, Player.",
               "quoteDe": "Ich werde dein ganz persönlicher Glückshase, Spieler.",
-              "quoteJp": "プレイヤーさんだけのラッキーラビットになってさしあげますね。"
+              "quoteJp": "プレイヤーさんだけのラッキーラビットになってさしあげますね。",
+              "quoteBox": [
+                [
+                  66.2,
+                  19.5,
+                  98.2,
+                  31.7
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u9osi",
@@ -26949,7 +28475,15 @@
               "quote": "누, 눈만 봐야 돼. 다른 데는... 조, 조금만 봐.",
               "quoteEn": "O-only the eyes, okay. Everything else… l-look just a little.",
               "quoteDe": "N-nur die Augen, ja. Alles andere … s-schau nur ein bisschen.",
-              "quoteJp": "め、目だけ見てね。他のところは… ちょ、ちょっとだけだよ。"
+              "quoteJp": "め、目だけ見てね。他のところは… ちょ、ちょっとだけだよ。",
+              "quoteBox": [
+                [
+                  4.6,
+                  13.9,
+                  32.3,
+                  25.0
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uk62r",
@@ -27005,7 +28539,15 @@
               "quote": "너무 빤히 보시는 것 아닌가요?",
               "quoteEn": "Aren't you staring a bit too much?",
               "quoteDe": "Starren Sie nicht ein bisschen zu sehr?",
-              "quoteJp": "ちょっと見すぎじゃないですか?"
+              "quoteJp": "ちょっと見すぎじゃないですか?",
+              "quoteBox": [
+                [
+                  66.0,
+                  18.0,
+                  91.0,
+                  28.3
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uvybm",
@@ -27087,7 +28629,15 @@
               "quote": "답답해...... 이거 풀어주면 안 돼...?",
               "quoteEn": "It's stuffy…… can't you untie this…?",
               "quoteDe": "Es ist stickig …… kannst du das nicht lösen …?",
-              "quoteJp": "窮屈…… これ、解いてくれない…?"
+              "quoteJp": "窮屈…… これ、解いてくれない…?",
+              "quoteBox": [
+                [
+                  2.5,
+                  31.2,
+                  22.5,
+                  48.3
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uhtrm",
@@ -27117,7 +28667,15 @@
               "quote": "답답해...... 이거 풀어주면 안 돼...?",
               "quoteEn": "It's stuffy…… can't you untie this…?",
               "quoteDe": "Es ist stickig …… kannst du das nicht lösen …?",
-              "quoteJp": "窮屈…… これ、解いてくれない…?"
+              "quoteJp": "窮屈…… これ、解いてくれない…?",
+              "quoteBox": [
+                [
+                  2.3,
+                  31.2,
+                  22.4,
+                  48.3
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6utifr",
@@ -27173,7 +28731,15 @@
               "quote": "교관, 내가 필요해에...?",
               "quoteEn": "Instructor, you need me…?",
               "quoteDe": "Ausbilder, du brauchst mich …?",
-              "quoteJp": "教官、私が必要なの…?"
+              "quoteJp": "教官、私が必要なの…?",
+              "quoteBox": [
+                [
+                  6.7,
+                  14.5,
+                  35.4,
+                  22.0
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6up321",
@@ -27229,7 +28795,15 @@
               "quote": "넌 내가 지킨다. 목숨을 걸어서라도 지킨다.",
               "quoteEn": "I will protect you. Even if it costs my life, I will protect you.",
               "quoteDe": "Ich beschütze dich. Selbst wenn es mich das Leben kostet, ich beschütze dich.",
-              "quoteJp": "お前は私が守る。命を懸けてでも守る。"
+              "quoteJp": "お前は私が守る。命を懸けてでも守る。",
+              "quoteBox": [
+                [
+                  65.4,
+                  13.1,
+                  96.1,
+                  23.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uxdeq",
@@ -27389,7 +28963,15 @@
               "quote": "어딜 보는 거야~ 방심은 금물이라구♥",
               "quoteEn": "Where are you looking~ Never let your guard down♥",
               "quoteDe": "Wo schaust du hin~ Nie die Deckung fallen lassen♥",
-              "quoteJp": "どこ見てるの~ 油断は禁物よ♥"
+              "quoteJp": "どこ見てるの~ 油断は禁物よ♥",
+              "quoteBox": [
+                [
+                  4.4,
+                  15.1,
+                  39.2,
+                  22.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uekdu",
@@ -27445,7 +29027,15 @@
               "quote": "별마저 벨 수 있을 것 같은 기분일세.",
               "quoteEn": "I feel like I could cut down even the stars.",
               "quoteDe": "Mir ist, als könnte ich sogar die Sterne zerschneiden.",
-              "quoteJp": "星さえ斬れそうな気分だ。"
+              "quoteJp": "星さえ斬れそうな気分だ。",
+              "quoteBox": [
+                [
+                  65.6,
+                  20.2,
+                  95.5,
+                  31.3
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uq18b",
@@ -27527,7 +29117,15 @@
               "quote": "번뇌에서 벗어나, 반야에 이르리.",
               "quoteEn": "Free from earthly torment, I shall reach wisdom.",
               "quoteDe": "Befreit von weltlicher Qual werde ich die Weisheit erlangen.",
-              "quoteJp": "煩悩を離れ、般若に至らん。"
+              "quoteJp": "煩悩を離れ、般若に至らん。",
+              "quoteBox": [
+                [
+                  61.8,
+                  12.7,
+                  96.9,
+                  20.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6ude3e",
@@ -27635,7 +29233,15 @@
               "quote": "뭐, 뭘 그렇게 빤히 보고 있나요!",
               "quoteEn": "W-why are you staring so hard!",
               "quoteDe": "W-warum starrst du mich so an!",
-              "quoteJp": "な、なんでそんなにじっと見てるんですか!"
+              "quoteJp": "な、なんでそんなにじっと見てるんですか!",
+              "quoteBox": [
+                [
+                  68.7,
+                  12.5,
+                  95.0,
+                  19.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6us43j",
@@ -27691,7 +29297,15 @@
               "quote": "지휘관이랑 있으면 마음이 따뜻해져요.",
               "quoteEn": "Being with the Commander makes my heart feel warm.",
               "quoteDe": "Mit dem Kommandanten fühlt sich mein Herz warm an.",
-              "quoteJp": "指揮官といると心が温かくなります。"
+              "quoteJp": "指揮官といると心が温かくなります。",
+              "quoteBox": [
+                [
+                  66.6,
+                  18.1,
+                  95.1,
+                  26.0
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u5xos",
@@ -27851,7 +29465,15 @@
               "quote": "더 거칠게 이끌어 줘♡",
               "quoteEn": "Lead me even more roughly♡",
               "quoteDe": "Führ mich noch rauer♡",
-              "quoteJp": "もっと荒々しく導いて♡"
+              "quoteJp": "もっと荒々しく導いて♡",
+              "quoteBox": [
+                [
+                  13.7,
+                  14.4,
+                  31.8,
+                  21.4
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6ucj5g",
@@ -27907,7 +29529,15 @@
               "quote": "내가 기뻐하는 모습을 보고 싶어? 왜...?",
               "quoteEn": "You want to see me happy? Why…?",
               "quoteDe": "Du willst mich glücklich sehen? Warum …?",
-              "quoteJp": "私が喜ぶ姿が見たいの? どうして…?"
+              "quoteJp": "私が喜ぶ姿が見たいの? どうして…?",
+              "quoteBox": [
+                [
+                  11.7,
+                  12.6,
+                  43.3,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6urdv6",
@@ -27989,7 +29619,15 @@
               "quote": "고요한 잠을 깨우는 자에게, 대가를.",
               "quoteEn": "A price for those who wake the quiet sleep.",
               "quoteDe": "Ein Preis für den, der den stillen Schlaf weckt.",
-              "quoteJp": "静かな眠りを覚ます者には、代償を。"
+              "quoteJp": "静かな眠りを覚ます者には、代償を。",
+              "quoteBox": [
+                [
+                  60.5,
+                  9.5,
+                  88.7,
+                  20.1
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6ur36c",
@@ -28019,7 +29657,15 @@
               "quote": "귀하께서 원하신다면 함께 해드리죠.",
               "quoteEn": "If you wish, I'll gladly join you.",
               "quoteDe": "Wenn Ihr es wünscht, begleite ich Euch gern.",
-              "quoteJp": "あなたが望むなら、ご一緒しましょう。"
+              "quoteJp": "あなたが望むなら、ご一緒しましょう。",
+              "quoteBox": [
+                [
+                  76.7,
+                  12.9,
+                  96.7,
+                  30.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6usvbq",
@@ -28049,7 +29695,15 @@
               "quote": "귀하께서 원하신다면 함께 해드리죠.",
               "quoteEn": "If you wish, I'll gladly join you.",
               "quoteDe": "Wenn Ihr es wünscht, begleite ich Euch gern.",
-              "quoteJp": "あなたが望むなら、ご一緒しましょう。"
+              "quoteJp": "あなたが望むなら、ご一緒しましょう。",
+              "quoteBox": [
+                [
+                  76.5,
+                  12.9,
+                  96.6,
+                  30.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u1jnq",
@@ -28105,7 +29759,15 @@
               "quote": "토끼씨... 저 손잡아 주시면 안 되나요?",
               "quoteEn": "Mr. Bunny… won't you hold my hand?",
               "quoteDe": "Hasi … würdest du nicht meine Hand halten?",
-              "quoteJp": "うさぎさん… 私の手を握ってくれませんか?"
+              "quoteJp": "うさぎさん… 私の手を握ってくれませんか?",
+              "quoteBox": [
+                [
+                  3.2,
+                  18.0,
+                  32.3,
+                  29.2
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uzpse",
@@ -28135,7 +29797,15 @@
               "quote": "요즘 제 관심은 오직 귀하께 있답니다.",
               "quoteEn": "These days, my only interest is in you, dear sir.",
               "quoteDe": "Heutzutage gilt mein Interesse nur Ihnen, verehrter Herr.",
-              "quoteJp": "最近の私の関心は、ひとえに貴殿にあります。"
+              "quoteJp": "最近の私の関心は、ひとえに貴殿にあります。",
+              "quoteBox": [
+                [
+                  6.6,
+                  18.8,
+                  36.7,
+                  25.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uyrib",
@@ -28295,7 +29965,15 @@
               "quote": "아~ 쌤이랑 맨날 이러고 놀고 싶다...",
               "quoteEn": "Aah~ I wish I could hang out like this with Sensei every day…",
               "quoteDe": "Aah~ ich wünschte, ich könnte jeden Tag so mit Sensei abhängen …",
-              "quoteJp": "あ~ 先生と毎日こうして遊んでいたいなぁ…"
+              "quoteJp": "あ~ 先生と毎日こうして遊んでいたいなぁ…",
+              "quoteBox": [
+                [
+                  4.0,
+                  15.8,
+                  33.6,
+                  24.1
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u6yq9",
@@ -28403,7 +30081,15 @@
               "quote": "바다 생존도 익숙해져 버린 제가 갑니다!",
               "quoteEn": "I've gotten used to surviving at sea, here I come!",
               "quoteDe": "Ich habe mich ans Überleben auf dem Meer gewöhnt, hier komme ich!",
-              "quoteJp": "海のサバイバルにもすっかり慣れた私が行きます!"
+              "quoteJp": "海のサバイバルにもすっかり慣れた私が行きます!",
+              "quoteBox": [
+                [
+                  13.7,
+                  9.3,
+                  36.1,
+                  19.7
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u1ikd",
@@ -28459,7 +30145,15 @@
               "quote": "차가워요... 후후, 차갑다니까요!",
               "quoteEn": "It's cold… hehe, I said it's cold!",
               "quoteDe": "Es ist kalt … hihi, ich sagte doch, es ist kalt!",
-              "quoteJp": "冷たいです… ふふっ、冷たいってば!"
+              "quoteJp": "冷たいです… ふふっ、冷たいってば!",
+              "quoteBox": [
+                [
+                  65.9,
+                  11.5,
+                  96.3,
+                  19.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6ukdw3",
@@ -28489,7 +30183,15 @@
               "quote": "주, 주인님!",
               "quoteEn": "M-Master!",
               "quoteDe": "M-Meister!",
-              "quoteJp": "ご、ご主人様!"
+              "quoteJp": "ご、ご主人様!",
+              "quoteBox": [
+                [
+                  41.3,
+                  8.1,
+                  57.2,
+                  15.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uj06j",
@@ -28519,7 +30221,15 @@
               "quote": "주, 주인님!",
               "quoteEn": "M-Master!",
               "quoteDe": "M-Meister!",
-              "quoteJp": "ご、ご主人様!"
+              "quoteJp": "ご、ご主人様!",
+              "quoteBox": [
+                [
+                  42.1,
+                  8.1,
+                  57.4,
+                  15.5
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6utbph",
@@ -28601,7 +30311,15 @@
               "quote": "걱정하지 마세요. 당신 옆에서 제가 지킵니다.",
               "quoteEn": "Don't worry. I'll protect you from your side.",
               "quoteDe": "Keine Sorge. Ich beschütze dich an deiner Seite.",
-              "quoteJp": "心配しないでください。あなたの傍らで私が守ります。"
+              "quoteJp": "心配しないでください。あなたの傍らで私が守ります。",
+              "quoteBox": [
+                [
+                  62.7,
+                  17.5,
+                  98.1,
+                  24.9
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uhl2h",
@@ -28631,7 +30349,15 @@
               "quote": "저, 저를 지명하신 건가요?",
               "quoteEn": "Y-you've chosen me?",
               "quoteDe": "D-du hast mich ausgewählt?",
-              "quoteJp": "わ、私をご指名ですか?"
+              "quoteJp": "わ、私をご指名ですか?",
+              "quoteBox": [
+                [
+                  4.8,
+                  17.4,
+                  33.7,
+                  24.8
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6u74ui",
@@ -28765,7 +30491,15 @@
               "quote": "짜릿하게 가보자!",
               "quoteEn": "Let's go thrill-seeking!",
               "quoteDe": "Auf geht's, lass uns Nervenkitzel erleben!",
-              "quoteJp": "スリル満点でいこう!"
+              "quoteJp": "スリル満点でいこう!",
+              "quoteBox": [
+                [
+                  4.8,
+                  20.8,
+                  31.2,
+                  25.2
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6ub0d9",
@@ -28873,7 +30607,15 @@
               "quote": "호, 혹시... 메이드보다 바니걸이 더 좋으신 건가요...?",
               "quoteEn": "U-um… do you maybe like bunny girls more than maids…?",
               "quoteDe": "Ä-äh … magst du vielleicht Hasenmädchen lieber als Dienstmädchen …?",
-              "quoteJp": "あ、あの… もしかして、メイドよりバニーガールの方がお好きですか…?"
+              "quoteJp": "あ、あの… もしかして、メイドよりバニーガールの方がお好きですか…?",
+              "quoteBox": [
+                [
+                  7.7,
+                  13.1,
+                  40.4,
+                  25.4
+                ]
+              ]
             },
             {
               "id": "c-mtuojk6uixwu",
@@ -28929,7 +30671,15 @@
               "quote": "커넥팅 완료! BOOM! BOOM! BOOM!",
               "quoteEn": "Connecting complete! BOOM! BOOM! BOOM!",
               "quoteDe": "Verbindung hergestellt! BOOM! BOOM! BOOM!",
-              "quoteJp": "コネクティング完了! BOOM! BOOM! BOOM!"
+              "quoteJp": "コネクティング完了! BOOM! BOOM! BOOM!",
+              "quoteBox": [
+                [
+                  7.1,
+                  12.6,
+                  32.4,
+                  27.4
+                ]
+              ]
             }
           ],
           "divider": {
@@ -28989,7 +30739,15 @@
               "quote": "함께하시죠. 금지된 타락의 유열 속으로...",
               "quoteEn": "Join me. Into the pleasure of forbidden decadence…",
               "quoteDe": "Komm mit mir. In die Lust der verbotenen Verderbtheit …",
-              "quoteJp": "ご一緒に。禁じられた堕落の悦楽の中へ…"
+              "quoteJp": "ご一緒に。禁じられた堕落の悦楽の中へ…",
+              "quoteBox": [
+                [
+                  17.6,
+                  18.6,
+                  45.0,
+                  30.2
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh8uxw",
@@ -29071,7 +30829,15 @@
               "quote": "복창합니다. 목표 확인, 조준, 발사.",
               "quoteEn": "Roger. Target confirmed, aiming, fire.",
               "quoteDe": "Verstanden. Ziel bestätigt, anvisieren, Feuer.",
-              "quoteJp": "復唱します。目標確認、照準、発射。"
+              "quoteJp": "復唱します。目標確認、照準、発射。",
+              "quoteBox": [
+                [
+                  74.2,
+                  20.7,
+                  94.3,
+                  32.6
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh9a86",
@@ -29179,7 +30945,15 @@
               "quote": "위에서 내려다보는 것도 제법 즐겁구나.",
               "quoteEn": "Looking down from above is quite fun, too.",
               "quoteDe": "Von oben herabzublicken macht auch ziemlich Spaß.",
-              "quoteJp": "上から見下ろすのも、なかなか愉快だな。"
+              "quoteJp": "上から見下ろすのも、なかなか愉快だな。",
+              "quoteBox": [
+                [
+                  34.4,
+                  3.3,
+                  66.2,
+                  15.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh3dwu",
@@ -29209,7 +30983,15 @@
               "quote": "본녀의 밑에서 계속 발버둥 쳐라.",
               "quoteEn": "Keep struggling beneath me.",
               "quoteDe": "Wehr dich weiter unter mir.",
-              "quoteJp": "私の下でもがき続けなさい。"
+              "quoteJp": "私の下でもがき続けなさい。",
+              "quoteBox": [
+                [
+                  46.7,
+                  3.3,
+                  66.7,
+                  15.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqheplf",
@@ -29317,7 +31099,15 @@
               "quote": "네 최고의 속도를 내게 보여줘.",
               "quoteEn": "Show me your top speed.",
               "quoteDe": "Zeig mir deine Höchstgeschwindigkeit.",
-              "quoteJp": "あなたの最高速度を私に見せて。"
+              "quoteJp": "あなたの最高速度を私に見せて。",
+              "quoteBox": [
+                [
+                  10.4,
+                  12.9,
+                  37.9,
+                  20.1
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhkm1r",
@@ -29373,7 +31163,15 @@
               "quote": "진실은 곧 아름다움이야.",
               "quoteEn": "Truth is beauty.",
               "quoteDe": "Wahrheit ist Schönheit.",
-              "quoteJp": "真実こそが美しさよ。"
+              "quoteJp": "真実こそが美しさよ。",
+              "quoteBox": [
+                [
+                  7.9,
+                  17.9,
+                  32.9,
+                  27.3
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhpphm",
@@ -29429,7 +31227,15 @@
               "quote": "내 곁에서 도망갈 생각은 하지 마.",
               "quoteEn": "Don't even think about running away from my side.",
               "quoteDe": "Denk nicht mal daran, von meiner Seite zu fliehen.",
-              "quoteJp": "私のそばから逃げようなんて考えないで。"
+              "quoteJp": "私のそばから逃げようなんて考えないで。",
+              "quoteBox": [
+                [
+                  56.4,
+                  9.1,
+                  94.2,
+                  17.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh5weo",
@@ -29511,7 +31317,15 @@
               "quote": "앞으로도 같이 써 내려가요. 우리들의 이야기를!",
               "quoteEn": "Let's keep writing together from now on. Our story!",
               "quoteDe": "Lass uns von nun an weiter gemeinsam schreiben. Unsere Geschichte!",
-              "quoteJp": "これからも一緒に綴っていきましょう。私たちの物語を!"
+              "quoteJp": "これからも一緒に綴っていきましょう。私たちの物語を!",
+              "quoteBox": [
+                [
+                  65.2,
+                  10.6,
+                  95.6,
+                  22.4
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh3g8r",
@@ -29645,7 +31459,21 @@
               "quote": "자~ 들어갑니다~\n얌전히 서 있어.",
               "quoteEn": "Here I come~\nStand still.",
               "quoteDe": "Ich komme rein~\nHalt still.",
-              "quoteJp": "入るよ~\nじっとしてて。"
+              "quoteJp": "入るよ~\nじっとしてて。",
+              "quoteBox": [
+                [
+                  1.7,
+                  25.2,
+                  23.3,
+                  34.1
+                ],
+                [
+                  74.0,
+                  15.5,
+                  84.5,
+                  23.9
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh3f6m",
@@ -29701,7 +31529,15 @@
               "quote": "제 빛이... 당신의 희망이 될 수 있기를.",
               "quoteEn": "May my light… become your hope.",
               "quoteDe": "Möge mein Licht … deine Hoffnung werden.",
-              "quoteJp": "私の光が… あなたの希望になれますように。"
+              "quoteJp": "私の光が… あなたの希望になれますように。",
+              "quoteBox": [
+                [
+                  33.0,
+                  11.9,
+                  54.4,
+                  28.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh6j7u",
@@ -29731,7 +31567,21 @@
               "quote": "잘 어울리나요?\n후후, 다녀왔습니다!",
               "quoteEn": "Does it suit me?\nHehe, I'm back!",
               "quoteDe": "Steht es mir?\nHihi, ich bin zurück!",
-              "quoteJp": "似合っていますか?\nふふ、ただいま戻りました!"
+              "quoteJp": "似合っていますか?\nふふ、ただいま戻りました!",
+              "quoteBox": [
+                [
+                  34.2,
+                  11.0,
+                  54.3,
+                  16.8
+                ],
+                [
+                  32.8,
+                  16.4,
+                  54.3,
+                  28.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhf2s3",
@@ -29813,7 +31663,15 @@
               "quote": "나는 어두운 곳에 핀 한 떨기 매화.",
               "quoteEn": "I am a single plum blossom blooming in the dark.",
               "quoteDe": "Ich bin eine einzelne Pflaumenblüte, die im Dunkeln blüht.",
-              "quoteJp": "私は暗がりに咲く一輪の梅の花。"
+              "quoteJp": "私は暗がりに咲く一輪の梅の花。",
+              "quoteBox": [
+                [
+                  11.2,
+                  6.7,
+                  29.7,
+                  15.9
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh9jju",
@@ -29895,7 +31753,15 @@
               "quote": "기다리고 있었어요~ 같이 물고기 잡으러 가요!",
               "quoteEn": "I've been waiting~ Let's go catch fish together!",
               "quoteDe": "Ich habe gewartet~ Lass uns zusammen Fische fangen gehen!",
-              "quoteJp": "待ってたよ~ 一緒に魚を捕まえに行こう!"
+              "quoteJp": "待ってたよ~ 一緒に魚を捕まえに行こう!",
+              "quoteBox": [
+                [
+                  67.2,
+                  13.7,
+                  99.0,
+                  25.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhdmjz",
@@ -29951,7 +31817,15 @@
               "quote": "부디 이 길 끝에 평화가 있기를.",
               "quoteEn": "May there be peace at the end of this road.",
               "quoteDe": "Möge am Ende dieses Weges Frieden sein.",
-              "quoteJp": "どうかこの道の果てに平和がありますように。"
+              "quoteJp": "どうかこの道の果てに平和がありますように。",
+              "quoteBox": [
+                [
+                  8.6,
+                  9.5,
+                  32.2,
+                  16.8
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh6fll",
@@ -30033,7 +31907,15 @@
               "quote": "눈 떼지 마! 토끼로 변할지도 모르니까!",
               "quoteEn": "Don't look away! The rabbit might transform!",
               "quoteDe": "Sieh nicht weg! Der Hase könnte sich verwandeln!",
-              "quoteJp": "目を離さないで! ウサギに変身しちゃうかもしれないから!"
+              "quoteJp": "目を離さないで! ウサギに変身しちゃうかもしれないから!",
+              "quoteBox": [
+                [
+                  11.8,
+                  19.2,
+                  40.5,
+                  30.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh354n",
@@ -30167,7 +32049,15 @@
               "quote": "눈부시지? 스포트라이트야!",
               "quoteEn": "Dazzling, isn't it? It's the spotlight!",
               "quoteDe": "Blendend, oder? Das ist das Rampenlicht!",
-              "quoteJp": "まぶしいでしょ? スポットライトよ!"
+              "quoteJp": "まぶしいでしょ? スポットライトよ!",
+              "quoteBox": [
+                [
+                  61.7,
+                  12.4,
+                  90.3,
+                  19.7
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh64ir",
@@ -30223,7 +32113,15 @@
               "quote": "행운의 여신은 내 편이야.",
               "quoteEn": "The goddess of fortune is on my side.",
               "quoteDe": "Die Glücksgöttin ist auf meiner Seite.",
-              "quoteJp": "幸運の女神は私の味方よ。"
+              "quoteJp": "幸運の女神は私の味方よ。",
+              "quoteBox": [
+                [
+                  34.8,
+                  11.6,
+                  53.7,
+                  25.1
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh0d6a",
@@ -30253,7 +32151,15 @@
               "quote": "판돈 올려. 진짜 프로가 왔으니까.",
               "quoteEn": "Raise the stakes. A real pro has arrived.",
               "quoteDe": "Erhöht den Einsatz. Ein echter Profi ist da.",
-              "quoteJp": "賭け金を上げて。本物のプロが来たんだから。"
+              "quoteJp": "賭け金を上げて。本物のプロが来たんだから。",
+              "quoteBox": [
+                [
+                  31.5,
+                  14.8,
+                  59.1,
+                  27.1
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhq6ue",
@@ -30335,7 +32241,15 @@
               "quote": "베어야 할 악이 있다면 마땅히 벨 뿐.",
               "quoteEn": "If there's an evil to be cut, I simply cut it.",
               "quoteDe": "Wenn es ein Übel zu zerschneiden gibt, dann zerschneide ich es einfach.",
-              "quoteJp": "斬るべき悪があるなら、斬るだけだ。"
+              "quoteJp": "斬るべき悪があるなら、斬るだけだ。",
+              "quoteBox": [
+                [
+                  20.9,
+                  20.5,
+                  44.2,
+                  31.8
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh5by9",
@@ -30417,7 +32331,15 @@
               "quote": "바니 히어로의 쇼타임이야!",
               "quoteEn": "It's Bunny Hero's showtime!",
               "quoteDe": "Es ist Showtime für Bunny Hero!",
-              "quoteJp": "バニーヒーローのショータイムよ!"
+              "quoteJp": "バニーヒーローのショータイムよ!",
+              "quoteBox": [
+                [
+                  10.8,
+                  10.2,
+                  35.5,
+                  17.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhlt6i",
@@ -30473,7 +32395,15 @@
               "quote": "내가 쉬워 보이냐?",
               "quoteEn": "Do I look easy to you?",
               "quoteDe": "Sehe ich für dich leicht zu haben aus?",
-              "quoteJp": "私が簡単に見える?"
+              "quoteJp": "私が簡単に見える?",
+              "quoteBox": [
+                [
+                  21.6,
+                  15.4,
+                  35.6,
+                  22.6
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh54fv",
@@ -30581,7 +32511,15 @@
               "quote": "사람이 없는 바닷가에 데려가 줘요.",
               "quoteEn": "Take me to a beach with no people.",
               "quoteDe": "Bring mich an einen Strand ohne Menschen.",
-              "quoteJp": "人のいない浜辺に連れて行ってね。"
+              "quoteJp": "人のいない浜辺に連れて行ってね。",
+              "quoteBox": [
+                [
+                  62.7,
+                  10.8,
+                  93.8,
+                  17.5
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhfwnf",
@@ -30637,7 +32575,15 @@
               "quote": "좋아! 준비는 다 했으니까 각오해!",
               "quoteEn": "All right! I'm all prepared, so brace yourself!",
               "quoteDe": "Gut! Ich bin bestens vorbereitet, also mach dich gefasst!",
-              "quoteJp": "よし! 準備は万端だから、覚悟してね!"
+              "quoteJp": "よし! 準備は万端だから、覚悟してね!",
+              "quoteBox": [
+                [
+                  61.5,
+                  16.6,
+                  77.2,
+                  26.8
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh8jfs",
@@ -30745,7 +32691,21 @@
               "quote": "우리도 즐겨야지!\n재미 좀 볼까?",
               "quoteEn": "We should enjoy ourselves too!\nShall we have some fun?",
               "quoteDe": "Wir sollten uns auch amüsieren!\nSollen wir ein bisschen Spaß haben?",
-              "quoteJp": "私たちも楽しまなきゃ!\nちょっと遊ぼうか?"
+              "quoteJp": "私たちも楽しまなきゃ!\nちょっと遊ぼうか?",
+              "quoteBox": [
+                [
+                  58.6,
+                  4.8,
+                  69.7,
+                  12.6
+                ],
+                [
+                  0,
+                  39.9,
+                  12.1,
+                  55.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhkynn",
@@ -30775,7 +32735,21 @@
               "quote": "난 항상 진심이야\n재밌게 놀 준비됐어?",
               "quoteEn": "I'm always serious.\nReady to have fun?",
               "quoteDe": "Ich meine es immer ernst.\nBereit für Spaß?",
-              "quoteJp": "私はいつだって本気だよ。\n楽しく遊ぶ準備はできた?"
+              "quoteJp": "私はいつだって本気だよ。\n楽しく遊ぶ準備はできた?",
+              "quoteBox": [
+                [
+                  53.0,
+                  2.3,
+                  66.0,
+                  12.6
+                ],
+                [
+                  1.6,
+                  43.8,
+                  16.1,
+                  55.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh8dyw",
@@ -30883,7 +32857,15 @@
               "quote": "오늘은, 어떤 추억을 만들 수 있을까?",
               "quoteEn": "What kind of memories can I make today?",
               "quoteDe": "Was für Erinnerungen kann ich heute schaffen?",
-              "quoteJp": "今日はどんな思い出が作れるかな?"
+              "quoteJp": "今日はどんな思い出が作れるかな?",
+              "quoteBox": [
+                [
+                  10.5,
+                  9.2,
+                  38.3,
+                  20.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhvlxl",
@@ -30939,7 +32921,15 @@
               "quote": "자, 우리의 여름을 써 내려갈 시간이야.",
               "quoteEn": "Now, it's time to write our summer.",
               "quoteDe": "Nun ist es Zeit, unseren Sommer zu schreiben.",
-              "quoteJp": "さあ、私たちの夏を綴る時間よ。"
+              "quoteJp": "さあ、私たちの夏を綴る時間よ。",
+              "quoteBox": [
+                [
+                  62.2,
+                  11.3,
+                  96.8,
+                  18.8
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhu2pl",
@@ -30995,7 +32985,21 @@
               "quote": "클라이맥스 라고!\n이제 끝이야!",
               "quoteEn": "It's the climax!\nThis is the end!",
               "quoteDe": "Das ist der Höhepunkt!\nJetzt ist Schluss!",
-              "quoteJp": "クライマックスだよ!\nこれで終わりだ!"
+              "quoteJp": "クライマックスだよ!\nこれで終わりだ!",
+              "quoteBox": [
+                [
+                  46.0,
+                  3.8,
+                  58.4,
+                  11.9
+                ],
+                [
+                  1.7,
+                  14.1,
+                  20.6,
+                  18.7
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhz6ry",
@@ -31103,7 +33107,15 @@
               "quote": "이번에도 내 음악을 사랑해 줘서 고마워!",
               "quoteEn": "Thank you for loving my music again this time!",
               "quoteDe": "Danke, dass du auch diesmal meine Musik liebst!",
-              "quoteJp": "今回も私の音楽を愛してくれてありがとう!"
+              "quoteJp": "今回も私の音楽を愛してくれてありがとう!",
+              "quoteBox": [
+                [
+                  4.9,
+                  20.8,
+                  32.4,
+                  32.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh50af",
@@ -31185,7 +33197,15 @@
               "quote": "하! 결국 이 몸의 질주는 아무도 못 막았군!",
               "quoteEn": "Ha! In the end, no one could stop my rampage!",
               "quoteDe": "Ha! Am Ende konnte niemand meinen Sturmlauf aufhalten!",
-              "quoteJp": "はっ! 結局、この俺の疾走を止められる奴はいなかったな!"
+              "quoteJp": "はっ! 結局、この俺の疾走を止められる奴はいなかったな!",
+              "quoteBox": [
+                [
+                  3.8,
+                  15.7,
+                  38.1,
+                  26.8
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqh5owy",
@@ -31293,7 +33313,15 @@
               "quote": "헉, 들켰다! 주인님하고 나만의 비밀이야!",
               "quoteEn": "Oops, busted! It's a secret between Master and me!",
               "quoteDe": "Ups, ertappt! Das bleibt unser Geheimnis, Meister!",
-              "quoteJp": "あっ、バレちゃった! ご主人様と私だけの秘密だよ!"
+              "quoteJp": "あっ、バレちゃった! ご主人様と私だけの秘密だよ!",
+              "quoteBox": [
+                [
+                  35.6,
+                  3.3,
+                  57.7,
+                  19.3
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhhr9e",
@@ -31349,7 +33377,15 @@
               "quote": "다, 다람쥐 메이드는 어떠세요?",
               "quoteEn": "W-what about a squirrel maid?",
               "quoteDe": "W-wie wäre es mit einem Eichhörnchen-Dienstmädchen?",
-              "quoteJp": "あ、あの、リスのメイドはいかがですか?"
+              "quoteJp": "あ、あの、リスのメイドはいかがですか?",
+              "quoteBox": [
+                [
+                  5.4,
+                  15.2,
+                  35.1,
+                  22.0
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhc49e",
@@ -31457,7 +33493,15 @@
               "quote": "가장 효율적인 방법을, 줄곧 선택해 왔을 뿐이다.",
               "quoteEn": "I've simply always chosen the most efficient method.",
               "quoteDe": "Ich habe einfach immer die effizienteste Methode gewählt.",
-              "quoteJp": "最も効率的な方法を、ずっと選んできただけだ。"
+              "quoteJp": "最も効率的な方法を、ずっと選んできただけだ。",
+              "quoteBox": [
+                [
+                  62.5,
+                  13.5,
+                  98.6,
+                  25.7
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhqedc",
@@ -31513,7 +33557,15 @@
               "quote": "여러분의 메이드! 레니가 왔습니다~!",
               "quoteEn": "Your maid! Leni has arrived~!",
               "quoteDe": "Euer Dienstmädchen! Leni ist da~!",
-              "quoteJp": "みなさんのメイド! レニが来ました~!"
+              "quoteJp": "みなさんのメイド! レニが来ました~!",
+              "quoteBox": [
+                [
+                  61.8,
+                  13.0,
+                  92.9,
+                  21.4
+                ]
+              ]
             },
             {
               "id": "c-mtuoqjqhdocr",
@@ -31660,7 +33712,15 @@
               "quote": "제 앞을 막지 마십시오.",
               "quoteEn": "Please do not stand in my way.",
               "quoteDe": "Bitte stellen Sie sich mir nicht in den Weg.",
-              "quoteJp": "私の前を塞がないでください。"
+              "quoteJp": "私の前を塞がないでください。",
+              "quoteBox": [
+                [
+                  13.1,
+                  10.8,
+                  35.6,
+                  18.8
+                ]
+              ]
             },
             {
               "id": "c-9027eb36cf03",
@@ -31690,7 +33750,15 @@
               "quote": "우으... 끄, 끊어질 것 같아아...!",
               "quoteEn": "Uuu… I-it feels like it'll tear…!",
               "quoteDe": "Uuu … e-es fühlt sich an, als würde es reißen …!",
-              "quoteJp": "うう… ち、千切れそう…!"
+              "quoteJp": "うう… ち、千切れそう…!",
+              "quoteBox": [
+                [
+                  61.4,
+                  18.4,
+                  97.2,
+                  26.3
+                ]
+              ]
             },
             {
               "id": "c-9d70a36e74eb",
@@ -31720,7 +33788,15 @@
               "quote": "베이른의 왕으로서 사명을 다할 것이다.",
               "quoteEn": "I will fulfil my mission as the king of Beirun.",
               "quoteDe": "Ich werde meine Mission als König von Beirun erfüllen.",
-              "quoteJp": "ベイルンの王として使命を果たす。"
+              "quoteJp": "ベイルンの王として使命を果たす。",
+              "quoteBox": [
+                [
+                  63.9,
+                  12.6,
+                  96.3,
+                  25.4
+                ]
+              ]
             },
             {
               "id": "c-4846ca2631ed",
@@ -31802,7 +33878,15 @@
               "quote": "킁킁! 어디선가 달콤한 냄새가 나요!",
               "quoteEn": "Sniff sniff! Something smells sweet from somewhere!",
               "quoteDe": "Schnüffel schnüffel! Irgendwo riecht es süß!",
-              "quoteJp": "くんくん! どこからか甘い匂いがする!"
+              "quoteJp": "くんくん! どこからか甘い匂いがする!",
+              "quoteBox": [
+                [
+                  4.9,
+                  14.3,
+                  37.2,
+                  24.7
+                ]
+              ]
             },
             {
               "id": "c-92f18e571844",
@@ -31858,7 +33942,15 @@
               "quote": "자, 다음 화살이 꽂힐 상대는?",
               "quoteEn": "Now, who will the next arrow pierce?",
               "quoteDe": "Nun, wen wird der nächste Pfeil treffen?",
-              "quoteJp": "さて、次の矢が刺さる相手は?"
+              "quoteJp": "さて、次の矢が刺さる相手は?",
+              "quoteBox": [
+                [
+                  67.5,
+                  20.7,
+                  95.7,
+                  27.7
+                ]
+              ]
             },
             {
               "id": "c-a386c1446b91",
@@ -31888,7 +33980,15 @@
               "quote": "일도 끝났는데, 같이 풀에 들어갈래?",
               "quoteEn": "Work's done, wanna hop in the pool together?",
               "quoteDe": "Die Arbeit ist getan, willst du mit mir in den Pool?",
-              "quoteJp": "仕事も終わったし、一緒にプールに入らない?"
+              "quoteJp": "仕事も終わったし、一緒にプールに入らない?",
+              "quoteBox": [
+                [
+                  6.8,
+                  13.0,
+                  32.7,
+                  24.4
+                ]
+              ]
             },
             {
               "id": "c-fda80050f049",
@@ -32204,7 +34304,15 @@
               "quote": "나랑 진~짜 재밌는 거 하러 가지 않을래?",
               "quoteEn": "Wanna go do something really fun with me?",
               "quoteDe": "Hast du Lust, mit mir etwas richtig Lustiges zu machen?",
-              "quoteJp": "私と超~楽しいことしに行かない?"
+              "quoteJp": "私と超~楽しいことしに行かない?",
+              "quoteBox": [
+                [
+                  6.0,
+                  14.1,
+                  40.0,
+                  24.9
+                ]
+              ]
             },
             {
               "id": "c-488306ff64af",
@@ -32286,7 +34394,15 @@
               "quote": "당신의 욕망을 받아들여요.",
               "quoteEn": "I accept your desires.",
               "quoteDe": "Ich nehme deine Begierden an.",
-              "quoteJp": "あなたの欲望を受け入れます。"
+              "quoteJp": "あなたの欲望を受け入れます。",
+              "quoteBox": [
+                [
+                  4.1,
+                  14.4,
+                  26.5,
+                  21.7
+                ]
+              ]
             },
             {
               "id": "c-819003dc7318",
@@ -32368,7 +34484,15 @@
               "quote": "그건 규정 위반이라구요!",
               "quoteEn": "That's against the rules!",
               "quoteDe": "Das verstößt gegen die Regeln!",
-              "quoteJp": "それは規則違反ですよ!"
+              "quoteJp": "それは規則違反ですよ!",
+              "quoteBox": [
+                [
+                  8.0,
+                  17.4,
+                  36.7,
+                  24.9
+                ]
+              ]
             },
             {
               "id": "c-80214c9d11e2",
@@ -32424,7 +34548,15 @@
               "quote": "네, 미라클☆트윙클 이었습니다~",
               "quoteEn": "Yes, that was Miracle☆Twinkle~",
               "quoteDe": "Ja, das war Miracle☆Twinkle~",
-              "quoteJp": "はい、ミラクル☆トゥインクルでした~"
+              "quoteJp": "はい、ミラクル☆トゥインクルでした~",
+              "quoteBox": [
+                [
+                  17.1,
+                  7.0,
+                  41.6,
+                  12.9
+                ]
+              ]
             },
             {
               "id": "c-7d598dad95e0",
@@ -32454,7 +34586,15 @@
               "quote": "미라클 로즈!",
               "quoteEn": "Miracle Rose!",
               "quoteDe": "Miracle Rose!",
-              "quoteJp": "ミラクルローズ!"
+              "quoteJp": "ミラクルローズ!",
+              "quoteBox": [
+                [
+                  68.0,
+                  17.4,
+                  87.6,
+                  21.1
+                ]
+              ]
             },
             {
               "id": "c-06d53dd8545e",
@@ -32510,7 +34650,15 @@
               "quote": "지금이라도, 도망치는 게 좋을걸?",
               "quoteEn": "Even now, it'd be best to run away.",
               "quoteDe": "Selbst jetzt wäre es besser, wegzulaufen.",
-              "quoteJp": "今からでも、逃げた方がいいんじゃない?"
+              "quoteJp": "今からでも、逃げた方がいいんじゃない?",
+              "quoteBox": [
+                [
+                  3.2,
+                  13.9,
+                  26.6,
+                  24.2
+                ]
+              ]
             },
             {
               "id": "c-fdd9f0a47120",
@@ -32566,7 +34714,15 @@
               "quote": "이제, 축제를 즐기러 갈까요?",
               "quoteEn": "Shall we go enjoy the festival now?",
               "quoteDe": "Wollen wir jetzt das Fest genießen gehen?",
-              "quoteJp": "さあ、お祭りを楽しみに行きましょうか?"
+              "quoteJp": "さあ、お祭りを楽しみに行きましょうか?",
+              "quoteBox": [
+                [
+                  65.5,
+                  13.2,
+                  89.5,
+                  25.2
+                ]
+              ]
             },
             {
               "id": "c-721cd6827b32",
@@ -32622,7 +34778,15 @@
               "quote": "벌점을 줄 수밖에 없겠군.",
               "quoteEn": "I have no choice but to give you demerits.",
               "quoteDe": "Mir bleibt nichts anderes übrig, als Strafpunkte zu verteilen.",
-              "quoteJp": "罰点を与えるしかないな。"
+              "quoteJp": "罰点を与えるしかないな。",
+              "quoteBox": [
+                [
+                  20.9,
+                  10.5,
+                  36.3,
+                  22.2
+                ]
+              ]
             },
             {
               "id": "c-cb1a6bd5fa91",
@@ -32678,7 +34842,15 @@
               "quote": "하암, 생생한 꿈이네.",
               "quoteEn": "Yaaawn, what a vivid dream.",
               "quoteDe": "Gääähn, was für ein lebhafter Traum.",
-              "quoteJp": "ふあぁ、鮮明な夢だね。"
+              "quoteJp": "ふあぁ、鮮明な夢だね。",
+              "quoteBox": [
+                [
+                  9.3,
+                  21.5,
+                  32.5,
+                  28.5
+                ]
+              ]
             },
             {
               "id": "c-da14c5f92d23",
@@ -32708,7 +34880,15 @@
               "quote": "푹 잘 수 있을 것 같은 느낌이야.",
               "quoteEn": "Feels like I could sleep soundly.",
               "quoteDe": "Ich glaube, ich könnte tief und fest schlafen.",
-              "quoteJp": "ぐっすり眠れそうな気分だよ。"
+              "quoteJp": "ぐっすり眠れそうな気分だよ。",
+              "quoteBox": [
+                [
+                  60.5,
+                  15.6,
+                  96.3,
+                  24.5
+                ]
+              ]
             },
             {
               "id": "c-c49c8fde2f15",
@@ -32868,7 +35048,15 @@
               "quote": "후후, 소녀의 매력에, 푹~ 빠져버리셨군요.",
               "quoteEn": "Hehe, you've fallen head over heels for a girl's charm, haven't you.",
               "quoteDe": "Hihi, dem Charme eines Mädchens bist du also völlig verfallen.",
-              "quoteJp": "ふふ、少女の魅力に、すっかりはまってしまいましたね。"
+              "quoteJp": "ふふ、少女の魅力に、すっかりはまってしまいましたね。",
+              "quoteBox": [
+                [
+                  9.1,
+                  16.8,
+                  46.0,
+                  28.4
+                ]
+              ]
             },
             {
               "id": "c-64da4e260549",
@@ -32898,7 +35086,15 @@
               "quote": "후후, 얼마나 버틸지 두고 볼까?",
               "quoteEn": "Hehe, shall we see how long you can hold out?",
               "quoteDe": "Hihi, wollen wir sehen, wie lange du durchhältst?",
-              "quoteJp": "ふふ、どこまで耐えられるか見てあげようか?"
+              "quoteJp": "ふふ、どこまで耐えられるか見てあげようか?",
+              "quoteBox": [
+                [
+                  73.6,
+                  21.7,
+                  98.0,
+                  33.5
+                ]
+              ]
             },
             {
               "id": "c-be41d566753a",
@@ -32928,7 +35124,15 @@
               "quote": "특별히 넌, 섬세하게 다뤄줄게.",
               "quoteEn": "Especially you, I'll handle with care.",
               "quoteDe": "Gerade dich werde ich behutsam behandeln.",
-              "quoteJp": "特にあなたは、繊細に扱ってあげる。"
+              "quoteJp": "特にあなたは、繊細に扱ってあげる。",
+              "quoteBox": [
+                [
+                  61.2,
+                  16.4,
+                  93.7,
+                  24.5
+                ]
+              ]
             },
             {
               "id": "c-13bcfcbbed5b",
@@ -32984,7 +35188,15 @@
               "quote": "뭐, 보는 눈은 있네~",
               "quoteEn": "Hmm, you do have an eye for it~",
               "quoteDe": "Hm, du hast ja einen Blick dafür~",
-              "quoteJp": "へえ、見る目はあるじゃない~"
+              "quoteJp": "へえ、見る目はあるじゃない~",
+              "quoteBox": [
+                [
+                  65.1,
+                  19.0,
+                  95.6,
+                  26.6
+                ]
+              ]
             },
             {
               "id": "c-06228b39583e",
@@ -33014,7 +35226,15 @@
               "quote": "소리, 질러어어어!",
               "quoteEn": "Scream, aaaaall of you!",
               "quoteDe": "Schreit, ihr alleeeee!",
-              "quoteJp": "声を出せぇぇぇぇ!"
+              "quoteJp": "声を出せぇぇぇぇ!",
+              "quoteBox": [
+                [
+                  1.2,
+                  16.6,
+                  20.3,
+                  25.3
+                ]
+              ]
             },
             {
               "id": "c-82d6a683ae0b",
@@ -33122,7 +35342,15 @@
               "quote": "타락한 저에게, 마지막 은총을....",
               "quoteEn": "To the fallen me, one last mercy….",
               "quoteDe": "Dieser gefallenen Person ein letztes Mal Gnade ….",
-              "quoteJp": "堕落した私に、最後の恩寵を…."
+              "quoteJp": "堕落した私に、最後の恩寵を….",
+              "quoteBox": [
+                [
+                  27.8,
+                  18.3,
+                  50.1,
+                  25.6
+                ]
+              ]
             },
             {
               "id": "c-d61779d5e704",
@@ -33204,7 +35432,15 @@
               "quote": "조용히 하면, 아무도 모를걸?",
               "quoteEn": "If you stay quiet, no one will know.",
               "quoteDe": "Wenn du still bist, wird es niemand erfahren.",
-              "quoteJp": "静かにしていれば、誰にも分からないわ。"
+              "quoteJp": "静かにしていれば、誰にも分からないわ。",
+              "quoteBox": [
+                [
+                  74.6,
+                  27.4,
+                  95.3,
+                  37.7
+                ]
+              ]
             },
             {
               "id": "c-c37fa5e296db",
@@ -33234,7 +35470,15 @@
               "quote": "조용히 하면, 아무도 모를걸?",
               "quoteEn": "If you stay quiet, no one will know.",
               "quoteDe": "Wenn du still bist, wird es niemand erfahren.",
-              "quoteJp": "静かにしていれば、誰にも分からないわ。"
+              "quoteJp": "静かにしていれば、誰にも分からないわ。",
+              "quoteBox": [
+                [
+                  74.9,
+                  27.4,
+                  95.9,
+                  37.7
+                ]
+              ]
             },
             {
               "id": "c-1dbab853c544",
@@ -33446,7 +35690,15 @@
               "quote": "에헤헤... 따뜻함을 나누어 드릴까요?",
               "quoteEn": "Ehehe… shall I share my warmth?",
               "quoteDe": "Ehehe … soll ich meine Wärme mit dir teilen?",
-              "quoteJp": "えへへ… ぬくもりを分けてあげましょうか?"
+              "quoteJp": "えへへ… ぬくもりを分けてあげましょうか?",
+              "quoteBox": [
+                [
+                  6.0,
+                  12.8,
+                  36.2,
+                  25.0
+                ]
+              ]
             },
             {
               "id": "c-c4bdfe86ef50",
@@ -33502,7 +35754,15 @@
               "quote": "어때, 나도 이제 S급 아이돌 같지?",
               "quoteEn": "How about it, I look like an S-rank idol now, right?",
               "quoteDe": "Na, wie sehe ich aus, ich wirke jetzt wie ein S-Rang-Idol, oder?",
-              "quoteJp": "どう、私ももうSランクのアイドルっぽいでしょ?"
+              "quoteJp": "どう、私ももうSランクのアイドルっぽいでしょ?",
+              "quoteBox": [
+                [
+                  4.3,
+                  12.1,
+                  34.1,
+                  19.6
+                ]
+              ]
             },
             {
               "id": "c-5e940550ad7d",
@@ -33558,7 +35818,15 @@
               "quote": "매, 매지컬 체인지...!",
               "quoteEn": "M-magical change…!",
               "quoteDe": "M-Magical Change …!",
-              "quoteJp": "マ、マジカルチェンジ…!"
+              "quoteJp": "マ、マジカルチェンジ…!",
+              "quoteBox": [
+                [
+                  8.4,
+                  13.5,
+                  28.6,
+                  21.1
+                ]
+              ]
             },
             {
               "id": "c-e3488ad1ffca",
@@ -33614,7 +35882,15 @@
               "quote": "어머? 왜 그렇게 빤히 쳐다보는 거야?",
               "quoteEn": "Oh my? Why are you staring so hard?",
               "quoteDe": "Huch? Warum starrst du mich so an?",
-              "quoteJp": "あら? どうしてそんなにじっと見てるの?"
+              "quoteJp": "あら? どうしてそんなにじっと見てるの?",
+              "quoteBox": [
+                [
+                  68.6,
+                  13.9,
+                  96.9,
+                  25.7
+                ]
+              ]
             },
             {
               "id": "c-4cd81e17853b",
@@ -33644,7 +35920,15 @@
               "quote": "그래, 오늘은 네 뜻대로 해.",
               "quoteEn": "All right, today let's do it your way.",
               "quoteDe": "Na gut, heute machen wir es, wie du willst.",
-              "quoteJp": "いいわ、今日はあなたの思い通りにしてあげる。"
+              "quoteJp": "いいわ、今日はあなたの思い通りにしてあげる。",
+              "quoteBox": [
+                [
+                  4.4,
+                  18.4,
+                  29.6,
+                  24.9
+                ]
+              ]
             },
             {
               "id": "c-6b9c40a76d4a",
@@ -33726,7 +36010,15 @@
               "quote": "그렇게 당기시면... 풀려버릴지도 모릅니다.",
               "quoteEn": "If you pull me like that… I might come undone.",
               "quoteDe": "Wenn du so an mir ziehst … könnte ich mich lösen.",
-              "quoteJp": "そんなに引っ張ったら… ほどけてしまうかもしれません。"
+              "quoteJp": "そんなに引っ張ったら… ほどけてしまうかもしれません。",
+              "quoteBox": [
+                [
+                  6.5,
+                  20.5,
+                  40.5,
+                  30.7
+                ]
+              ]
             },
             {
               "id": "c-34d4784564fc",
@@ -33782,7 +36074,15 @@
               "quote": "이 칩이 신경쓰여? 쉿! 여자의 비밀이야.",
               "quoteEn": "Curious about this chip? Shh! It's a woman's secret.",
               "quoteDe": "Interessiert dich dieser Chip? Pst! Das ist das Geheimnis einer Frau.",
-              "quoteJp": "このチップが気になる? しーっ! 女の秘密よ。"
+              "quoteJp": "このチップが気になる? しーっ! 女の秘密よ。",
+              "quoteBox": [
+                [
+                  4.2,
+                  20.6,
+                  35.7,
+                  27.8
+                ]
+              ]
             },
             {
               "id": "c-ba0011495693",
@@ -33838,7 +36138,15 @@
               "quote": "쉿, 밀회는 다음 기회에.",
               "quoteEn": "Shh, our rendezvous will have to wait until next time.",
               "quoteDe": "Pst, unser Stelldichein muss bis zum nächsten Mal warten.",
-              "quoteJp": "しーっ、密会はまた今度ね。"
+              "quoteJp": "しーっ、密会はまた今度ね。",
+              "quoteBox": [
+                [
+                  73.0,
+                  14.0,
+                  92.7,
+                  23.7
+                ]
+              ]
             },
             {
               "id": "c-5a32e58963a9",
@@ -33894,7 +36202,15 @@
               "quote": "잠자코 이 몸매를 감상이나 해.",
               "quoteEn": "Just keep quiet and admire my figure.",
               "quoteDe": "Sei einfach still und bewundere meine Figur.",
-              "quoteJp": "黙ってこの体でも眺めてなさい。"
+              "quoteJp": "黙ってこの体でも眺めてなさい。",
+              "quoteBox": [
+                [
+                  20.2,
+                  17.2,
+                  43.4,
+                  28.4
+                ]
+              ]
             },
             {
               "id": "c-efd900884b55",
@@ -33924,7 +36240,15 @@
               "quote": "감히 누굴 건드려!? 나, 모르페아야!",
               "quoteEn": "How dare you touch me!? I'm Morpheia!",
               "quoteDe": "Wie kannst du es wagen, mich anzufassen!? Ich bin Morpheia!",
-              "quoteJp": "よくも触ったわね!? 私はモルフェアよ!"
+              "quoteJp": "よくも触ったわね!? 私はモルフェアよ!",
+              "quoteBox": [
+                [
+                  61.4,
+                  17.0,
+                  94.2,
+                  25.4
+                ]
+              ]
             },
             {
               "id": "c-ec0451ae4c4c",
