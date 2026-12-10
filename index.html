@@ -635,6 +635,13 @@
   .hf-m.emblem{ transform:none; } .hf-m.emblem svg{ display:block; width:100%; height:100%; overflow:visible; }
   .hf-m.copy b{ font-weight:inherit; margin-right:.16em; }
   .hf-meta-patch{ position:absolute; display:block; }
+  .hf-m.star{ transform:none; --star:#000; } .hf-m.star svg{ display:block; width:100%; height:100%; } .hf-m.star polygon{ fill:var(--star); }
+  .hf-m.big{ letter-spacing:-.04em; }
+  .hf-m.hit{ z-index:1; }
+  .hf[data-meta="art"] .hf-m.big{ -webkit-text-stroke:.08em var(--el-edge); paint-order:stroke fill; text-shadow:none; }
+  .hf[data-meta="art"] .hf-m.star{ --star:var(--el-edge); } .hf[data-meta="art"] .hf-m.hit{ text-shadow:none; }
+  .hf[data-meta="light"] .hf-m.big{ -webkit-text-stroke:.08em #fff; }
+  .hf[data-meta="light"] .hf-m.star{ --star:#fff; } .hf[data-meta="light"] .hf-m.hit{ -webkit-text-stroke:0; }
   .hf[data-meta="art"] .hf-m{ text-shadow:0 .05em .2em rgba(0,0,0,.4); }
   .hf[data-meta="art"] .hf-m.badge{ color:var(--el-edge); text-shadow:none; }
   .hf[data-meta="light"] .hf-m{ color:var(--el-edge); -webkit-text-stroke:.16em #fff; paint-order:stroke fill; }
@@ -1308,8 +1315,9 @@ const HOLO_PILLS = {
   '체인':'#7a0a18','크레딧':'#a87606','레벨링크':'#468c32','믹스':'#8a5aa8','포지션':'#24385c',
   '커넥트':'#a5521c','서포트':'#7d6e5e','전선구축':'#8a5e36','스위치':'#12808c','서약':'#fff','각성':'#111','트리거':'#fff'
 };
-// The small print along the bottom (type, number, rarity badge, copyright) and the element emblem are
-// drawn again from the frame designs - their text and vector layers - so they stay sharp at any size.
+// The small print along the bottom (type, number, rarity badge, copyright), the element emblem and the
+// cost, power and hit along the top are drawn again from the frame designs - their text and vector
+// layers - so they stay sharp at any size.
 // Positions are design pixels of one face (cards 591 x 823, upright leaders 823 x 591): x/y is the start
 // (or the centre) of the text, cover is the part of the scan that is wiped before the new print goes on.
 const HOLO_TYPES = { '유닛':'UNIT', '스킬':'SKILL', '아이템':'ITEM', '리더':'LEADER' };
@@ -1318,9 +1326,13 @@ const HOLO_COPYRIGHT = {
   '이터널 리턴':'NIMBLE NEURON CORP.', '브라운더스트2':'NEOWIZ & GAMFS N', '블루 아카이브':'NEXON Games'
 };
 const HOLO_META = {
-  card:  { w:591, h:823, type:{x:19.2, y:769.5, s:20}, num:{x:19.5, y:799.5, s:16}, badge:{x:106, y:790, w:27, h:17, r:5},
+  card:  { w:591, h:823, cost:{x:37, y:49.5, s:74}, power:{x:517.5, y:42, s:50}, hit:{x:547.5, y:40, s:36},
+           star:{x:519, y:13, w:55, h:55, outer:'547,15 552.6,24.9 547.7,40.2 563,35.3 573,41 563,46.6 547.7,41.7 552.6,57 547,67 541.3,56.9 546.2,41.7 531,46.6 521,41 531,35.3 546.2,40.2 541.3,24.9',
+                 inner:'565,23 550.6,41 565,59 547,44.6 529,59 543.4,41 529,23 547,37.4'},
+           type:{x:19.2, y:769.5, s:20}, num:{x:19.5, y:799.5, s:16}, badge:{x:106, y:790, w:27, h:17, r:5},
            copy:{x:295.5, y:800.5, s:12.5}, el:{x:550.5, y:730.5, w:40, h:43},
-           cover:{ type:[14,757,78,786], num:[14,788,142,812], copy:[208,788,384,812], el:[527,702,582,758] } },
+           cover:{ type:[14,757,78,786], num:[14,788,142,812], copy:[208,788,384,812], el:[527,702,582,758],
+                   cost:[8,16,68,84], power:[398,16,517,68], hit:[517,11,577,70] } },
   leader:{ w:823, h:591, type:{x:15.8, y:540.5, s:20}, num:{x:16.5, y:572.5, s:16}, badge:{x:100, y:564, w:27, h:17, r:5},
            copy:{x:411.5, y:573.5, s:12.5}, el:{x:790.5, y:500.5, w:40, h:43},
            cover:{ type:[12,527,96,554], num:[12,562,142,586], copy:[330,562,494,586], el:[766,470,816,530] } }
@@ -1575,11 +1587,27 @@ class HoloCard {
     const ip = fields && fields.ip && card.stats ? card.stats[fields.ip] : '';
     const copy = HOLO_COPYRIGHT[ip];
     const emblem = HOLO_ELEMENT_ICONS[card.element];
+    const stats = card.stats || {};
+    const num = id => (id != null && stats[id] != null && stats[id] !== '-' && stats[id] !== '') ? String(stats[id]) : '';
+    const unit = card.type === '유닛';
     const parts = [];                       // what gets redrawn: [name, cover rect, draw(front)]
     const pc = (v, t)=> (v / t * 100).toFixed(3) + '%';
     const cq = px => (px / m.h * 100).toFixed(3) + 'cqh';
     const at = (d, x, y)=>{ d.style.left = pc(x, m.w); d.style.top = pc(y, m.h); };
     const text = (str, o, cls)=>{ const d = document.createElement('div'); d.className = 'hf-m '+cls; d.textContent = str; at(d, o.x, o.y); d.style.fontSize = cq(o.s); return d; };
+    if(!leader){
+      const cost = num(fields.cost), power = num(fields.power), hit = num(fields.hit);
+      if(cost) parts.push(['cost', f=>f.appendChild(text(cost, cost.length > 1 ? {...m.cost, x:46, s:52} : m.cost, 'c big')), cost.length > 1 ? [6,16,90,84] : null]);
+      if(unit && power && power !== '0') parts.push(['power', f=>{
+        const d = text(power, m.power, 'l big'); d.style.left = ''; d.style.right = pc(m.w - m.power.x, m.w); f.appendChild(d);
+      }]);
+      if(unit && hit && hit !== '0') parts.push(['hit', f=>{
+        const st = m.star, d = document.createElement('div');
+        d.className = 'hf-m star'; at(d, st.x, st.y); d.style.width = pc(st.w, m.w); d.style.height = pc(st.h, m.h);
+        d.innerHTML = '<svg viewBox="'+st.x+' '+st.y+' '+st.w+' '+st.h+'"><polygon points="'+st.outer+'"/><polygon points="'+st.inner+'"/></svg>';
+        f.appendChild(d); f.appendChild(text(hit, m.hit, 'c hit'));
+      }]);
+    }
     if(type) parts.push(['type', f=>f.appendChild(text(type, m.type, 'l'))]);
     if(card.number || abbr) parts.push(['num', f=>{
       if(card.number) f.appendChild(text(card.number, m.num, 'l'));
@@ -1612,8 +1640,8 @@ class HoloCard {
       if(sideways) ctx.setTransform(0, -1, 1, 0, 0, w);
       ctx.drawImage(img, 0, 0);
       const sx = cv.width / m.w, sy = cv.height / m.h;
-      patches = parts.map(([name])=>{
-        const r = m.cover[name];
+      patches = parts.map(([name, , wide])=>{
+        const r = wide || m.cover[name];
         const x0 = Math.max(2, Math.floor(r[0]*sx)), x1 = Math.min(cv.width-2, Math.ceil(r[2]*sx));
         const y0 = Math.max(0, Math.floor(r[1]*sy)), y1 = Math.min(cv.height, Math.ceil(r[3]*sy));
         const pw = x1 - x0, ph = y1 - y0;
