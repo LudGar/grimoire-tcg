@@ -628,6 +628,17 @@
     background-size:calc(100% - var(--cut)) var(--t), var(--t) calc(100% - var(--cut)), calc(100% - var(--cut)) var(--t), var(--t) calc(100% - var(--cut)), var(--cut) var(--cut), var(--cut) var(--cut);
     background-position:0 0, 100% 100%, 100% 100%, 0 0, 100% 0, 0 100%;
   }
+  /* bottom print redrawn from the design: type, number, rarity badge, copyright, element emblem */
+  .hf-m{ position:absolute; line-height:1; white-space:nowrap; color:#fff; letter-spacing:0; }
+  .hf-m.c{ transform:translate(-50%,-54%); } .hf-m.l{ transform:translateY(-54%); }
+  .hf-m.badge{ display:flex; align-items:center; justify-content:center; box-sizing:border-box; transform:none; background:#fff; color:#0e0c0c; }
+  .hf-m.emblem{ transform:none; } .hf-m.emblem svg{ display:block; width:100%; height:100%; overflow:visible; }
+  .hf-m.copy b{ font-weight:inherit; margin-right:.16em; }
+  .hf-meta-patch{ position:absolute; display:block; }
+  .hf[data-meta="art"] .hf-m{ text-shadow:0 .05em .2em rgba(0,0,0,.4); }
+  .hf[data-meta="art"] .hf-m.badge{ color:var(--el-edge); text-shadow:none; }
+  .hf[data-meta="light"] .hf-m{ color:var(--el-edge); -webkit-text-stroke:.16em #fff; paint-order:stroke fill; }
+  .hf[data-meta="light"] .hf-m.badge{ background:var(--el-edge); color:#fff; -webkit-text-stroke:0; }
   .hf-icon svg{ height:1.1em; width:auto; vertical-align:-.18em; margin:0 .12em; }
 
   /* ---- name and affiliation bars ---- */
@@ -1297,6 +1308,28 @@ const HOLO_PILLS = {
   '체인':'#7a0a18','크레딧':'#a87606','레벨링크':'#468c32','믹스':'#8a5aa8','포지션':'#24385c',
   '커넥트':'#a5521c','서포트':'#7d6e5e','전선구축':'#8a5e36','스위치':'#12808c','서약':'#fff','각성':'#111','트리거':'#fff'
 };
+// The small print along the bottom (type, number, rarity badge, copyright) and the element emblem are
+// drawn again from the frame designs - their text and vector layers - so they stay sharp at any size.
+// Positions are design pixels of one face (cards 591 x 823, upright leaders 823 x 591): x/y is the start
+// (or the centre) of the text, cover is the part of the scan that is wiped before the new print goes on.
+const HOLO_TYPES = { '유닛':'UNIT', '스킬':'SKILL', '아이템':'ITEM', '리더':'LEADER' };
+const HOLO_COPYRIGHT = {
+  '승리의 여신: 니케':'SHIFT UP Corp.', '스텔라 블레이드':'SHIFT UP Corp.', '에픽세븐':'Smilegate',
+  '이터널 리턴':'NIMBLE NEURON CORP.', '브라운더스트2':'NEOWIZ & GAMFS N', '블루 아카이브':'NEXON Games'
+};
+const HOLO_META = {
+  card:  { w:591, h:823, type:{x:19.2, y:769.5, s:20}, num:{x:19.5, y:799.5, s:16}, badge:{x:106, y:790, w:27, h:17, r:5},
+           copy:{x:295.5, y:800.5, s:12.5}, el:{x:550.5, y:730.5, w:40, h:43},
+           cover:{ type:[14,757,78,786], num:[14,788,142,812], copy:[208,788,384,812], el:[527,702,582,758] } },
+  leader:{ w:823, h:591, type:{x:15.8, y:540.5, s:20}, num:{x:16.5, y:572.5, s:16}, badge:{x:100, y:564, w:27, h:17, r:5},
+           copy:{x:411.5, y:573.5, s:12.5}, el:{x:790.5, y:500.5, w:40, h:43},
+           cover:{ type:[12,527,96,554], num:[12,562,142,586], copy:[330,562,494,586], el:[766,470,816,530] } }
+};
+// the icon shapes are drawn on a 100 x 100 grid and stretched to the emblem's own proportions
+function holoIconSvg(icon){
+  const h = parseFloat(icon.viewBox.split(' ')[3]) || 100;
+  return '<svg viewBox="'+icon.viewBox+'"><g transform="scale(1 '+(h/100)+')">'+icon.shapes.map(sh=>'<path d="'+sh.d+'" fill="'+sh.fill+'"/>').join('')+'</g></svg>';
+}
 const HOLO_TAG_EXTRA = { '각성':{en:'Awaken',de:'Erwachen',jp:'覚醒'}, '트리거':{en:'Trigger',de:'Trigger',jp:'トリガー'} };
 
 class HoloCard {
@@ -1445,7 +1478,9 @@ class HoloCard {
         if(this._destroyed || key!==this._key) return;
         this.artEl.style.backgroundImage = 'url("'+src+'")';
         this._layout = card.type==='리더' ? (this._isStacked(img, rarity) ? 'stacked' : 'sideways') : 'card';
-        this._buildText(card, style.auto ? this._readStyle(img, style, card.element, this._layout==='sideways') : style, fields, src, l, terms);
+        const look = style.auto ? this._readStyle(img, style, card.element, this._layout==='sideways') : style;
+        this._buildText(card, look, fields, src, l, terms);
+        if(!this.tile) this._buildMeta(card, rarity, look, fields, img);
         this.cardEl.classList.add('holo-ready');
         this._applyPrefs();
       };
@@ -1528,6 +1563,89 @@ class HoloCard {
       trigger: style.desc==='art' ? 'line' : 'fill',
       // common and rare units and skills have a fixed text box
       boxed: style.desc==='box' && !item, src});
+  }
+  // type, number, rarity badge, copyright and element emblem, redrawn over the wiped scan
+  _buildMeta(card, rarity, style, fields, img){
+    const leader = card.type === '리더';
+    const sideways = leader && this._layout === 'sideways';
+    if(leader && !sideways) return;
+    const m = HOLO_META[leader ? 'leader' : 'card'];
+    const abbr = rarity && rarity.abbr;
+    const type = HOLO_TYPES[card.type];
+    const ip = fields && fields.ip && card.stats ? card.stats[fields.ip] : '';
+    const copy = HOLO_COPYRIGHT[ip];
+    const emblem = HOLO_ELEMENT_ICONS[card.element];
+    const parts = [];                       // what gets redrawn: [name, cover rect, draw(front)]
+    const pc = (v, t)=> (v / t * 100).toFixed(3) + '%';
+    const cq = px => (px / m.h * 100).toFixed(3) + 'cqh';
+    const at = (d, x, y)=>{ d.style.left = pc(x, m.w); d.style.top = pc(y, m.h); };
+    const text = (str, o, cls)=>{ const d = document.createElement('div'); d.className = 'hf-m '+cls; d.textContent = str; at(d, o.x, o.y); d.style.fontSize = cq(o.s); return d; };
+    if(type) parts.push(['type', f=>f.appendChild(text(type, m.type, 'l'))]);
+    if(card.number || abbr) parts.push(['num', f=>{
+      if(card.number) f.appendChild(text(card.number, m.num, 'l'));
+      if(abbr){
+        const b = m.badge, d = document.createElement('div');
+        d.className = 'hf-m badge'; at(d, b.x, b.y);
+        d.style.width = pc(b.w, m.w); d.style.height = pc(b.h, m.h); d.style.borderRadius = '0 '+cq(b.r)+' 0 '+cq(b.r);
+        d.style.fontSize = cq(abbr.length === 1 ? 16 : abbr.length === 2 ? 13 : 10);
+        d.textContent = abbr; f.appendChild(d);
+      }
+    }]);
+    if(copy) parts.push(['copy', f=>{
+      const d = text('', m.copy, 'c copy'); d.innerHTML = '<b>\u00a9</b>'; d.appendChild(document.createTextNode(copy)); f.appendChild(d);
+    }]);
+    if(emblem) parts.push(['el', f=>{
+      const e = m.el, d = document.createElement('div');
+      d.className = 'hf-m emblem'; at(d, e.x - e.w/2, e.y - e.h/2);
+      d.style.width = pc(e.w, m.w); d.style.height = pc(e.h, m.h);
+      d.innerHTML = holoIconSvg(emblem); f.appendChild(d);
+    }]);
+    if(!parts.length) return;
+
+    // the scan, upright; each cover is its own rows stretched across the gap, so bars and artwork carry on
+    let patches;
+    try{
+      const w = img.naturalWidth, h = img.naturalHeight;
+      const cv = document.createElement('canvas');
+      cv.width = sideways ? h : w; cv.height = sideways ? w : h;
+      const ctx = cv.getContext('2d', {willReadFrequently:true});
+      if(sideways) ctx.setTransform(0, -1, 1, 0, 0, w);
+      ctx.drawImage(img, 0, 0);
+      const sx = cv.width / m.w, sy = cv.height / m.h;
+      patches = parts.map(([name])=>{
+        const r = m.cover[name];
+        const x0 = Math.max(2, Math.floor(r[0]*sx)), x1 = Math.min(cv.width-2, Math.ceil(r[2]*sx));
+        const y0 = Math.max(0, Math.floor(r[1]*sy)), y1 = Math.min(cv.height, Math.ceil(r[3]*sy));
+        const pw = x1 - x0, ph = y1 - y0;
+        const src = ctx.getImageData(x0-2, y0, pw+4, ph).data;
+        const out = new ImageData(pw, ph), o = out.data, stride = (pw+4)*4;
+        for(let y=0; y<ph; y++){
+          const row = y*stride, rEnd = row + (pw+2)*4;
+          for(let x=0; x<pw; x++){
+            const t = (x + .5) / pw;
+            for(let c=0; c<4; c++){
+              const a = (src[row+c] + src[row+4+c]) / 2, b = (src[rEnd+c] + src[rEnd+4+c]) / 2;
+              o[(y*pw+x)*4+c] = a + (b - a) * t;
+            }
+          }
+        }
+        const pcv = document.createElement('canvas'); pcv.width = pw; pcv.height = ph;
+        pcv.getContext('2d').putImageData(out, 0, 0);
+        pcv.className = 'hf-meta-patch';
+        pcv.style.cssText = 'left:'+(x0/cv.width*100).toFixed(3)+'%;top:'+(y0/cv.height*100).toFixed(3)+'%;width:'+(pw/cv.width*100).toFixed(3)+'%;height:'+(ph/cv.height*100).toFixed(3)+'%';
+        return pcv;
+      });
+    }catch(e){ return; }                   // a scan the page may not read: leave it as printed
+
+    const mk = parent => {
+      const f = document.createElement('div'); f.className = 'hf'; f.dataset.kind = leader ? 'leader' : 'card';
+      f.dataset.meta = style.bars === 'light' ? 'light' : (style.desc === 'art' ? 'art' : 'dark');
+      f.style.cssText = sideways ? 'left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(90deg)' : 'left:0;width:100%;top:0;height:100%';
+      parent.appendChild(f); return f;
+    };
+    const back = mk(this.backEl), front = mk(this.frontEl);
+    patches.forEach(p=>back.appendChild(p));
+    parts.forEach(([, draw])=>draw(front));
   }
   // where the drawn-in quote sits (boxes in % of the face) and its translation, one piece per box
   _quoteSpec(card, l, text){
@@ -1632,7 +1750,7 @@ class HoloCard {
         if(m && !m[1].trim() && lineIndex===deckRule && !elementDone && icon){
           elementDone = true;
           const s = el('hf-icon', parent, 'span');
-          s.innerHTML = '<svg viewBox="'+icon.viewBox+'">'+icon.shapes.map(sh=>'<path d="'+sh.d+'" fill="'+sh.fill+'"/>').join('')+'</svg>';
+          s.innerHTML = holoIconSvg(icon);
           return;
         }
         parent.appendChild(document.createTextNode(part));
@@ -3334,7 +3452,7 @@ class Component extends DCLogic {
   // what HoloCard.renderCard needs to draw one card of this system
   holoArgs(card, sys){
     const fieldId=(label)=>{ const f=(this.layoutOf(sys)||[]).find(x=>(x.label||'').toLowerCase()===label.toLowerCase()); return f?f.id:null; };
-    const fields={ cost:fieldId('Cost'), power:fieldId('Power'), hit:fieldId('Hit'), affiliation:fieldId('Affiliation'), keyword:fieldId('Keyword') };
+    const fields={ cost:fieldId('Cost'), power:fieldId('Power'), hit:fieldId('Hit'), affiliation:fieldId('Affiliation'), keyword:fieldId('Keyword'), ip:fieldId('IP') };
     let urls=null;
     if(card.image){
       const hasHost=sys&&sys.imageBaseUrl;
