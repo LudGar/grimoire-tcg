@@ -1330,10 +1330,14 @@ class HoloCard {
 
     const tools = el('holo-tools', wrap);
     const btn = (icon, fn)=>{ const b=el('', tools, 'button'); b.type='button'; el('fa-solid '+icon, b, 'i'); b.addEventListener('click', fn); return b; };
+    if(this.big) this.btnPrev = btn('fa-chevron-left', ()=>this.onStep && this.onStep(-1));
     this.btnText = btn('fa-language', ()=>{ HoloCard.prefs.text = !HoloCard.prefs.text; this._applyPrefs(); });
     this.btnMotion = btn('fa-pause', ()=>{ HoloCard.prefs.motion = !HoloCard.prefs.motion; this._applyPrefs(); });
     this.btnRotate = btn('fa-rotate', ()=>{ this._upright = !this._upright; this._applyPrefs(); });
-    if(this.big) this.btnClose = btn('fa-xmark', ()=>this.onClose && this.onClose());
+    if(this.big){
+      this.btnClose = btn('fa-xmark', ()=>this.onClose && this.onClose());
+      this.btnNext = btn('fa-chevron-right', ()=>this.onStep && this.onStep(1));
+    }
     else this.btnBig = btn('fa-expand', ()=>this._openBig());
   }
   _applyPrefs(){
@@ -1356,19 +1360,47 @@ class HoloCard {
     const overlay = document.createElement('div'); overlay.className = 'holo-overlay';
     document.body.appendChild(overlay);
     const big = new HoloCard(overlay, {big:true});
+    const ctl = { big, overlay, owner:this };
     const close = ()=>{
       window.removeEventListener('keydown', onKey, true);
-      big.destroy(); overlay.remove(); this._overlay = null;
-      if(!this._destroyed) this._applyPrefs();
+      big.destroy(); overlay.remove();
+      const o = ctl.owner; ctl.owner = null;
+      if(o){ o._overlay = null; if(!o._destroyed) o._applyPrefs(); }
+      if(HoloCard.orphan === ctl) HoloCard.orphan = null;
       HoloCard.big = null; if(HoloCard.onBig) HoloCard.onBig();
     };
-    const onKey = e=>{ if(e.key==='Escape'){ e.stopPropagation(); close(); } };
+    // the card window behind steps to the next card; this overlay is handed on to its new holo card
+    const step = dir=>{
+      if(!HoloCard.canStep || !HoloCard.stepFn || !HoloCard.canStep(dir)) return;
+      HoloCard.handOff = true;
+      clearTimeout(HoloCard._handTimer);
+      HoloCard._handTimer = setTimeout(()=>{ HoloCard.handOff = false; if(HoloCard.orphan === ctl) close(); }, 800);
+      HoloCard.stepFn(dir);
+    };
+    const onKey = e=>{
+      if(e.key==='Escape'){ e.stopPropagation(); close(); }
+      else if((e.key==='ArrowLeft' || e.key==='ArrowRight') && big.onStep && !(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)){
+        e.preventDefault(); e.stopPropagation(); step(e.key==='ArrowLeft' ? -1 : 1);
+      }
+    };
     big.onClose = close;
+    if(!this.tile) big.onStep = step;
+    ctl.close = close;
     overlay.addEventListener('click', e=>{ if(e.target===overlay || e.target===overlay.firstChild) close(); });
     window.addEventListener('keydown', onKey, true);
-    this._overlay = { close };
+    this._overlay = ctl;
     big.renderCard(...this._args);
-    HoloCard.big = this._overlay; if(HoloCard.onBig) HoloCard.onBig();
+    big._navUpdate();
+    HoloCard.big = ctl; if(HoloCard.onBig) HoloCard.onBig();
+  }
+  _navUpdate(){
+    if(!this.big || !this.btnPrev) return;
+    const has = !!(this.onStep && HoloCard.canStep);
+    [[this.btnPrev,-1],[this.btnNext,1]].forEach(([b,d])=>{
+      b.style.display = has ? '' : 'none';
+      b.disabled = has && !HoloCard.canStep(d);
+      b.style.opacity = b.disabled ? '.35' : '';
+    });
   }
   // card: the Grimoire card object. rarity: {abbr,color,name}. fields: {cost,power,hit,
   // affiliation,keyword} field-id map for this system's cardLayout. artUrls: {primary,fallback}
@@ -1376,6 +1408,12 @@ class HoloCard {
   // Called again on every app re-render, so it does nothing when nothing changed.
   renderCard(card, rarity, fields, artUrls, lang, terms, labels){
     this._args = [card, rarity, fields, artUrls, lang, terms, labels];
+    const orph = HoloCard.orphan;
+    if(orph && !this.big && !this.tile && !this._overlay){
+      HoloCard.orphan = null; clearTimeout(HoloCard._handTimer);
+      orph.owner = this; this._overlay = orph;
+      orph.big.renderCard(...this._args); orph.big._navUpdate();
+    }
     const l = lang || 'ko';
     const url = artUrls && artUrls.primary;
     const key = JSON.stringify([card.id, rarity && rarity.abbr, l, url]);
@@ -1383,6 +1421,7 @@ class HoloCard {
       this.btnText.title = labels.text; this.btnMotion.title = labels.motion; this.btnRotate.title = labels.rotate;
       if(this.btnBig) this.btnBig.title = labels.enlarge;
       if(this.btnClose) this.btnClose.title = labels.close;
+      if(this.btnPrev){ this.btnPrev.title = labels.prev; this.btnNext.title = labels.next; }
     }
     if(key === this._key) return;
     this._key = key;
@@ -1789,7 +1828,11 @@ class HoloCard {
   }
   destroy(){
     this._destroyed = true;
-    if(this._overlay) this._overlay.close();
+    if(this._overlay){
+      const c = this._overlay;
+      if(HoloCard.handOff){ HoloCard.handOff = false; c.owner = null; HoloCard.orphan = c; this._overlay = null; }
+      else c.close();
+    }
     if(this._raf) cancelAnimationFrame(this._raf);
     if(this._ro) this._ro.disconnect();
     if(this._cleanup) this._cleanup();
@@ -2376,6 +2419,8 @@ class Component extends DCLogic {
       if(this.state.sheet||/^(INPUT|SELECT|TEXTAREA)$/.test((e.target&&e.target.tagName)||'')) return;
       e.preventDefault(); this.undo();
     });
+    HoloCard.stepFn=(d)=>this.stepCard(d);
+    HoloCard.canStep=(d)=>{ const m=this.state.modal; return !!(m&&m.type==='collector'&&m.seq&&m.seq[m.pos+d]); };
     window.addEventListener('keydown',(e)=>{
       if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return;
       const m=this.state.modal; if(!m||m.type!=='collector'||!m.seq) return;
@@ -3295,7 +3340,7 @@ class Component extends DCLogic {
       const hasHost=sys&&sys.imageBaseUrl;
       urls={ primary: hasHost?(sys.imageBaseUrl.replace(/\/+$/,'')+'/'+this.cleanImageFilename(card.image)):card.image, fallback: card.image };
     }
-    const labels={ text:this.t('holoText'), motion:this.t('holoMotion'), rotate:this.t('holoRotate'), enlarge:this.t('holoEnlarge'), close:this.t('holoClose') };
+    const labels={ text:this.t('holoText'), motion:this.t('holoMotion'), rotate:this.t('holoRotate'), enlarge:this.t('holoEnlarge'), close:this.t('holoClose'), prev:this.t('prevW'), next:this.t('nextW') };
     return [card, this.rarityById(sys,card.rarityId), fields, urls, this.state.lang, sys.terms, labels];
   }
   // list and binder tiles: the plain scan, with the holo face over it when that is switched on
