@@ -610,7 +610,7 @@
   .hf[data-kind="leader"][data-desc="art"] .hf-desc{ left:1.46%; right:1.46%; padding:.9cqh 1.5cqw .4cqh; }
   .hf-line{ margin:0 0 .12em; }
   .hf-tags{ display:flex; flex-wrap:wrap; gap:.3em; margin:0 0 .2em; }
-  .hf-pill{ display:inline-block; vertical-align:.07em; padding:0 .34em; margin-right:.45em; border-radius:.2em; font-size:.82em; line-height:1.34; color:#fff; background:var(--pill,#555); letter-spacing:0; -webkit-text-stroke:0; }
+  .hf-pill{ display:inline-block; vertical-align:.07em; padding:0 .39em; margin-right:.45em; border-radius:.27em; font-size:.82em; line-height:1.5; color:#fff; background:var(--pill,#555); letter-spacing:0; -webkit-text-stroke:0; }
   .hf-tags .hf-pill{ margin-right:0; }
   .hf-pill.vow{ background:#fff; color:#111; box-shadow:inset 0 0 0 1px #111; }
   /* trigger box: two opposite corners cut off, filled on plain cards and outlined on full art */
@@ -637,6 +637,9 @@
   .hf-meta-patch{ position:absolute; display:block; }
   .hf-m.star{ transform:none; --star:#000; } .hf-m.star svg{ display:block; width:100%; height:100%; } .hf-m.star polygon{ fill:var(--star); }
   .hf-m.big{ letter-spacing:-.04em; }
+  .hf-m.lvl{ letter-spacing:-.09em; }
+  .hf[data-meta="light"] .hf-m.lvl{ -webkit-text-stroke:.08em #fff; }
+  .hf.hf-anl .hf-m.lvl{ color:#f2a81d; }
   .hf-m.hit{ z-index:1; }
   .hf[data-meta="art"] .hf-m.big{ -webkit-text-stroke:.08em var(--el-edge); paint-order:stroke fill; text-shadow:none; }
   .hf[data-meta="art"] .hf-m.star{ --star:var(--el-edge); } .hf[data-meta="art"] .hf-m.hit{ text-shadow:none; }
@@ -1334,8 +1337,8 @@ const HOLO_META = {
            cover:{ type:[14,757,78,786], num:[14,788,142,812], copy:[208,788,384,812], el:[527,702,582,758],
                    cost:[8,16,68,84], power:[398,16,517,68], hit:[517,11,577,70] } },
   leader:{ w:823, h:591, type:{x:15.8, y:540.5, s:20}, num:{x:16.5, y:572.5, s:16}, badge:{x:100, y:564, w:27, h:17, r:5},
-           copy:{x:411.5, y:573.5, s:12.5}, el:{x:790.5, y:500.5, w:40, h:43},
-           cover:{ type:[12,527,96,554], num:[12,562,142,586], copy:[330,562,494,586], el:[766,470,816,530] } }
+           copy:{x:411.5, y:573.5, s:12.5}, el:{x:790.5, y:500.5, w:40, h:43}, level:{x:751, y:33, s:50},
+           cover:{ type:[12,527,96,554], num:[12,562,142,586], copy:[330,562,494,586], el:[766,470,816,530], level:[678,6,821,60] } }
 };
 // the icon shapes are drawn on a 100 x 100 grid and stretched to the emblem's own proportions
 function holoIconSvg(icon){
@@ -1608,6 +1611,7 @@ class HoloCard {
         f.appendChild(d); f.appendChild(text(hit, m.hit, 'c hit'));
       }]);
     }
+    if(leader) parts.push(['level', f=>f.appendChild(text('LEVEL', m.level, 'c lvl'))]);
     if(type) parts.push(['type', f=>f.appendChild(text(type, m.type, 'l'))]);
     if(card.number || abbr) parts.push(['num', f=>{
       if(card.number) f.appendChild(text(card.number, m.num, 'l'));
@@ -1668,6 +1672,7 @@ class HoloCard {
     const mk = parent => {
       const f = document.createElement('div'); f.className = 'hf'; f.dataset.kind = leader ? 'leader' : 'card';
       f.dataset.meta = style.bars === 'light' ? 'light' : (style.desc === 'art' ? 'art' : 'dark');
+      if(abbr === 'ANL') f.classList.add('hf-anl');
       f.style.cssText = sideways ? 'left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(90deg)' : 'left:0;width:100%;top:0;height:100%';
       parent.appendChild(f); return f;
     };
