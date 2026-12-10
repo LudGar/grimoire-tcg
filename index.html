@@ -2398,11 +2398,16 @@ class Component extends DCLogic {
   priceOf(c){ const p=this.state.prices; return p&&p.cards?p.cards[c.id]:null; }
 
   // ---------- estimated prices ----------
-  // A card of an everyday rarity without listings is valued like its neighbours: the middle price
-  // of that rarity in its own set, or else in the same kind of set. The middle price keeps single
-  // wild listings out. Parallel commons and rares have no listings anywhere, so they are valued one
-  // step up. Chase cards and promos differ too much from card to card to guess.
-  static ESTIMATE_LIKE = {L:'L',C:'C',CC:'R',R:'R',RR:'SR',SR:'SR',UR:'UR'};
+  // A card without listings still gets a value. First choice: the same card (number and rarity) in
+  // another set that has listings. Otherwise it is valued like its neighbours: the middle price of
+  // that rarity in its own set, or else in the same kind of set, or else in every set. The middle
+  // price keeps single wild listings out. Parallel commons and rares have no listings anywhere, so
+  // they are valued one step up. Chase cards (special, signature, anniversary ...) differ a lot
+  // from card to card, so their estimate is only a rough guide. Promos are left out on purpose.
+  // A rarity that is not listed below (a future one) is valued like itself: the middle price of
+  // its listed cards. The estimates are worked out again from the price file every time the page
+  // loads it, so a new run (or a new card in the card list) changes them without any other step.
+  static ESTIMATE_LIKE = {L:'L',SPL:'SPL',SBL:'SBL',SSL:'SSL',ANL:'ANL',C:'C',CC:'R',R:'R',RR:'SR',SR:'SR',UR:'UR',SPR:'SPR',SBR:'SBR',SSR:'SSR'};
   static ESTIMATE_MIN = 3; // listed cards a set needs before its own prices are trusted
   static median(list){ const s=[...list].sort((a,b)=>a-b), m=s.length>>1; return s.length%2?s[m]:(s[m-1]+s[m])/2; }
   estimates(){
@@ -2416,23 +2421,32 @@ class Component extends DCLogic {
     const abbrOf=(c)=>{ const r=rarity.get(c.rarityId); return r?String(r.abbr||'').toUpperCase():''; };
     const listed=(c)=>{ const p=prices.cards[c.id]; return p&&p.count?p:null; };
     // listed prices per set and rarity; alternate arts share one search, so count a number once
-    const pool=new Map(), seen=new Set();
+    // (twin: the same number and rarity printed in another set; world: every set together)
+    const pool=new Map(), seen=new Set(), world=new Map(), twin=new Map();
     sys.expansions.forEach(e=>e.cards.forEach(c=>{
       const p=listed(c); if(!p||(p.currency&&p.currency!==currency)) return;
-      const key=e.id+'|'+abbrOf(c), once=key+'|'+(c.number||c.id); if(seen.has(once)) return; seen.add(once);
+      const ab=abbrOf(c), tk=(c.number||c.id)+'|'+ab; if(c.number&&!twin.has(tk)) twin.set(tk,p);
+      const key=e.id+'|'+ab, once=key+'|'+(c.number||c.id); if(seen.has(once)) return; seen.add(once);
       if(!pool.has(key)) pool.set(key,[]); pool.get(key).push(p.median);
+      if(!world.has(ab)) world.set(ab,new Map());
+      if(!world.get(ab).has(tk)) world.get(ab).set(tk,p.median);
     }));
     const middles=(sets,like)=>sets.map(e=>pool.get(e.id+'|'+like)).filter(v=>v&&v.length>=MIN).map(median);
     const typical=(exp,like)=>{
       const own=middles([exp],like); if(own.length) return own[0];
       let others=middles(sys.expansions.filter(e=>e.groupId===exp.groupId),like);
       if(!others.length) others=middles(sys.expansions,like);
-      return others.length?median(others):null;
+      if(others.length) return median(others);
+      const all=world.get(like); // too few listings per set: every listed card of the rarity
+      return all&&all.size?median([...all.values()]):null;
     };
     sys.expansions.forEach(exp=>{
       const cache={};
       exp.cards.forEach(c=>{
-        const like=Component.ESTIMATE_LIKE[abbrOf(c)]; if(!like||listed(c)) return;
+        const ab=abbrOf(c), like=Component.ESTIMATE_LIKE[ab]||(ab&&ab!=='P'?ab:null); if(!like||listed(c)) return;
+        const same=c.number&&twin.get(c.number+'|'+ab);
+        if(same){ const r0=sys.rarities.find(x=>String(x.abbr||'').toUpperCase()===ab);
+          map.set(c.id,{median:same.median,currency,estimate:true,like:r0?r0.name:ab}); return; }
         if(cache[like]===undefined) cache[like]=typical(exp,like);
         if(cache[like]==null) return;
         const r=sys.rarities.find(x=>String(x.abbr||'').toUpperCase()===like);
