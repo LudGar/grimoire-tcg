@@ -738,7 +738,7 @@
 
 <div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 600px 400px at 15% 15%,color-mix(in srgb,var(--accent-ink) 4%,transparent) 0%,transparent 70%),radial-gradient(ellipse 500px 500px at 85% 75%,color-mix(in srgb,var(--accent-ink) 3%,transparent) 0%,transparent 70%),radial-gradient(ellipse 400px 300px at 50% 95%,color-mix(in srgb,var(--accent-ink) 2%,transparent) 0%,transparent 70%);animation:ambPulse 18s ease-in-out infinite alternate"></div>
 
-<div style="position:relative;z-index:1;min-height:100vh">
+<div style="position:relative;z-index:1;min-height:100vh;visibility:{{ pageVisibility }}">
   <!-- HEADER -->
   <header class="app-header" style="position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)">
     <div class="app-head" style="max-width:1600px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
@@ -2636,6 +2636,15 @@ class Component extends DCLogic {
     this._syncing=false;
     if(this._syncAgain){ this._syncAgain=false; this.scheduleSync(); }
   }
+  // Sync is for the owner only, so visitors get no sign-in button. Opening the page
+  // once with ?sync (or being signed in) shows it in that browser from then on.
+  accountShown(){
+    const asked=new URLSearchParams(location.search).has('sync');
+    try{
+      if(asked||this.state.account) localStorage.setItem('grimoire-owner','1');
+      return localStorage.getItem('grimoire-owner')==='1';
+    }catch(e){ return asked||!!this.state.account; }
+  }
   openAccount(){ this.setState({modal:{type:'account'}, loginError:null}); }
   async submitLogin(e){
     e.preventDefault();
@@ -3364,7 +3373,7 @@ class Component extends DCLogic {
     }
     const first=systems[0]?systems[0].id:null;
     const patch={systems,collector,selectedSystemId:first,collectorSystemId:first,collectorExpansionId:this.firstExpId(systems,first),
-      ...this.savedView(systems)};
+      ...this.savedView(systems), ready:true};
     if(data.theme) patch.theme=data.theme;
     if(data.lang) patch.lang=data.lang;
     if(data.condition) patch.globalCondition=data.condition;
@@ -3518,7 +3527,9 @@ class Component extends DCLogic {
     const first = systems[0] ? systems[0].id : null;
     return {
       mode:'collector', systems, collector,
-      theme:'ledger', customTheme:this.readLocalState().customTheme||null, themeDraft:null, lang:'ko', globalCondition:'Near Mint',
+      // theme and language of the last visit, so nothing changes under your eyes once the data is in
+      theme:this.readLocalState().theme||'ledger', customTheme:this.readLocalState().customTheme||null, themeDraft:null,
+      lang:this.readLocalState().lang||'ko', globalCondition:'Near Mint', ready:false,
       selectedSystemId:first, builderTab:'system',
       collectorSystemId:first, collectorExpansionId: this.firstExpId(systems, first), collectorRarities:[],
       modal:null, form:{}, toast:null
@@ -5141,6 +5152,8 @@ class Component extends DCLogic {
         return {id,name:this.themeName(id,th),onClick:()=>this.setTheme(id),
           style:`width:18px;height:18px;border-radius:50%;padding:0;cursor:pointer;background:linear-gradient(135deg,${th.vars['--bg']} 50%,${th.vars['--accent']} 50%);border:2px solid ${act?'var(--ink)':th.vars['--line2']};opacity:${act?1:.6};transition:all .2s`};
       }),
+      // blank until the card data is in, instead of an empty "nothing to collect" page
+      pageVisibility:S.ready?'visible':'hidden',
       L:Component.I18N[S.lang]||Component.I18N.en,
       langOptions:['ko','jp','en','de'].map(id=>{ const act=S.lang===id; return {id,label:id.toUpperCase(),onClick:()=>this.setLang(id),style:"padding:0 11px;height:30px;border-radius:6px;border:none;font-size:11px;font-weight:700;letter-spacing:.06em;cursor:pointer;font-family:var(--mono);background:"+(act?'var(--raise)':'transparent')+";color:"+(act?'var(--ink)':'var(--ink3)')}; }),
       stop:(e)=>{ if(e&&e.stopPropagation)e.stopPropagation(); },
@@ -5149,7 +5162,7 @@ class Component extends DCLogic {
       openSearch:()=>this.openSearch(), searchTitle:this.t('searchW')+' ( / )',
       accountTitle:S.account?(this.t('mAccount')+' · '+this.syncStatusText()):this.t('accountTitle'),
       accountIcon:!S.account?'fa-solid fa-user':S.syncStatus==='syncing'?'fa-solid fa-rotate fa-spin':(S.syncStatus==='error'||S.syncStatus==='offline')?'fa-solid fa-triangle-exclamation':'fa-solid fa-cloud',
-      accountStyle:'background:transparent;border:1px solid var(--line);width:38px;height:38px;border-radius:8px;cursor:pointer;transition:all .2s;color:'+(!S.account?'var(--ink2)':(S.syncStatus==='error'||S.syncStatus==='offline')?'var(--danger)':'var(--ok)'),
+      accountStyle:(this.accountShown()?'':'display:none;')+'background:transparent;border:1px solid var(--line);width:38px;height:38px;border-radius:8px;cursor:pointer;transition:all .2s;color:'+(!S.account?'var(--ink2)':(S.syncStatus==='error'||S.syncStatus==='offline')?'var(--danger)':'var(--ok)'),
     };
 
     // ---- builder tabs ----
