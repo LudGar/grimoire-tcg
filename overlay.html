@@ -30,6 +30,25 @@
   .pack .sub{ top:252px; text-align:center; font-size:17px; letter-spacing:.34em; text-transform:uppercase; opacity:.8; }
   .pack .sheen{ position:absolute; inset:58px 0 0 0; background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%); background-size:300% 100%; animation:sheen 2.2s linear infinite; mix-blend-mode:overlay; }
 
+  /* a pack in the set's cover; Nivel Arena packs open at a notch in the top edge, right of the middle */
+  .pack .outline, .pack .part{ position:absolute; }
+  .pack .outline{ left:0; top:0; width:320px; height:100%; }
+  .pack .part{ overflow:hidden; }
+  .pack .face-art{ position:absolute; width:320px; background-size:100% 100%; }
+  .pack .face-art.plain{ background:linear-gradient(135deg,#3a1216,#a8434a 45%,#5a1d23 55%,#220b0d); }
+  .pack .face-art .name, .pack .face-art .sub{ position:absolute; left:0; width:100%; }
+  .pack .seal{ position:absolute; left:0; width:320px; height:18px; background:repeating-linear-gradient(90deg,rgba(255,255,255,.3) 0 2px,rgba(0,0,0,.22) 2px 5px); mix-blend-mode:overlay; }
+  .pack .nick{ position:absolute; left:0; top:0; width:320px; height:40px; background:rgba(255,255,255,.9); clip-path:polygon(270px 0,286px 36px,302px 0,296px 0,286px 25px,276px 0); }
+  .pack .gloss{ position:absolute; inset:0; background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%); background-size:300% 100%; animation:sheen 2.2s linear infinite; mix-blend-mode:overlay; }
+  .pack .mouth{ position:absolute; left:282px; width:16px; height:0; background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.75) 25%,rgba(255,236,190,.55) 45%,rgba(0,0,0,0)); }
+  .pack .flap{ position:absolute; left:288px; width:32px; height:0; transform-origin:50% 0; border-radius:0 0 5px 5px; background:linear-gradient(90deg,#8d8d99,#f1f1f6 35%,#a9a9b4 60%,#e4e4ea); box-shadow:0 4px 10px rgba(0,0,0,.45); }
+  .boxes-left{ display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-end; gap:4px; margin-top:12px; }
+  .boxes-left img{ height:48px; width:auto; }
+  .boxes-left i{ width:36px; height:48px; border-radius:4px; background:linear-gradient(135deg,#5a1d23,#c25a62 50%,#3a1216); border:1px solid rgba(255,255,255,.28); }
+  .boxes-left b{ align-self:center; font-size:13px; opacity:.75; }
+  .has-art .stack i, .has-art .waiting i{ background-image:var(--art); background-size:cover; background-position:50% 20%; }
+  .has-art .waiting i.done{ background:transparent; }
+
   .card{ position:absolute; left:0; top:0; transform-origin:50% 50%; z-index:12; }
   .card.up{ z-index:30; }
   .tilt, .inner{ position:relative; width:100%; height:100%; transform-style:preserve-3d; }
@@ -108,7 +127,7 @@
   body.live #logo.on{ opacity:var(--logo-alpha,.35); }
   .win{ position:absolute; box-sizing:border-box; border-radius:16px; background:rgba(14,8,10,.8); border:1px solid rgba(255,255,255,.12); padding:12px 14px; z-index:5; display:none; }
   .win h2{ margin:0 0 8px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; opacity:.65; }
-  #wbox{ width:250px; height:420px; text-align:center; }
+  #wbox{ width:250px; min-height:200px; padding-bottom:16px; text-align:center; }
   #wshow{ width:760px; height:228px; }
   #wpiles{ width:1270px; height:222px; }
   #wspares{ width:280px; height:222px; text-align:center; }
@@ -161,7 +180,13 @@
   #settings p{ margin:14px 0 0; font-size:12px; opacity:.65; line-height:1.5; }
   .top{ display:flex; justify-content:space-between; align-items:center; }
 
-  #banner.finale{ bottom:auto; top:360px; }
+  #banner.finale{ bottom:auto; top:360px; transform-origin:50% 50%; }
+  /* the chosen scale: --s for what goes with the cards and windows, --ui for the big texts */
+  .win, #panel, #list{ transform-origin:0 0; }
+  #banner{ scale:var(--ui,1); transform-origin:50% 100%; }
+  #total{ scale:var(--ui,1); transform-origin:50% 0; }
+  .card .tag{ scale:var(--s,1); transform-origin:50% 0; }
+  .card .fresh{ scale:var(--s,1); transform-origin:0 0; }
   #banner.finale .n{ font-size:60px; }
   @keyframes sheen{ from{ background-position:120% 0; } to{ background-position:-120% 0; } }
   @keyframes drift{ from{ background-position:0 0,17px 23px; } to{ background-position:57px 71px,-26px 60px; } }
@@ -202,6 +227,7 @@
     scale = Math.min(innerWidth / 1600, innerHeight / 900);
     stage.style.transform = 'scale(' + scale + ')';
     $('fx').width = innerWidth; $('fx').height = innerHeight;
+    $('settings').style.zoom = $('cog').style.zoom = Math.max(1, scale);
   }
   addEventListener('resize', fit); fit();
 
@@ -239,16 +265,17 @@
     g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + dur + 0.05);
   }
-  function noise(dur, vol, freq){
+  function noise(dur, vol, freq, at){
     var c = ac(); if (!c) return;
     var n = Math.floor(c.sampleRate * dur), buf = c.createBuffer(1, n, c.sampleRate), d = buf.getChannelData(0);
     for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / n);
     var s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
     s.buffer = buf; f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 0.8; g.gain.value = vol * VOL;
-    s.connect(f); f.connect(g); g.connect(c.destination); s.start();
+    s.connect(f); f.connect(g); g.connect(c.destination); s.start(c.currentTime + (at || 0));
   }
   var SOUNDS = {
     tear: function(){ noise(0.45, 0.8, 2400); },
+    zip: function(){ for (var i = 0; i < 15; i++) noise(0.07, 0.4, 1700 + i * 230, i * 0.058); },
     flip: function(){ noise(0.09, 0.45, 3600); },
     1: function(){ tone(880, 0, 0.35, 0.2); tone(1320, 0.08, 0.45, 0.18); },
     2: function(){ [660, 880, 1109, 1319].forEach(function(f, i){ tone(f, i * 0.09, 0.7, 0.2); }); },
@@ -288,11 +315,11 @@
   var SIDE = q.get('list') === 'left' ? 'left' : 'right', LIST = q.get('list') !== '0', PANEL = q.get('panel') !== '0';
   var BOX = 300, EDGE = 16, TOP = 56;                    // width, margin, first row below the list title
   var listEl = $('list'), rowsEl = listEl.querySelector('.rows'), panelEl = $('panel');
-  var listX = 0;
+  var listX = 0, S = 1;                                  // S is the chosen scale
   function placeSides(){
-    listX = SIDE === 'left' ? EDGE : 1600 - EDGE - BOX;
+    listX = SIDE === 'left' ? EDGE : 1600 - EDGE - BOX * S;
     listEl.style.left = listX + 'px';
-    panelEl.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px';
+    panelEl.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX * S : EDGE) + 'px';
   }
 
   function byStrength(a, b){ return a.tier - b.tier || a.value - b.value; }
@@ -315,7 +342,7 @@
     if (skip && rows.length) y = thumb(skip).pitch;
     for (; k < rows.length; k++) {
       var r = rows[k], t = thumb(r.cards.length);
-      if (TOP + y + t.h > 880) break;
+      if (TOP + y + t.h > 880 / S) break;
       var row = make('div', 'row', rowsEl);
       row.style.top = y + 'px';
       make('em', '', row, '#' + r.pack);
@@ -335,9 +362,9 @@
     Array.prototype.forEach.call(rowsEl.children, function(row){
       var y = parseFloat(row.style.top) + by;
       row.style.top = y + 'px';
-      if (TOP + y > 880 - by) row.style.display = 'none';
+      if (TOP + y > 880 / S - by) row.style.display = 'none';
     });
-    listEl.style.height = Math.min(880, parseFloat(listEl.style.height || TOP) + by) + 'px';
+    listEl.style.height = Math.min(880 / S, parseFloat(listEl.style.height || TOP) + by) + 'px';
     listEl.classList.add('on');
   }
 
@@ -345,6 +372,7 @@
     var s = m.session, L = m.labels || {};
     var shown = DESK ? !!s : PANEL && !!s && (s.pulled > 0 || s.plan > 0);
     panelEl.textContent = '';
+    setArt(panelEl, s || {});
     panelEl.classList.toggle('on', shown);
     if (!shown) return;
     var all = s.pulled || 1;
@@ -358,7 +386,7 @@
       make('span', '', d, label);
     };
     tile(s.packs, s.perBox, L.packs); if (s.perBox) tile(s.boxes, s.plan, L.boxes);
-    if (s.plan && !DESK) { var wrap = make('div', '', panelEl); wrap.style.marginTop = '10px'; packGrid(wrap, s, 270, 130); }
+    if (s.plan && !DESK) { var wrap = make('div', '', panelEl); wrap.style.marginTop = '10px'; packGrid(wrap, s, 270, 130, boxNow(s)); boxesLeft(wrap, s, boxNow(s)); }
     var line = function(label, value){ var d = make('div', 'line', panelEl); make('span', '', d, label); make('b', '', d, value); };
     make('h2', '', panelEl, '');
     line(L.pulled, s.pulled); line(L.newCards, s.fresh); line(L.dupes, s.pulled - s.fresh);
@@ -389,7 +417,19 @@
   // ---------- how the overlay looks: kept by the browser source itself ----------
   var DESIGN = 'grimoire-overlay-design';
   var MATS = { wine: '#2a1014', felt: '#12352a', navy: '#14213b', black: '#0b0a0d' };
-  var HOME = { wbox: [16, 16], wshow: [420, 16], wpiles: [16, 662], wspares: [1304, 662], panel: [1304, 16] };
+  var SIZE = { wbox: [250, 420], wshow: [760, 228], wpiles: [1270, 222], wspares: [280, 222], panel: [280, 630] };
+  // above 100% not everything can grow: piles and spares already fill the width between
+  // them, and the showcase has to fit between the box and the notes
+  function scaleFor(id){
+    if (id === 'wpiles' || id === 'wspares') return Math.min(S, 1);
+    if (id === 'wshow') return Math.min(S, Math.max(0.92, (1544 - 560 * S) / 760));
+    return S;
+  }
+  // where a window stands until it is dragged: on its edge, whatever its scale
+  function home(id){
+    var k = scaleFor(id), w = SIZE[id][0] * k, h = SIZE[id][1] * k;
+    return { wbox: [16, 16], wshow: [800 - w / 2, 16], wpiles: [16, 884 - h], wspares: [1584 - w, 884 - h], panel: [1584 - w, 16] }[id];
+  }
   var WINDOWS = [['wbox', 'Box'], ['wshow', 'Showcase'], ['wpiles', 'Rarity piles'], ['panel', 'Notes'], ['wspares', 'Spares']];
   var design = {};
   try { design = JSON.parse(localStorage.getItem(DESIGN)) || {}; } catch (e) {}
@@ -408,6 +448,9 @@
     SIDE = pick('list') === 'left' ? 'left' : 'right';
     LIST = pick('list') !== '0';
     PANEL = pick('panel') !== '0';
+    S = Math.max(0.4, Math.min(1.5, (parseFloat(pick('scale')) || 100) / 100));
+    stage.style.setProperty('--s', S);
+    stage.style.setProperty('--ui', Math.min(S, 1.2));
     placeSides();
     document.body.classList.toggle('desk', DESK);
     var mat = design.mat || (DESK ? 'wine' : 'none');
@@ -423,11 +466,19 @@
     var lp = design.pos.logo || [800 - size / 2, 450 - size / 4];
     logo.style.left = lp[0] + 'px'; logo.style.top = lp[1] + 'px';
     WINDOWS.forEach(function(w){
-      var el = $(w[0]), p = design.pos[w[0]] || HOME[w[0]];
-      el.classList.toggle('gone', !!design.hide[w[0]]);
-      if (DESK) { el.style.left = p[0] + 'px'; el.style.top = p[1] + 'px'; }
-      else if (w[0] === 'panel') { el.style.top = ''; el.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px'; }
+      var id = w[0], el = $(id), k = DESK ? scaleFor(id) : S;
+      el.dataset.scale = el.style.scale = k;
+      el.classList.toggle('gone', !!design.hide[id]);
+      if (DESK) {
+        var p = design.pos[id] || home(id);
+        el.style.left = Math.max(0, Math.min(p[0], 1600 - widthOf(id) * k)) + 'px';
+        el.style.top = Math.max(0, Math.min(p[1], 900 - (id === 'panel' ? 200 : SIZE[id][1]) * k)) + 'px';
+      } else if (id === 'panel') el.style.top = '';
     });
+    listEl.style.scale = S;
+    // the notes end above the spares
+    panelEl.style.maxHeight = (!DESK || design.hide.wspares ? 868 : 630) / S + 'px';
+    $('total').style.top = DESK ? (15 + 228 * scaleFor('wshow')) + 'px' : '';
     deskDrawn = false;
     if (busy) return;
     if (current) drawAll(current);
@@ -459,41 +510,53 @@
     el.appendChild(document.createTextNode(text));
     return el;
   }
-  // every planned pack, box by box; opened ones are left as empty places
-  function packGrid(parent, s, width, height){
-    var per = s.perBox || 0, boxes = per ? s.plan : 1, inBox = per || s.plan;
-    var cols = per ? (per <= 15 ? 5 : 6) : 8, lines = Math.ceil(inBox / cols), best = null;
-    for (var across = 1; across <= Math.min(6, boxes); across++) {
-      var down = Math.ceil(boxes / across);
-      var w = Math.floor(Math.min((width - (across - 1) * 10) / across / cols - 2, ((height - (down - 1) * 10) / down / lines - 2) / 1.4, 38));
-      if (!best || w > best.w) best = { across: across, w: Math.max(w, 3) };
-    }
-    var w = best.w, h = Math.round(w * 1.4), bw = cols * (w + 2), bh = lines * (h + 2), rowsOfBoxes = Math.ceil(boxes / best.across);
+  function isImage(url){ return /^(https?:|data:image\/)/i.test(url || ''); }
+  function setArt(el, s){
+    el.classList.toggle('has-art', isImage(s.art));
+    if (isImage(s.art)) el.style.setProperty('--art', 'url("' + s.art.replace(/["\\\n]/g, '') + '")');
+  }
+  // the box being opened, counted from 0. While a pack is on its way out it is still that pack's box
+  function boxNow(s, taking){ return s.perBox ? Math.max(0, Math.min(s.plan - 1, Math.floor((s.opened - (taking ? 1 : 0)) / s.perBox))) : 0; }
+  // the packs of one box (or all planned packs, for sets sold one by one); opened ones leave empty places
+  function packGrid(parent, s, width, height, b){
+    var count = s.perBox || s.plan, first = b * (s.perBox || 0);
+    var cols = s.perBox ? (count <= 15 ? 5 : 6) : 8, lines = Math.ceil(count / cols);
+    var w = Math.max(3, Math.floor(Math.min(width / cols - 3, (height / lines - 3) / 1.4, 38))), h = Math.round(w * 1.4);
     var grid = make('div', 'waiting', parent);
-    grid.style.width = (best.across * bw + (best.across - 1) * 10) + 'px';
-    grid.style.height = (rowsOfBoxes * bh + (rowsOfBoxes - 1) * 10) + 'px';
-    for (var i = 0; i < boxes * inBox; i++) {
-      var b = Math.floor(i / inBox), k = i % inBox;
-      var cell = make('i', i < s.opened ? 'done' : i === s.opened ? 'next' : '', grid);
+    grid.style.width = (cols * (w + 3) - 3) + 'px'; grid.style.height = (lines * (h + 3) - 3) + 'px';
+    for (var k = 0; k < count; k++) {
+      var i = first + k, cell = make('i', i < s.opened ? 'done' : i === s.opened ? 'next' : '', grid);
       cell.dataset.pack = i;
-      cell.style.left = ((b % best.across) * (bw + 10) + (k % cols) * (w + 2)) + 'px';
-      cell.style.top = (Math.floor(b / best.across) * (bh + 10) + Math.floor(k / cols) * (h + 2)) + 'px';
+      cell.style.left = (k % cols) * (w + 3) + 'px'; cell.style.top = Math.floor(k / cols) * (h + 3) + 'px';
       cell.style.width = w + 'px'; cell.style.height = h + 'px';
     }
     return grid;
   }
-  function renderBox(m){
+  // the boxes still to come after this one, as small pictures
+  function boxesLeft(parent, s, b){
+    var left = s.perBox ? s.plan - 1 - b : 0;
+    if (left <= 0) return;
+    var row = make('div', 'boxes-left', parent);
+    for (var i = 0; i < Math.min(left, 12); i++) {
+      if (isImage(s.boxArt)) make('img', '', row).src = s.boxArt;
+      else make('i', '', row);
+    }
+    if (left > 12) make('b', '', row, '+' + (left - 12));
+  }
+  function renderBox(m, taking){
     var s = m.session, L = m.labels || {}, el = $('wbox');
     el.textContent = '';
-    make('h2', '', el, s.set || L.box || 'Box');
+    setArt(el, s);
+    var b = s.plan ? boxNow(s, taking) : 0, name = s.set || L.box || 'Box';
+    make('h2', '', el, name + (s.plan > 1 && s.perBox ? ' · ' + (b + 1) + '/' + s.plan : ''));
     if (s.plan) {
-      var total = s.plan * (s.perBox || 1), waiting = Math.max(0, total - s.opened);
-      var holder = make('div', '', el); holder.style.height = '300px';
-      holder.style.display = 'flex'; holder.style.alignItems = 'center';
-      holder.style.justifyContent = 'center'; packGrid(holder, s, 222, 296);
+      var total = s.perBox || s.plan, waiting = Math.max(0, total - (s.opened - b * (s.perBox || 0)));
+      var holder = make('div', '', el); holder.style.marginTop = '12px';
+      packGrid(holder, s, 222, 210, b);
       var count = make('div', 'big', el, waiting);
       make('small', '', count, ' / ' + total);
-      make('div', 'sub', el, (L.left || 'packs left') + (s.perBox ? ' · ' + s.plan + ' ' + (L.boxes || 'boxes') : ''));
+      make('div', 'sub', el, L.left || 'packs left');
+      boxesLeft(el, s, b);
       return;
     }
     var left = s.perBox ? s.perBox - s.packs : 0, shown = s.perBox ? Math.min(left, 15) : 8;
@@ -527,18 +590,38 @@
     });
   }
   // one slot for every rarity of the set; new cards pile up there
+  // the window is only as wide as its piles need
   function pileGeometry(n){
-    var each = Math.floor(1240 / Math.max(n, 1)), w = Math.min(96, each - 14);
-    return { each: each, w: w, x: function(i){ return 14 + i * each + (each - w) / 2; }, y: 40 };
+    var each = Math.min(120, Math.floor(1240 / Math.max(n, 1))), w = Math.min(96, each - 14), width = Math.max(240, n * each + 30);
+    var start = (width - 2 - n * each) / 2;
+    return { width: width, w: w, x: function(i){ return start + i * each + (each - w) / 2; }, y: 40 };
   }
-  function renderPiles(m){
-    var s = m.session, el = $('wpiles'), L = m.labels || {};
+  function widthOf(id){ return id === 'wpiles' && parseFloat($(id).style.width) || SIZE[id][0]; }
+  // only the rarities you have pulled, the biggest pile first. "ahead" is the pack still on screen:
+  // its piles get their places before the cards fly to them, but stay as full as they were
+  function renderPiles(m, ahead){
+    var s = m.session, el = $('wpiles'), L = m.labels || {}, was = {}, held = {};
+    Array.prototype.forEach.call(el.querySelectorAll('[data-rarity]'), function(x){ was[x.className + x.dataset.rarity] = x.offsetLeft; });
     el.textContent = '';
     make('h2', '', el, L.piles || 'New cards by rarity');
-    var rates = s.rates || [], g = pileGeometry(rates.length);
-    rates.forEach(function(r, i){
-      slotAt(el, g.x(i), g.y, g.w, r.top).dataset.rarity = r.abbr;
-      label(el, g.x(i) - 10, g.y + g.w * 7 / 5 + 8, g.w + 20, r.abbr + ' ×' + (r.fresh || 0), r.color);
+    (s.rates || []).forEach(function(r){ held[r.abbr] = r; });
+    var piles = ((ahead || m).session.rates || []).filter(function(r){ return r.fresh > 0; }).sort(function(a, b){ return b.fresh - a.fresh; });
+    var g = pileGeometry(piles.length), before = parseFloat(el.style.width);
+    el.style.width = g.width + 'px';
+    if (before && before !== g.width) el.animate([{ width: before + 'px' }, { width: g.width + 'px' }], { duration: 450, easing: 'ease' });
+    // near the right edge it grows to the left, so it stays on screen
+    var at = design.pos.wpiles || home('wpiles');
+    el.style.left = Math.max(0, Math.min(at[0], 1600 - g.width * scaleFor('wpiles'))) + 'px';
+    if (!piles.length) slotAt(el, pileGeometry(1).x(0), g.y, 96);
+    piles.forEach(function(r, i){
+      var now = held[r.abbr] || {};
+      var slot = slotAt(el, g.x(i), g.y, g.w, now.top), name = label(el, g.x(i) - 10, g.y + g.w * 7 / 5 + 8, g.w + 20, r.abbr + ' ×' + (now.fresh || 0), r.color);
+      [slot, name].forEach(function(x){
+        x.dataset.rarity = r.abbr;
+        var from = was[x.className + r.abbr];                 // piles slide to their new places
+        if (from === undefined) x.animate([{ opacity: 0 }, { opacity: 1 }], 400);
+        else if (from !== x.offsetLeft) x.animate([{ transform: 'translateX(' + (from - x.offsetLeft) + 'px)' }, { transform: 'none' }], { duration: 450, easing: 'ease' });
+      });
     });
   }
   function renderSpares(m){
@@ -556,9 +639,12 @@
   }
   // an element's place on the 1600x900 stage, whatever the stage is scaled to
   function stagePos(el){
-    var x = 0, y = 0;
-    for (; el && el !== stage; el = el.offsetParent) { x += el.offsetLeft + el.clientLeft; y += el.offsetTop + el.clientTop; }
-    return { x: x, y: y };
+    var x = 0, y = 0, k = 1;
+    for (; el && el !== stage; el = el.offsetParent) {
+      var s = +el.dataset.scale || 1;
+      x = (x + el.clientLeft) * s + el.offsetLeft; y = (y + el.clientTop) * s + el.offsetTop; k *= s;
+    }
+    return { x: x, y: y, k: k };
   }
 
   // shown once, after the pack that completes the planned boxes
@@ -606,7 +692,7 @@
   // ---------- settings ----------
   function useLogo(data){ design.logo = data; store(); applyDesign(); }
   // settings sent by the box page
-  var LOOK = ['view', 'mat', 'logo', 'logoSize', 'logoAlpha', 'hide', 'pos', 'list', 'panel', 'hold', 'sound', 'vol'];
+  var LOOK = ['scale', 'view', 'mat', 'logo', 'logoSize', 'logoAlpha', 'hide', 'pos', 'list', 'panel', 'hold', 'sound', 'vol'];
   function takeDesign(d){
     if (!d) return;
     LOOK.forEach(function(k){
@@ -645,6 +731,11 @@
     var views = make('div', 'opts', box);
     button(views, 'Desk', DESK, change(function(){ design.view = 'desk'; }));
     button(views, 'Side panels', !DESK, change(function(){ design.view = 'panels'; }));
+
+    make('h2', '', box, 'Scale');
+    var sizing = make('div', 'range', box); make('span', '', sizing, (design.scale || Math.round(S * 100)) + '%');
+    var sizer = make('input', '', sizing); sizer.type = 'range'; sizer.min = 40; sizer.max = 150; sizer.value = Math.round(S * 100);
+    sizer.oninput = function(){ design.scale = +sizer.value; sizing.firstChild.textContent = sizer.value + '%'; store(); applyDesign(); };
 
     make('h2', '', box, 'Surface');
     var mats = make('div', 'opts', box), chosen = design.mat || (DESK ? 'wine' : 'none');
@@ -702,8 +793,9 @@
   });
   addEventListener('pointermove', function(e){
     if (!drag) return;
-    drag.nx = Math.round(Math.max(0, Math.min(1600 - drag.el.offsetWidth, drag.x + (e.clientX - drag.sx) / scale)));
-    drag.ny = Math.round(Math.max(0, Math.min(900 - drag.el.offsetHeight, drag.y + (e.clientY - drag.sy) / scale)));
+    var k = +drag.el.dataset.scale || 1;
+    drag.nx = Math.round(Math.max(0, Math.min(1600 - drag.el.offsetWidth * k, drag.x + (e.clientX - drag.sx) / scale)));
+    drag.ny = Math.round(Math.max(0, Math.min(900 - drag.el.offsetHeight * k, drag.y + (e.clientY - drag.sy) / scale)));
     drag.el.style.left = drag.nx + 'px'; drag.el.style.top = drag.ny + 'px';
   });
   addEventListener('pointerup', function(){
@@ -778,7 +870,7 @@
       card.el.classList.remove('glowing');
     },
     2: async function(card, slot){
-      var big = place(800 - slot.w / 2, 400 - slot.h / 2, 520 / slot.h);
+      var big = place(800 - slot.w / 2, 400 - slot.h / 2, 520 * Math.min(S, 1.2) / slot.h);
       card.el.classList.add('up', 'glowing');
       await move(card.el, [{ transform: card.el.style.transform }, { transform: big }], 600);
       await wait(250); SOUNDS[2](); await flip(card, 750);
@@ -791,7 +883,7 @@
       card.el.classList.remove('up', 'turned');
     },
     3: async function(card, slot){
-      var s = 540 / slot.h, x = 800 - slot.w / 2, y = 390 - slot.h / 2, big = place(x, y, s);
+      var s = 540 * Math.min(S, 1.2) / slot.h, x = 800 - slot.w / 2, y = 390 - slot.h / 2, big = place(x, y, s);
       card.el.classList.add('up', 'glowing'); $('dim').style.opacity = 1;
       await move(card.el, [{ transform: card.el.style.transform }, { transform: big }], 800);
       SOUNDS.build();
@@ -818,23 +910,100 @@
     }
   };
 
+  // the cover picture and the pack height that suits its shape
+  function loadArt(url){
+    if (!isImage(url)) return Promise.resolve(null);
+    return new Promise(function(done){
+      var img = new Image();
+      img.onload = function(){ done({ url: url, h: Math.round(320 * Math.max(1.3, Math.min(1.6, img.naturalHeight / img.naturalWidth))) }); };
+      img.onerror = function(){ done(null); };
+      setTimeout(function(){ done(null); }, 5000);
+      img.src = url;
+    });
+  }
+  // the crimped edges of a pack of height H, as clip-path points; dy moves them into a part
+  function crimp(H, bottom, dy){
+    var points = [];
+    for (var i = 0; i <= 40; i++) {
+      var x = bottom ? 320 - i * 8 : i * 8, odd = (x / 8) % 2;
+      points.push(x + 'px ' + ((bottom ? (odd ? H : H - 7) : (odd ? 0 : 7)) - (dy || 0)) + 'px');
+    }
+    return points.join(',');
+  }
+  // one rectangle of the wrapper, showing its own piece of the picture
+  function part(parent, p, art, H, x, y, w, h){
+    var el = make('div', 'part', parent);
+    el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.width = w + 'px'; el.style.height = h + 'px';
+    var face = make('div', 'face-art' + (art ? '' : ' plain'), el);
+    face.style.left = -x + 'px'; face.style.top = -y + 'px'; face.style.height = H + 'px';
+    if (art) face.style.backgroundImage = 'url("' + art.url.replace(/["\\\n]/g, '') + '")';
+    else { make('div', 'name', face, p.set); make('div', 'sub', face, 'Pack ' + p.pack); }
+    make('div', 'seal', face).style.top = '7px';
+    make('div', 'seal', face).style.top = (H - 25) + 'px';
+    return el;
+  }
+  // returns the pack and how it opens
+  function buildPack(p, art){
+    var notch = !!(p.session && p.session.rip === 'notch');
+    var el = make('div', 'pack', stage);
+    if (!art && !notch) {                                     // the plain pack, torn off at the top
+      make('i', 'body', el); var cut = make('i', 'top', el); make('i', 'sheen', el);
+      make('b', 'name', el, p.set); make('b', 'sub', el, 'Pack ' + p.pack);
+      return { el: el, cut: cut };
+    }
+    var H = art ? art.h : 460;
+    el.style.height = H + 'px'; el.style.top = (450 - H / 2) + 'px';
+    if (!notch) {
+      var body = part(el, p, art, H, 0, 58, 320, H - 58), top = part(el, p, art, H, 0, 0, 320, 58);
+      body.style.clipPath = 'polygon(0 0,320px 0,' + crimp(H, true, 58) + ')';
+      top.style.clipPath = 'polygon(' + crimp(H, false) + ',320px 58px,0 58px)';
+      top.style.transformOrigin = '100% 100%';
+      return { el: el, cut: top };
+    }
+    // a notch in the top edge near the right corner: pulled down, it takes the right side off
+    var SEAM = 286;
+    var edge = crimp(H, false).split(',').filter(function(point){ return Math.abs(parseFloat(point) - SEAM) > 9; });
+    var at = edge.findIndex(function(point){ return parseFloat(point) > SEAM; });
+    edge.splice(at, 0, (SEAM - 9) + 'px 2px', SEAM + 'px 27px', (SEAM + 9) + 'px 2px');
+    var outline = make('div', 'outline', el);
+    outline.style.clipPath = 'polygon(' + edge.join(',') + ',' + crimp(H, true) + ')';
+    part(outline, p, art, H, 0, 0, SEAM, H);
+    var strip = part(outline, p, art, H, SEAM, 0, 320 - SEAM, H), gloss = make('div', 'gloss', outline), nick = make('div', 'nick', outline);
+    // what is left of the strip once it is torn down to "front"
+    var left = function(front){ return 'polygon(0 ' + front + 'px,34px ' + front + 'px,34px ' + H + 'px,0 ' + H + 'px)'; };
+    return { el: el, rip: async function(){
+      gloss.remove(); nick.remove();
+      var mouth = make('div', 'mouth', el), flap = make('div', 'flap', el), ease = 'cubic-bezier(.45,.05,.55,.95)', ms = 950;
+      SOUNDS.zip();
+      move(mouth, [{ height: '0px' }, { height: H + 'px' }], ms, ease);
+      move(strip, [{ clipPath: left(0) }, { clipPath: left(H) }], ms, ease);
+      await move(flap, [
+        { top: '0px', height: '0px', transform: 'rotate(-4deg)' },
+        { top: (H * 0.25) + 'px', height: '110px', transform: 'rotate(-30deg)', offset: 0.25 },
+        { top: H + 'px', height: '180px', transform: 'rotate(-38deg)' }], ms, ease);
+      move(flap, [{ transform: 'translate(0px,0px) rotate(-38deg)', opacity: 1 }, { transform: 'translate(170px,190px) rotate(-105deg)', opacity: 0 }], 420, 'ease-in');
+    } };
+  }
+
   async function openPack(p){
     var images = await Promise.all(p.cards.map(loadImage));
+    var art = await loadArt(p.session && p.session.art);
     var money = p.currency ? new Intl.NumberFormat(p.locale || 'en-US', { style: 'currency', currency: p.currency }) : null;
     p.cards.forEach(function(c){ c.price = money && c.value ? (c.est ? '≈ ' : '') + money.format(c.value) : ''; });
     var order = p.cards.map(function(c, i){ return { c: c, img: images[i] }; })
       // the best card comes last
       .sort(function(a, b){ return byStrength(a.c, b.c); });
     // room is kept at both sides for the list and the panel
-    var room = 1600 - 2 * (BOX + EDGE + 24);
-    var n = order.length, gap = 22, w = Math.min(DESK ? 220 : 250, (room - (n - 1) * gap) / n), h = w * 7 / 5;
+    var room = Math.min(1500, (1600 - 2 * (BOX + EDGE + 24)) * Math.max(1, S));
+    var n = order.length, gap = 22 * S, w = Math.min((DESK ? 220 : 250) * S, (room - (n - 1) * gap) / n), h = w * 7 / 5;
+    var size = ' scale(' + Math.min(S, 1.2) + ')';           // of the pack itself
     var desk = DESK && !!p.session;
     if (desk) {
       // an empty desk first, so nothing is given away; the box hands out its pack at once
-      if (!deskDrawn || !current) drawDesk({ labels: p.labels, locale: p.locale, session: Object.assign(blank(), { set: p.set, perBox: p.session.perBox, packs: Math.max(0, p.session.packs - 1), boxes: p.session.boxes, plan: p.session.plan, opened: Math.max(0, p.session.opened - 1),
+      if (!deskDrawn || !current) drawDesk({ labels: p.labels, locale: p.locale, session: Object.assign(blank(), { set: p.set, art: p.session.art, boxArt: p.session.boxArt, perBox: p.session.perBox, packs: Math.max(0, p.session.packs - 1), boxes: p.session.boxes, plan: p.session.plan, opened: Math.max(0, p.session.opened - 1),
         rates: p.session.rates.map(function(r){ return { abbr: r.abbr, color: r.color, n: 0, fresh: 0 }; }) }) });
       await goLive();
-      renderBox(p);
+      renderBox(p, true);
     }
     // the panel keeps the earlier numbers until this pack has been shown
     var rows = (p.session && p.session.rows) || [];
@@ -843,20 +1012,18 @@
     if (!DESK) renderList(earlier);
     var left = 800 - (n * w + (n - 1) * gap) / 2, top = 450 - h / 2;
 
-    var pack = make('div', 'pack', stage);
-    make('i', 'body', pack); var cut = make('i', 'top', pack); make('i', 'sheen', pack);
-    make('b', 'name', pack, p.set); make('b', 'sub', pack, 'Pack ' + p.pack);
-    var from = 'translate(0px,720px) scale(1) rotate(-8deg)';
+    var wrapper = buildPack(p, art), pack = wrapper.el;
+    var from = 'translate(0px,720px)' + size + ' rotate(-8deg)';
     if (desk && !design.hide.wbox) {
       var cell = $('wbox').querySelector('.waiting i[data-pack="' + (p.session.opened - 1) + '"]');
       var at = stagePos(cell || $('wbox'));
-      from = 'translate(' + (at.x + (cell ? cell.offsetWidth / 2 : 125) - 800) + 'px,' + (at.y + (cell ? cell.offsetHeight / 2 : 130) - 450) + 'px) scale(' +
-        (cell ? cell.offsetWidth / 320 : 0.32) + ') rotate(-8deg)';
+      from = 'translate(' + (at.x + (cell ? cell.offsetWidth / 2 : 125) * at.k - 800) + 'px,' + (at.y + (cell ? cell.offsetHeight / 2 : 130) * at.k - 450) + 'px) scale(' +
+        (cell ? cell.offsetWidth / 320 : 0.32) * at.k + ') rotate(-8deg)';
     }
-    await move(pack, [{ transform: from }, { transform: 'translate(0px,0px) scale(1) rotate(0deg)' }], 750,
+    await move(pack, [{ transform: from }, { transform: 'translate(0px,0px)' + size + ' rotate(0deg)' }], 750,
       'cubic-bezier(.2,1.1,.4,1)');
     var shake = [];
-    for (var i = 0; i <= 12; i++) shake.push({ transform: 'translateY(0px) rotate(' + (i === 12 ? 0 : (i % 2 ? 3 : -3)) + 'deg)' });
+    for (var i = 0; i <= 12; i++) shake.push({ transform: 'translateY(0px)' + size + ' rotate(' + (i === 12 ? 0 : (i % 2 ? 3 : -3)) + 'deg)' });
     await move(pack, shake, 520, 'linear');
 
     // face down behind the pack, ready to come out
@@ -868,11 +1035,24 @@
       card.el.style.zIndex = 9;
       return card;
     });
-    SOUNDS.tear();
-    move(cut, [{ transform: 'translate(0px,0px) rotate(0deg)', opacity: 1 }, { transform: 'translate(240px,-190px) rotate(38deg)', opacity: 0 }], 500);
-    await wait(260);
-    cards.forEach(function(c){ c.el.style.opacity = 1; });
-    move(pack, [{ transform: 'translateY(0px)', opacity: 1 }, { transform: 'translateY(560px)', opacity: 0 }], 600, 'ease-in')
+    if (wrapper.rip) {
+      cards.forEach(function(c){ c.el.style.opacity = 1; });   // still hidden behind the wrapper
+      await wrapper.rip();
+      // out of the open side, fanned a little
+      var P = Math.min(S, 1.2);
+      await Promise.all(cards.map(function(c, i){
+        return wait(i * 70).then(function(){
+          return move(c.el, [{ transform: c.el.style.transform }, { transform: place(800 - w / 2 + (165 + i * 17) * P, 470 - h / 2 - i * 4, 0.85) }], 380);
+        });
+      }));
+      await wait(280);
+    } else {
+      SOUNDS.tear();
+      move(wrapper.cut, [{ transform: 'translate(0px,0px) rotate(0deg)', opacity: 1 }, { transform: 'translate(240px,-190px) rotate(38deg)', opacity: 0 }], 500);
+      await wait(260);
+      cards.forEach(function(c){ c.el.style.opacity = 1; });
+    }
+    move(pack, [{ transform: 'translateY(0px)' + size, opacity: 1 }, { transform: 'translateY(560px)' + size, opacity: 0 }], 600, 'ease-in')
       .then(function(){ pack.remove(); });
 
     var slots = cards.map(function(c, i){ return { w: w, h: h, home: place(left + i * (w + gap), top, 1) }; });
@@ -911,6 +1091,7 @@
     if (desk) {
       // new cards go to their rarity's pile, spare ones to the spares
       var piles = $('wpiles');
+      renderPiles(current || { labels: p.labels, session: blank() }, p);
       await Promise.all(cards.map(function(c, i){
         var slot = null;
         if (!c.data.fresh && !design.hide.wspares) slot = $('spareslot');
@@ -918,9 +1099,9 @@
         c.el.classList.add('filed');
         return wait(i * 130).then(function(){
           if (!slot) return move(c.el, [{ transform: slots[i].home, opacity: 1 }, { transform: place(left + i * (w + gap), top + 620, 1), opacity: 0 }], 450, 'ease-in');
-          var at = stagePos(slot), x = at.x + slot.offsetWidth / 2 - w / 2, y = at.y + slot.offsetHeight / 2 - h / 2;
+          var at = stagePos(slot), x = at.x + slot.offsetWidth * at.k / 2 - w / 2, y = at.y + slot.offsetHeight * at.k / 2 - h / 2;
           SOUNDS.flip();
-          return move(c.el, [{ transform: c.el.style.transform + ' rotate(0deg)' }, { transform: place(x, y, slot.offsetWidth / w, ' rotate(' + tilt(i) + 'deg)') }], 650, 'cubic-bezier(.45,0,.2,1)');
+          return move(c.el, [{ transform: c.el.style.transform + ' rotate(0deg)' }, { transform: place(x, y, slot.offsetWidth * at.k / w, ' rotate(' + tilt(i) + 'deg)') }], 650, 'cubic-bezier(.45,0,.2,1)');
         });
       }));
     } else if (LIST && p.session) {
@@ -930,8 +1111,8 @@
       await Promise.all(cards.map(function(c, i){
         c.el.classList.add('filed');
         return wait(i * 90).then(function(){
-          var x = listX + t.x(i) + t.w / 2 - w / 2, y = EDGE + TOP + t.h / 2 - h / 2;
-          return move(c.el, [{ transform: c.el.style.transform }, { transform: place(x, y, t.w / w) }], 600, 'cubic-bezier(.5,0,.2,1)');
+          var x = listX + (t.x(i) + t.w / 2) * S - w / 2, y = EDGE + (TOP + t.h / 2) * S - h / 2;
+          return move(c.el, [{ transform: c.el.style.transform }, { transform: place(x, y, t.w * S / w) }], 600, 'cubic-bezier(.5,0,.2,1)');
         });
       }));
     } else {
