@@ -8,12 +8,13 @@
   box opening page sends every finished pack through OBS's websocket server, which raises the
   'grimoire-pack' event here. A second tab of the same browser can also send it directly.
   Options: ?sound=0  ?vol=0.5  ?hold=6 (seconds the finished pack stays)
+           ?list=right|left|0 (pulled packs; the data panel takes the other side)  ?panel=0
 -->
 <style>
   html,body{ margin:0; width:100%; height:100%; overflow:hidden; background:transparent; }
   body{ font-family:"Space Grotesk",system-ui,"Segoe UI",sans-serif; color:#fff; }
   #stage{ position:absolute; left:50%; top:50%; width:1600px; height:900px; margin:-450px 0 0 -800px; }
-  #dim{ position:fixed; inset:0; background:radial-gradient(circle at 50% 46%,rgba(0,0,0,.55),rgba(0,0,0,.82)); opacity:0; transition:opacity .4s; z-index:20; }
+  #dim{ position:absolute; left:-1600px; top:-900px; width:4800px; height:2700px; background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.5),rgba(0,0,0,.8) 30%); opacity:0; transition:opacity .4s; z-index:20; }
   #flash{ position:fixed; inset:0; background:#fff; opacity:0; pointer-events:none; z-index:60; }
   #fx{ position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:50; }
 
@@ -63,6 +64,38 @@
   #total span{ display:inline-block; padding:8px 24px; border-radius:40px; background:rgba(12,6,7,.88); font-size:24px; }
   #total b{ margin-left:12px; font-size:32px; color:#ffd873; }
 
+  .card.filed .tag, .card.shown.filed .fresh{ opacity:0; }
+
+  #panel, #list{ position:absolute; top:16px; width:300px; box-sizing:border-box; border-radius:16px; background:rgba(14,8,10,.86); border:1px solid rgba(255,255,255,.12); opacity:0; transition:opacity .4s; z-index:5; }
+  #panel.on, #list.on{ opacity:1; }
+  #panel{ padding:14px; max-height:868px; overflow:hidden; font-size:15px; }
+  #panel h1{ margin:0 0 10px; font-size:19px; }
+  #panel h2{ margin:12px 0 6px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; opacity:.65; }
+  .tiles{ display:flex; gap:8px; }
+  .tiles div{ flex:1; padding:7px 10px; border-radius:10px; background:rgba(255,255,255,.07); font-size:28px; font-weight:700; }
+  .tiles small{ font-size:15px; opacity:.55; }
+  .tiles span{ display:block; font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; opacity:.65; }
+  .line{ display:flex; justify-content:space-between; gap:10px; padding:4px 0; border-bottom:1px solid rgba(255,255,255,.1); }
+  .line span{ opacity:.75; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .line b{ white-space:nowrap; }
+  .rate{ display:flex; align-items:center; gap:8px; height:19px; font-size:13px; }
+  .rate.none{ opacity:.35; }
+  .rate span{ width:36px; font-weight:700; }
+  .rate i{ flex:1; height:8px; border-radius:6px; background:rgba(255,255,255,.1); overflow:hidden; }
+  .rate i u{ display:block; height:100%; }
+  .rate b{ width:56px; text-align:right; font-weight:500; }
+  .best{ display:flex; gap:10px; align-items:center; }
+  .best img{ width:52px; height:73px; border-radius:6px; object-fit:cover; border:2px solid var(--c); }
+  .best div{ min-width:0; font-weight:700; }
+  .best small{ display:block; margin-top:3px; font-size:18px; color:#ffd873; }
+  #list .head{ padding:12px 14px 0; font-size:19px; font-weight:700; }
+  #list .rows{ position:relative; }
+  .row{ position:absolute; left:0; width:100%; height:0; transition:top .45s; }
+  .row em{ position:absolute; left:12px; top:4px; font-style:normal; font-size:12px; opacity:.6; }
+  .row img{ position:absolute; top:0; object-fit:cover; border-radius:5px; box-shadow:0 0 0 1px rgba(255,255,255,.18); }
+  .row img.t1, .row img.t2{ box-shadow:0 0 0 2px var(--c); }
+  .row img.t3{ box-shadow:0 0 0 2px var(--c),0 0 12px 3px var(--c); }
+
   @keyframes sheen{ from{ background-position:120% 0; } to{ background-position:-120% 0; } }
   @keyframes drift{ from{ background-position:0 0,17px 23px; } to{ background-position:57px 71px,-26px 60px; } }
   @keyframes spin{ to{ transform:rotate(360deg); } }
@@ -70,8 +103,10 @@
 </style>
 </head>
 <body>
-<div id="dim"></div>
 <div id="stage">
+  <div id="dim"></div>
+  <aside id="panel"></aside>
+  <aside id="list"><div class="head"></div><div class="rows"></div></aside>
   <div id="rays"></div>
   <div id="total"><span><span id="totalLabel"></span><b id="totalValue"></b></span></div>
   <div id="banner"><div class="r"></div><div class="n"></div><div class="p"></div></div>
@@ -174,6 +209,113 @@
   function screen(x, y){ return [innerWidth / 2 + (x - 800) * scale, innerHeight / 2 + (y - 450) * scale]; }
 
   // ---------- one pack ----------
+  // ---------- the pulled packs and the session data, left and right ----------
+  var SIDE = q.get('list') === 'left' ? 'left' : 'right', LIST = q.get('list') !== '0', PANEL = q.get('panel') !== '0';
+  var BOX = 300, EDGE = 16, TOP = 56;                    // width, margin, first row below the list title
+  var listEl = $('list'), rowsEl = listEl.querySelector('.rows'), panelEl = $('panel');
+  var listX = SIDE === 'left' ? EDGE : 1600 - EDGE - BOX;
+  listEl.style.left = listX + 'px';
+  panelEl.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px';
+
+  function byStrength(a, b){ return a.tier - b.tier || a.value - b.value; }
+  // where thumbnail i of a row of n cards sits
+  function thumb(n){
+    var w = Math.floor((BOX - 24 - 28 - (Math.max(n, 4) - 1) * 5) / Math.max(n, 4)), h = Math.round(w * 7 / 5);
+    return { w: w, h: h, pitch: h + 9, x: function(i){ return 40 + i * (w + 5); } };
+  }
+  function picture(card){
+    var img = new Image(), tried = false;
+    img.onerror = function(){ if (!tried && card.fallback) { tried = true; img.src = card.fallback; } };
+    img.src = card.image || card.fallback || '';
+    return img;
+  }
+  // rows are newest first; "skip" leaves the first place free for the pack now on screen
+  function renderList(rows, skip){
+    rowsEl.textContent = '';
+    if (!LIST || !rows) return;
+    var y = 0, k = 0;
+    if (skip && rows.length) y = thumb(skip).pitch;
+    for (; k < rows.length; k++) {
+      var r = rows[k], t = thumb(r.cards.length);
+      if (TOP + y + t.h > 880) break;
+      var row = make('div', 'row', rowsEl);
+      row.style.top = y + 'px';
+      make('em', '', row, '#' + r.pack);
+      r.cards.slice().sort(byStrength).forEach(function(c, i){
+        var img = picture(c);
+        img.className = 't' + c.tier; img.style.setProperty('--c', c.color || '#c9a84c');
+        img.style.left = t.x(i) + 'px'; img.style.width = t.w + 'px'; img.style.height = t.h + 'px';
+        row.appendChild(img);
+      });
+      y += t.pitch;
+    }
+    listEl.style.height = (TOP + y + 6) + 'px';
+    listEl.classList.toggle('on', k > 0 || !!skip);
+  }
+  function shiftRows(n){
+    var by = thumb(n).pitch;
+    Array.prototype.forEach.call(rowsEl.children, function(row){
+      var y = parseFloat(row.style.top) + by;
+      row.style.top = y + 'px';
+      if (TOP + y > 880 - by) row.style.display = 'none';
+    });
+    listEl.style.height = Math.min(880, parseFloat(listEl.style.height || TOP) + by) + 'px';
+    listEl.classList.add('on');
+  }
+
+  function renderPanel(m){
+    var s = m.session, L = m.labels || {};
+    panelEl.textContent = '';
+    panelEl.classList.toggle('on', PANEL && !!s && s.pulled > 0);
+    if (!PANEL || !s || !s.pulled) return;
+    var money = s.currency ? new Intl.NumberFormat(m.locale || 'en-US', { style: 'currency', currency: s.currency }) : null;
+    var cash = function(v, est){ return money ? (est ? '≈ ' : '') + money.format(v) : '—'; };
+    make('h1', '', panelEl, s.set + ' · ' + (L.title || ''));
+    var tiles = make('div', 'tiles', panelEl);
+    var tile = function(n, total, label){
+      var d = make('div', '', tiles, n);
+      if (total) make('small', '', d, '/' + total);
+      make('span', '', d, label);
+    };
+    tile(s.packs, s.perBox, L.packs); if (s.perBox) tile(s.boxes, 0, L.boxes);
+    var line = function(label, value){ var d = make('div', 'line', panelEl); make('span', '', d, label); make('b', '', d, value); };
+    make('h2', '', panelEl, '');
+    line(L.pulled, s.pulled); line(L.newCards, s.fresh); line(L.dupes, s.pulled - s.fresh);
+    line(L.total, cash(s.value, s.rough)); line(L.dupeValue, cash(s.dupeValue, s.dupeRough));
+    if (s.chance >= 0) line(L.chance, s.chance > 0.99 && s.chance < 1 ? '>99%' : Math.round(s.chance * 100) + '%');
+    make('h2', '', panelEl, L.rates);
+    (s.rates || []).forEach(function(r){
+      var row = make('div', 'rate' + (r.n ? '' : ' none'), panelEl);
+      make('span', '', row, r.abbr);
+      var fill = make('u', '', make('i', '', row));
+      fill.style.width = (r.n / s.pulled * 100) + '%'; fill.style.background = r.color;
+      make('b', '', row, r.n + ' · ' + Math.round(r.n / s.pulled * 100) + '%');
+    });
+    if (s.best) {
+      make('h2', '', panelEl, L.best);
+      var best = make('div', 'best', panelEl), img = picture(s.best);
+      best.style.setProperty('--c', s.best.color || '#c9a84c');
+      best.appendChild(img);
+      var text = make('div', '', best, s.best.name + ' · ' + s.best.rarity);
+      make('small', '', text, cash(s.best.value, s.best.est));
+    }
+    if (s.most && s.most.length) {
+      make('h2', '', panelEl, L.most);
+      s.most.forEach(function(c){ line(c.name, '×' + c.n); });
+    }
+  }
+
+  // the last session is remembered, so a reloaded source is not empty
+  var SAVED = 'grimoire-overlay-state';
+  function remember(m){
+    try { localStorage.setItem(SAVED, JSON.stringify({ at: Date.now(), locale: m.locale, labels: m.labels, session: m.session })); } catch (e) {}
+  }
+  function show(m){
+    if (!m || !m.session) return;
+    $('list').querySelector('.head').textContent = (m.labels && m.labels.list) || 'Pulled';
+    renderList(m.session.rows || []); renderPanel(m); remember(m);
+  }
+
   function loadImage(card){
     return new Promise(function(done){
       var img = new Image(), tried = false;
@@ -287,8 +429,15 @@
     p.cards.forEach(function(c){ c.price = money && c.value ? (c.est ? '≈ ' : '') + money.format(c.value) : ''; });
     var order = p.cards.map(function(c, i){ return { c: c, img: images[i] }; })
       // the best card comes last
-      .sort(function(a, b){ return a.c.tier - b.c.tier || a.c.value - b.c.value; });
-    var n = order.length, gap = 28, w = Math.min(270, (1500 - (n - 1) * gap) / n), h = w * 7 / 5;
+      .sort(function(a, b){ return byStrength(a.c, b.c); });
+    // room is kept at both sides for the list and the panel
+    var room = 1600 - 2 * (BOX + EDGE + 24);
+    var n = order.length, gap = 22, w = Math.min(250, (room - (n - 1) * gap) / n), h = w * 7 / 5;
+    // the panel keeps the earlier numbers until this pack has been shown
+    var rows = (p.session && p.session.rows) || [];
+    var earlier = rows.filter(function(r){ return r.pack !== p.pack; });
+    $('list').querySelector('.head').textContent = (p.labels && p.labels.list) || 'Pulled';
+    renderList(earlier);
     var left = 800 - (n * w + (n - 1) * gap) / 2, top = 450 - h / 2;
 
     var pack = make('div', 'pack', stage);
@@ -349,17 +498,33 @@
     while (Date.now() < until && !(queue.length && Date.now() > until - HOLD + 1500)) await wait(100);
 
     $('total').style.opacity = 0;
-    await Promise.all(cards.map(function(c, i){
-      return wait(i * 50).then(function(){
-        return move(c.el, [{ transform: slots[i].home, opacity: 1 },
-          { transform: place(left + i * (w + gap), top + 620, 1), opacity: 0 }], 450, 'ease-in');
-      });
-    }));
+    if (LIST && p.session) {
+      // into the list: the earlier rows move down, the pack takes the first place
+      var t = thumb(cards.length);
+      shiftRows(cards.length);
+      await Promise.all(cards.map(function(c, i){
+        c.el.classList.add('filed');
+        return wait(i * 90).then(function(){
+          var x = listX + t.x(i) + t.w / 2 - w / 2, y = EDGE + TOP + t.h / 2 - h / 2;
+          return move(c.el, [{ transform: c.el.style.transform }, { transform: place(x, y, t.w / w) }], 600, 'cubic-bezier(.5,0,.2,1)');
+        });
+      }));
+    } else {
+      await Promise.all(cards.map(function(c, i){
+        return wait(i * 50).then(function(){
+          return move(c.el, [{ transform: slots[i].home, opacity: 1 },
+            { transform: place(left + i * (w + gap), top + 620, 1), opacity: 0 }], 450, 'ease-in');
+        });
+      }));
+    }
+    show(p);
+    // the thumbnails take over once they have had a moment to load
+    await wait(150);
     cards.forEach(function(c){ c.el.remove(); });
   }
 
   // ---------- receiving ----------
-  var queue = [], busy = false, seen = {};
+  var queue = [], busy = false, seen = {}, pending = null;
   async function run(){
     if (busy) return;
     busy = true;
@@ -368,11 +533,20 @@
       catch (e) { console.error(e); stage.querySelectorAll('.card,.pack').forEach(function(el){ el.remove(); }); $('dim').style.opacity = 0; }
     }
     busy = false;
+    if (pending) { show(pending); pending = null; }
   }
   function receive(m){
-    if (!m || m.t !== 'pack' || seen[m.id] || !m.cards || !m.cards.length) return;
-    seen[m.id] = true; queue.push(m); run();
+    if (!m || seen[m.id]) return;
+    seen[m.id] = true;
+    // "state" only refreshes the numbers and the list, and waits for a running animation
+    if (m.t === 'state') { if (busy) pending = m; else show(m); return; }
+    if (m.t !== 'pack' || !m.cards || !m.cards.length) return;
+    pending = null; queue.push(m); run();
   }
+  try {
+    var last = JSON.parse(localStorage.getItem(SAVED));
+    if (last && Date.now() - last.at < 12 * 3600 * 1000) show(last);
+  } catch (e) {}
 
   var channel = 'BroadcastChannel' in window ? new BroadcastChannel('grimoire-overlay') : null;
   if (channel) {
