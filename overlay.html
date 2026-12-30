@@ -159,10 +159,10 @@
   body.arrange .win, body.arrange.desk #panel, body.arrange #logo.on{ outline:2px dashed #ffd873; outline-offset:3px; cursor:move; user-select:none; }
   body.arrange img{ -webkit-user-drag:none; pointer-events:none; }
   body.arrange #logo{ pointer-events:auto; z-index:6; }
-  /* ---------- settings tab: hidden until the pointer is on it ---------- */
-  #cog{ position:fixed; right:0; top:50%; width:46px; height:150px; margin-top:-75px; z-index:100; display:flex; align-items:center; justify-content:flex-end; cursor:pointer; }
-  #cog span{ padding:14px 9px; border-radius:12px 0 0 12px; background:rgba(14,8,10,.92); border:1px solid rgba(255,255,255,.2); font-size:22px; opacity:0; transform:translateX(100%); transition:.25s; }
-  #cog:hover span{ opacity:1; transform:none; }
+  /* ---------- settings cog: top right, shown while the mouse moves (there is none on stream) ---------- */
+  #cog{ position:fixed; right:12px; top:12px; width:52px; height:52px; z-index:100; display:flex; align-items:center; justify-content:center; cursor:pointer; border-radius:12px; }
+  #cog span{ width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:12px; background:rgba(14,8,10,.92); border:1px solid rgba(255,255,255,.2); font-size:24px; opacity:0; transition:opacity .25s; }
+  #cog:hover span, body.pointer #cog span{ opacity:1; }
   #settings{ position:fixed; right:12px; top:12px; bottom:12px; width:300px; box-sizing:border-box; overflow-y:auto; z-index:101; padding:16px; border-radius:16px; background:rgba(14,8,10,.96); border:1px solid rgba(255,255,255,.2); font-size:14px; display:none; }
   #settings.on{ display:block; }
   #settings h1{ margin:0; font-size:18px; }
@@ -691,17 +691,6 @@
 
   // ---------- settings ----------
   function useLogo(data){ design.logo = data; store(); applyDesign(); }
-  // settings sent by the box page
-  var LOOK = ['scale', 'view', 'mat', 'logo', 'logoSize', 'logoAlpha', 'hide', 'pos', 'list', 'panel', 'hold', 'sound', 'vol'];
-  function takeDesign(d){
-    if (!d) return;
-    LOOK.forEach(function(k){
-      if (!(k in d)) return;
-      if (k === 'logo' && d[k] && !/^(https?:|data:image\/)/i.test(d[k])) return;
-      design[k] = (k === 'pos' || k === 'hide') ? Object.assign({}, d[k]) : d[k];
-    });
-    store(); applyDesign();
-  }
   // a picture from a file, scaled down so it can be stored
   function readLogo(file){
     var img = new Image(), url = URL.createObjectURL(file);
@@ -754,28 +743,55 @@
     button(addr, 'Use', false, function(){ var v = field.value.trim(); if (/^(https?:|data:image\/)/i.test(v)) useLogo(v); });
     var range = function(text, key, min, max, fallback){
       var row = make('div', 'range', box); make('span', '', row, text);
-      var r = make('input', '', row); r.type = 'range'; r.min = min; r.max = max; r.value = design[key] || fallback;
+      var r = make('input', '', row); r.type = 'range'; r.min = min; r.max = max; r.value = design[key] != null ? design[key] : fallback;
       r.oninput = function(){ design[key] = +r.value; store(); applyDesign(); };
     };
     range('Size', 'logoSize', 80, 700, 260); range('Strength', 'logoAlpha', 5, 100, 35);
     if (design.logo) button(make('div', 'opts', box), 'Remove logo', false, change(function(){ delete design.logo; $('logo').removeAttribute('src'); }));
 
-    make('h2', '', box, 'Desk windows');
-    var shows = make('div', 'opts', box);
-    WINDOWS.forEach(function(w){
-      var l = make('label', 'check', shows), c = make('input', '', l);
-      c.type = 'checkbox'; c.checked = !design.hide[w[0]];
-      l.appendChild(document.createTextNode(w[1]));
-      c.onchange = change(function(){ design.hide[w[0]] = !c.checked; });
-    });
+    if (DESK) {
+      make('h2', '', box, 'Desk windows');
+      var shows = make('div', 'opts', box);
+      WINDOWS.forEach(function(w){
+        var l = make('label', 'check', shows), c = make('input', '', l);
+        c.type = 'checkbox'; c.checked = !design.hide[w[0]];
+        l.appendChild(document.createTextNode(w[1]));
+        c.onchange = change(function(){ design.hide[w[0]] = !c.checked; });
+      });
+    }
+    var check = function(parent, text, on, set){
+      var l = make('label', 'check', parent), c = make('input', '', l);
+      c.type = 'checkbox'; c.checked = on; l.appendChild(document.createTextNode(text));
+      c.onchange = change(function(){ set(c.checked); });
+    };
+    if (!DESK) {
+      make('h2', '', box, 'Side panels');
+      var sides = make('div', 'opts', box);
+      button(sides, 'List left', LIST && SIDE === 'left', change(function(){ design.list = 'left'; }));
+      button(sides, 'List right', LIST && SIDE === 'right', change(function(){ design.list = 'right'; }));
+      button(sides, 'List off', !LIST, change(function(){ design.list = '0'; }));
+      var data = make('div', 'opts', box); data.style.marginTop = '8px';
+      check(data, 'Data panel', PANEL, function(on){ design.panel = on ? '1' : '0'; });
+    }
+    make('h2', '', box, 'Timing & sound');
+    range('Pack stays', 'hold', 1, 20, Math.round(HOLD / 1000));
+    range('Volume', 'vol', 0, 100, Math.round(VOL * 100));
+    var audioRow = make('div', 'opts', box); audioRow.style.marginTop = '8px';
+    check(audioRow, 'Sound', SOUND, function(on){ design.sound = on ? '1' : '0'; });
     var last = make('div', 'opts', box); last.style.marginTop = '14px';
     button(last, 'Reset layout', false, change(function(){ design.pos = {}; }));
-    make('p', '', box, 'Drag the windows and the logo while this is open. It closes by itself, and it is visible on stream while open. If "Choose image" does nothing in OBS, send the logo from the box opening page.');
+    make('p', '', box, 'Drag the windows and the logo while this is open. It closes by itself, and it is visible on stream while open. If "Choose image" does nothing in OBS, use an image address instead.');
   }
   var idle = 0;
   function stayOpen(ms){ clearTimeout(idle); idle = setTimeout(closeSettings, ms || 25000); }
   function openSettings(){ document.body.classList.add('arrange'); buildSettings(); $('settings').classList.add('on'); setLive(); stayOpen(); }
   function closeSettings(){ clearTimeout(idle); document.body.classList.remove('arrange'); $('settings').classList.remove('on'); setLive(); }
+  var still = 0;
+  addEventListener('pointermove', function(){
+    document.body.classList.add('pointer');
+    clearTimeout(still); still = setTimeout(function(){ document.body.classList.remove('pointer'); }, 3000);
+  });
+  document.documentElement.addEventListener('mouseleave', function(){ clearTimeout(still); document.body.classList.remove('pointer'); });
   $('cog').onclick = function(){ if ($('settings').classList.contains('on')) closeSettings(); else openSettings(); };
   ['pointermove', 'pointerdown', 'keydown', 'input'].forEach(function(type){
     addEventListener(type, function(){ if (document.body.classList.contains('arrange')) stayOpen(); });
@@ -1147,8 +1163,6 @@
     seen[m.id] = true;
     // "state" only refreshes the numbers and the list, and waits for a running animation
     if (m.t === 'state' || m.t === 'bye') { if (busy) pending = m; else show(m); return; }
-    if (m.t === 'design') { takeDesign(m.design); return; }
-    if (m.t === 'logo') { if (/^data:image\//.test(m.data || '')) useLogo(m.data); return; }
     if (m.t !== 'pack' || !m.cards || !m.cards.length) return;
     pending = null; queue.push(m); run();
   }
