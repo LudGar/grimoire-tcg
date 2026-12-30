@@ -288,9 +288,12 @@
   var SIDE = q.get('list') === 'left' ? 'left' : 'right', LIST = q.get('list') !== '0', PANEL = q.get('panel') !== '0';
   var BOX = 300, EDGE = 16, TOP = 56;                    // width, margin, first row below the list title
   var listEl = $('list'), rowsEl = listEl.querySelector('.rows'), panelEl = $('panel');
-  var listX = SIDE === 'left' ? EDGE : 1600 - EDGE - BOX;
-  listEl.style.left = listX + 'px';
-  panelEl.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px';
+  var listX = 0;
+  function placeSides(){
+    listX = SIDE === 'left' ? EDGE : 1600 - EDGE - BOX;
+    listEl.style.left = listX + 'px';
+    panelEl.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px';
+  }
 
   function byStrength(a, b){ return a.tier - b.tier || a.value - b.value; }
   // where thumbnail i of a row of n cards sits
@@ -307,7 +310,7 @@
   // rows are newest first; "skip" leaves the first place free for the pack now on screen
   function renderList(rows, skip){
     rowsEl.textContent = '';
-    if (!LIST || !rows) return;
+    if (!LIST || !rows) { listEl.classList.remove('on'); return; }
     var y = 0, k = 0;
     if (skip && rows.length) y = thumb(skip).pitch;
     for (; k < rows.length; k++) {
@@ -397,6 +400,15 @@
 
   function applyDesign(){
     DESK = (design.view || q.get('view')) === 'desk';
+    // set in the settings or from the box page, else by the address
+    var pick = function(k){ return design[k] != null ? String(design[k]) : q.get(k); };
+    HOLD = Math.max(0, parseFloat(pick('hold')) || 6) * 1000;
+    SOUND = pick('sound') !== '0';
+    VOL = design.vol != null ? design.vol / 100 : q.has('vol') ? Math.max(0, Math.min(1, parseFloat(q.get('vol')) || 0)) : 0.6;
+    SIDE = pick('list') === 'left' ? 'left' : 'right';
+    LIST = pick('list') !== '0';
+    PANEL = pick('panel') !== '0';
+    placeSides();
     document.body.classList.toggle('desk', DESK);
     var mat = design.mat || (DESK ? 'wine' : 'none');
     $('mat').classList.toggle('on', mat !== 'none');
@@ -404,6 +416,7 @@
     var logo = $('logo');
     logo.classList.toggle('on', !!design.logo);
     if (design.logo && logo.getAttribute('src') !== design.logo) logo.src = design.logo;
+    if (!design.logo) logo.removeAttribute('src');
     var size = design.logoSize || 260;
     logo.style.width = size + 'px';
     logo.style.setProperty('--logo-alpha', (design.logoAlpha || 35) / 100);
@@ -416,6 +429,7 @@
       else if (w[0] === 'panel') { el.style.top = ''; el.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px'; }
     });
     deskDrawn = false;
+    if (busy) return;
     if (current) drawAll(current);
     else if (DESK) drawAll({ labels: {}, session: blank() });
     else { panelEl.classList.remove('on'); listEl.classList.remove('on'); }
@@ -591,6 +605,17 @@
 
   // ---------- settings ----------
   function useLogo(data){ design.logo = data; store(); applyDesign(); }
+  // settings sent by the box page
+  var LOOK = ['view', 'mat', 'logo', 'logoSize', 'logoAlpha', 'hide', 'pos', 'list', 'panel', 'hold', 'sound', 'vol'];
+  function takeDesign(d){
+    if (!d) return;
+    LOOK.forEach(function(k){
+      if (!(k in d)) return;
+      if (k === 'logo' && d[k] && !/^(https?:|data:image\/)/i.test(d[k])) return;
+      design[k] = (k === 'pos' || k === 'hide') ? Object.assign({}, d[k]) : d[k];
+    });
+    store(); applyDesign();
+  }
   // a picture from a file, scaled down so it can be stored
   function readLogo(file){
     var img = new Image(), url = URL.createObjectURL(file);
@@ -941,6 +966,7 @@
     seen[m.id] = true;
     // "state" only refreshes the numbers and the list, and waits for a running animation
     if (m.t === 'state' || m.t === 'bye') { if (busy) pending = m; else show(m); return; }
+    if (m.t === 'design') { takeDesign(m.design); return; }
     if (m.t === 'logo') { if (/^data:image\//.test(m.data || '')) useLogo(m.data); return; }
     if (m.t !== 'pack' || !m.cards || !m.cards.length) return;
     pending = null; queue.push(m); run();
