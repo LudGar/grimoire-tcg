@@ -108,7 +108,7 @@
   body.live #logo.on{ opacity:var(--logo-alpha,.35); }
   .win{ position:absolute; box-sizing:border-box; border-radius:16px; background:rgba(14,8,10,.8); border:1px solid rgba(255,255,255,.12); padding:12px 14px; z-index:5; display:none; }
   .win h2{ margin:0 0 8px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; opacity:.65; }
-  #wbox{ width:230px; height:420px; text-align:center; }
+  #wbox{ width:250px; height:420px; text-align:center; }
   #wshow{ width:760px; height:228px; }
   #wpiles{ width:1270px; height:222px; }
   #wspares{ width:280px; height:222px; text-align:center; }
@@ -127,6 +127,10 @@
   .stack{ position:relative; margin:0 auto; }
   .stack i{ position:absolute; border-radius:8px; border:1px solid rgba(255,255,255,.22); background:linear-gradient(135deg,#3a1216,#a8434a 45%,#5a1d23 55%,#220b0d); box-shadow:0 3px 8px rgba(0,0,0,.45); }
   .big{ font-size:30px; font-weight:700; margin-top:10px; }
+  .waiting{ position:relative; margin:0 auto; }
+  .waiting i{ position:absolute; box-sizing:border-box; border-radius:3px; background:linear-gradient(135deg,#5a1d23,#c25a62 50%,#3a1216); border:1px solid rgba(255,255,255,.28); }
+  .waiting i.done{ background:transparent; border:1px dashed rgba(255,255,255,.16); }
+  .waiting i.next{ border:2px solid #ffd873; box-shadow:0 0 8px 1px rgba(255,216,115,.7); }
   .big small{ font-size:16px; opacity:.55; }
   .sub{ font-size:13px; opacity:.7; }
   .cardslot{ position:absolute; border-radius:8px; border:1px dashed rgba(255,255,255,.2); box-sizing:border-box; }
@@ -157,6 +161,8 @@
   #settings p{ margin:14px 0 0; font-size:12px; opacity:.65; line-height:1.5; }
   .top{ display:flex; justify-content:space-between; align-items:center; }
 
+  #banner.finale{ bottom:auto; top:360px; }
+  #banner.finale .n{ font-size:60px; }
   @keyframes sheen{ from{ background-position:120% 0; } to{ background-position:-120% 0; } }
   @keyframes drift{ from{ background-position:0 0,17px 23px; } to{ background-position:57px 71px,-26px 60px; } }
   @keyframes spin{ to{ transform:rotate(360deg); } }
@@ -334,7 +340,7 @@
 
   function renderPanel(m){
     var s = m.session, L = m.labels || {};
-    var shown = DESK ? !!s : PANEL && !!s && s.pulled > 0;
+    var shown = DESK ? !!s : PANEL && !!s && (s.pulled > 0 || s.plan > 0);
     panelEl.textContent = '';
     panelEl.classList.toggle('on', shown);
     if (!shown) return;
@@ -348,7 +354,8 @@
       if (total) make('small', '', d, '/' + total);
       make('span', '', d, label);
     };
-    tile(s.packs, s.perBox, L.packs); if (s.perBox) tile(s.boxes, 0, L.boxes);
+    tile(s.packs, s.perBox, L.packs); if (s.perBox) tile(s.boxes, s.plan, L.boxes);
+    if (s.plan && !DESK) { var wrap = make('div', '', panelEl); wrap.style.marginTop = '10px'; packGrid(wrap, s, 270, 130); }
     var line = function(label, value){ var d = make('div', 'line', panelEl); make('span', '', d, label); make('b', '', d, value); };
     make('h2', '', panelEl, '');
     line(L.pulled, s.pulled); line(L.newCards, s.fresh); line(L.dupes, s.pulled - s.fresh);
@@ -415,7 +422,7 @@
   }
 
   // ---------- the windows on the desk ----------
-  function blank(){ return { set: '', pulled: 0, fresh: 0, packs: 0, perBox: 0, boxes: 0, value: 0, dupeValue: 0, chance: -1, rates: [], rows: [], showcase: [], spares: { n: 0, value: 0, top: [] } }; }
+  function blank(){ return { set: '', pulled: 0, fresh: 0, packs: 0, perBox: 0, boxes: 0, opened: 0, plan: 0, value: 0, dupeValue: 0, chance: -1, rates: [], rows: [], showcase: [], spares: { n: 0, value: 0, top: [] } }; }
   function cashFor(m){
     var s = m.session, money = s.currency ? new Intl.NumberFormat(m.locale || 'en-US', { style: 'currency', currency: s.currency }) : null;
     return function(v, est){ return money ? (est ? '≈ ' : '') + money.format(v) : '—'; };
@@ -438,10 +445,43 @@
     el.appendChild(document.createTextNode(text));
     return el;
   }
+  // every planned pack, box by box; opened ones are left as empty places
+  function packGrid(parent, s, width, height){
+    var per = s.perBox || 0, boxes = per ? s.plan : 1, inBox = per || s.plan;
+    var cols = per ? (per <= 15 ? 5 : 6) : 8, lines = Math.ceil(inBox / cols), best = null;
+    for (var across = 1; across <= Math.min(6, boxes); across++) {
+      var down = Math.ceil(boxes / across);
+      var w = Math.floor(Math.min((width - (across - 1) * 10) / across / cols - 2, ((height - (down - 1) * 10) / down / lines - 2) / 1.4, 38));
+      if (!best || w > best.w) best = { across: across, w: Math.max(w, 3) };
+    }
+    var w = best.w, h = Math.round(w * 1.4), bw = cols * (w + 2), bh = lines * (h + 2), rowsOfBoxes = Math.ceil(boxes / best.across);
+    var grid = make('div', 'waiting', parent);
+    grid.style.width = (best.across * bw + (best.across - 1) * 10) + 'px';
+    grid.style.height = (rowsOfBoxes * bh + (rowsOfBoxes - 1) * 10) + 'px';
+    for (var i = 0; i < boxes * inBox; i++) {
+      var b = Math.floor(i / inBox), k = i % inBox;
+      var cell = make('i', i < s.opened ? 'done' : i === s.opened ? 'next' : '', grid);
+      cell.dataset.pack = i;
+      cell.style.left = ((b % best.across) * (bw + 10) + (k % cols) * (w + 2)) + 'px';
+      cell.style.top = (Math.floor(b / best.across) * (bh + 10) + Math.floor(k / cols) * (h + 2)) + 'px';
+      cell.style.width = w + 'px'; cell.style.height = h + 'px';
+    }
+    return grid;
+  }
   function renderBox(m){
     var s = m.session, L = m.labels || {}, el = $('wbox');
     el.textContent = '';
     make('h2', '', el, s.set || L.box || 'Box');
+    if (s.plan) {
+      var total = s.plan * (s.perBox || 1), waiting = Math.max(0, total - s.opened);
+      var holder = make('div', '', el); holder.style.height = '300px';
+      holder.style.display = 'flex'; holder.style.alignItems = 'center';
+      holder.style.justifyContent = 'center'; packGrid(holder, s, 222, 296);
+      var count = make('div', 'big', el, waiting);
+      make('small', '', count, ' / ' + total);
+      make('div', 'sub', el, (L.left || 'packs left') + (s.perBox ? ' · ' + s.plan + ' ' + (L.boxes || 'boxes') : ''));
+      return;
+    }
     var left = s.perBox ? s.perBox - s.packs : 0, shown = s.perBox ? Math.min(left, 15) : 8;
     var stack = make('div', 'stack', el);
     stack.style.width = '130px'; stack.style.height = '290px';
@@ -505,6 +545,22 @@
     var x = 0, y = 0;
     for (; el && el !== stage; el = el.offsetParent) { x += el.offsetLeft + el.clientLeft; y += el.offsetTop + el.clientTop; }
     return { x: x, y: y };
+  }
+
+  // shown once, after the pack that completes the planned boxes
+  function complete(s){ return !!(s && s.plan && s.opened === s.plan * (s.perBox || 1)); }
+  async function finale(m){
+    var s = m.session, L = m.labels || {}, cash = cashFor(m), b = $('banner');
+    b.style.setProperty('--c', '#ffd873');
+    b.querySelector('.r').textContent = (L.done || 'All opened') + ' · ' + s.plan + ' ' + (s.perBox ? (L.boxes || 'boxes') : (L.packs || 'packs'));
+    b.querySelector('.n').textContent = (L.total || 'Value') + ' ' + cash(s.value, s.rough);
+    b.querySelector('.p').textContent = (L.newCards || 'New') + ' ' + s.fresh + (s.best ? ' · ' + s.best.name + ' ' + cash(s.best.value, s.best.est) : '');
+    b.classList.add('on', 'finale');
+    SOUNDS[3]();
+    var p = screen(800, 420); burst(p[0], p[1], '#ffd873', 220);
+    await wait(2500); burst(p[0], p[1], '#ffffff', 120);
+    await wait(7000);
+    b.classList.remove('on', 'finale');
   }
 
   // the last session is remembered, so a reloaded source is not empty
@@ -750,7 +806,7 @@
     var desk = DESK && !!p.session;
     if (desk) {
       // an empty desk first, so nothing is given away; the box hands out its pack at once
-      if (!deskDrawn || !current) drawDesk({ labels: p.labels, locale: p.locale, session: Object.assign(blank(), { set: p.set, perBox: p.session.perBox, packs: Math.max(0, p.session.packs - 1), boxes: p.session.boxes,
+      if (!deskDrawn || !current) drawDesk({ labels: p.labels, locale: p.locale, session: Object.assign(blank(), { set: p.set, perBox: p.session.perBox, packs: Math.max(0, p.session.packs - 1), boxes: p.session.boxes, plan: p.session.plan, opened: Math.max(0, p.session.opened - 1),
         rates: p.session.rates.map(function(r){ return { abbr: r.abbr, color: r.color, n: 0, fresh: 0 }; }) }) });
       await goLive();
       renderBox(p);
@@ -767,8 +823,10 @@
     make('b', 'name', pack, p.set); make('b', 'sub', pack, 'Pack ' + p.pack);
     var from = 'translate(0px,720px) scale(1) rotate(-8deg)';
     if (desk && !design.hide.wbox) {
-      var at = stagePos($('wbox'));
-      from = 'translate(' + (at.x + 115 - 800) + 'px,' + (at.y + 130 - 450) + 'px) scale(.32) rotate(-8deg)';
+      var cell = $('wbox').querySelector('.waiting i[data-pack="' + (p.session.opened - 1) + '"]');
+      var at = stagePos(cell || $('wbox'));
+      from = 'translate(' + (at.x + (cell ? cell.offsetWidth / 2 : 125) - 800) + 'px,' + (at.y + (cell ? cell.offsetHeight / 2 : 130) - 450) + 'px) scale(' +
+        (cell ? cell.offsetWidth / 320 : 0.32) + ') rotate(-8deg)';
     }
     await move(pack, [{ transform: from }, { transform: 'translate(0px,0px) scale(1) rotate(0deg)' }], 750,
       'cubic-bezier(.2,1.1,.4,1)');
@@ -863,6 +921,7 @@
     // the thumbnails take over once they have had a moment to load
     await wait(150);
     cards.forEach(function(c){ c.el.remove(); });
+    if (complete(p.session)) await finale(p);
   }
 
   // ---------- receiving ----------
