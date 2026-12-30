@@ -9,6 +9,8 @@
   'grimoire-pack' event here. A second tab of the same browser can also send it directly.
   Options: ?sound=0  ?vol=0.5  ?hold=6 (seconds the finished pack stays)
            ?list=right|left|0 (pulled packs; the data panel takes the other side)  ?panel=0
+           ?view=desk (a digital desk with rarity piles; also switchable in the settings tab)
+  Settings tab: hover the middle of the right edge (in OBS: right-click the source, Interact).
 -->
 <style>
   html,body{ margin:0; width:100%; height:100%; overflow:hidden; background:transparent; }
@@ -96,6 +98,65 @@
   .row img.t1, .row img.t2{ box-shadow:0 0 0 2px var(--c); }
   .row img.t3{ box-shadow:0 0 0 2px var(--c),0 0 12px 3px var(--c); }
 
+  #dim, #rays, #total, #banner{ pointer-events:none; }
+  /* ---------- the desk ---------- */
+  #mat{ position:absolute; left:-1600px; top:-900px; width:4800px; height:2700px; background:var(--mat,#2a1014); opacity:0; transition:opacity .6s; z-index:0; }
+  #mat::after{ content:''; position:absolute; left:1608px; top:908px; width:1584px; height:884px; box-sizing:border-box; border:2px solid rgba(255,255,255,.1); border-radius:22px;
+    background:radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.07),transparent 60%),radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.35)); }
+  body.live #mat.on{ opacity:1; }
+  #logo{ position:absolute; z-index:1; max-height:600px; opacity:0; transition:opacity .6s; }
+  body.live #logo.on{ opacity:var(--logo-alpha,.35); }
+  .win{ position:absolute; box-sizing:border-box; border-radius:16px; background:rgba(14,8,10,.8); border:1px solid rgba(255,255,255,.12); padding:12px 14px; z-index:5; display:none; }
+  .win h2{ margin:0 0 8px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; opacity:.65; }
+  #wbox{ width:230px; height:420px; text-align:center; }
+  #wshow{ width:760px; height:228px; }
+  #wpiles{ width:1270px; height:222px; }
+  #wspares{ width:280px; height:222px; text-align:center; }
+  body.desk .win{ display:block; opacity:0; transform:translateY(60px); transition:opacity .5s, transform .55s cubic-bezier(.2,1.25,.4,1); }
+  body.desk #wbox{ transform:translateY(-620px); }
+  body.desk.live .win, body.desk.live #wbox{ opacity:1; transform:none; }
+  body.desk .win.gone{ display:none; }
+  body.desk #list{ display:none; }
+  body.desk #panel{ display:block; width:280px; max-height:630px; transform:translateY(60px); transition:opacity .5s, transform .55s cubic-bezier(.2,1.25,.4,1); opacity:0; }
+  body.desk.live #panel{ opacity:1; transform:none; }
+  body.desk #panel.gone{ display:none; }
+  body.desk #total{ top:243px; }
+  body.desk #total span{ padding:3px 18px; font-size:18px; }
+  body.desk #total b{ font-size:24px; }
+  body.desk #banner .n, body.desk #banner .p{ display:table; margin:6px auto 0; padding:0 18px; border-radius:14px; background:rgba(12,6,7,.85); }
+  .stack{ position:relative; margin:0 auto; }
+  .stack i{ position:absolute; border-radius:8px; border:1px solid rgba(255,255,255,.22); background:linear-gradient(135deg,#3a1216,#a8434a 45%,#5a1d23 55%,#220b0d); box-shadow:0 3px 8px rgba(0,0,0,.45); }
+  .big{ font-size:30px; font-weight:700; margin-top:10px; }
+  .big small{ font-size:16px; opacity:.55; }
+  .sub{ font-size:13px; opacity:.7; }
+  .cardslot{ position:absolute; border-radius:8px; border:1px dashed rgba(255,255,255,.2); box-sizing:border-box; }
+  .cardslot img{ position:absolute; left:-1px; top:-1px; width:calc(100% + 2px); height:calc(100% + 2px); object-fit:cover; border-radius:7px; box-shadow:0 3px 10px rgba(0,0,0,.6); }
+  .label{ position:absolute; text-align:center; font-size:14px; font-weight:700; white-space:nowrap; }
+  .label b{ display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; }
+  body.arrange .win, body.arrange.desk #panel, body.arrange #logo.on{ outline:2px dashed #ffd873; outline-offset:3px; cursor:move; user-select:none; }
+  body.arrange img{ -webkit-user-drag:none; pointer-events:none; }
+  body.arrange #logo{ pointer-events:auto; z-index:6; }
+  /* ---------- settings tab: hidden until the pointer is on it ---------- */
+  #cog{ position:fixed; right:0; top:50%; width:46px; height:150px; margin-top:-75px; z-index:100; display:flex; align-items:center; justify-content:flex-end; cursor:pointer; }
+  #cog span{ padding:14px 9px; border-radius:12px 0 0 12px; background:rgba(14,8,10,.92); border:1px solid rgba(255,255,255,.2); font-size:22px; opacity:0; transform:translateX(100%); transition:.25s; }
+  #cog:hover span{ opacity:1; transform:none; }
+  #settings{ position:fixed; right:12px; top:12px; bottom:12px; width:300px; box-sizing:border-box; overflow-y:auto; z-index:101; padding:16px; border-radius:16px; background:rgba(14,8,10,.96); border:1px solid rgba(255,255,255,.2); font-size:14px; display:none; }
+  #settings.on{ display:block; }
+  #settings h1{ margin:0; font-size:18px; }
+  #settings h2{ margin:16px 0 8px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; opacity:.65; }
+  #settings .opts{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  #settings button, #settings .file{ font:600 13px inherit; font-family:inherit; color:#fff; background:transparent; border:1px solid rgba(255,255,255,.28); border-radius:18px; padding:6px 12px; cursor:pointer; }
+  #settings button.sel{ background:#a8434a; border-color:#a8434a; }
+  #settings button.swatch{ width:30px; height:30px; padding:0; border-radius:50%; }
+  #settings button.swatch.sel{ outline:2px solid #ffd873; outline-offset:2px; }
+  #settings input[type=text]{ flex:1; min-width:0; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2); border-radius:8px; color:#fff; padding:7px 9px; }
+  #settings label.check{ display:flex; gap:8px; align-items:center; width:47%; }
+  #settings .range{ display:flex; gap:10px; align-items:center; margin-top:8px; }
+  #settings .range span{ width:62px; opacity:.75; }
+  #settings .range input{ flex:1; }
+  #settings p{ margin:14px 0 0; font-size:12px; opacity:.65; line-height:1.5; }
+  .top{ display:flex; justify-content:space-between; align-items:center; }
+
   @keyframes sheen{ from{ background-position:120% 0; } to{ background-position:-120% 0; } }
   @keyframes drift{ from{ background-position:0 0,17px 23px; } to{ background-position:57px 71px,-26px 60px; } }
   @keyframes spin{ to{ transform:rotate(360deg); } }
@@ -104,6 +165,12 @@
 </head>
 <body>
 <div id="stage">
+  <div id="mat"></div>
+  <img id="logo" alt="">
+  <section class="win" id="wbox"></section>
+  <section class="win" id="wshow"></section>
+  <section class="win" id="wpiles"></section>
+  <section class="win" id="wspares"></section>
   <div id="dim"></div>
   <aside id="panel"></aside>
   <aside id="list"><div class="head"></div><div class="rows"></div></aside>
@@ -112,6 +179,8 @@
   <div id="banner"><div class="r"></div><div class="n"></div><div class="p"></div></div>
 </div>
 <canvas id="fx"></canvas>
+<div id="cog" title="Desk settings"><span>⚙</span></div>
+<div id="settings"></div>
 <div id="flash"></div>
 <script>
 (function(){
@@ -265,9 +334,11 @@
 
   function renderPanel(m){
     var s = m.session, L = m.labels || {};
+    var shown = DESK ? !!s : PANEL && !!s && s.pulled > 0;
     panelEl.textContent = '';
-    panelEl.classList.toggle('on', PANEL && !!s && s.pulled > 0);
-    if (!PANEL || !s || !s.pulled) return;
+    panelEl.classList.toggle('on', shown);
+    if (!shown) return;
+    var all = s.pulled || 1;
     var money = s.currency ? new Intl.NumberFormat(m.locale || 'en-US', { style: 'currency', currency: s.currency }) : null;
     var cash = function(v, est){ return money ? (est ? '≈ ' : '') + money.format(v) : '—'; };
     make('h1', '', panelEl, s.set + ' · ' + (L.title || ''));
@@ -288,10 +359,10 @@
       var row = make('div', 'rate' + (r.n ? '' : ' none'), panelEl);
       make('span', '', row, r.abbr);
       var fill = make('u', '', make('i', '', row));
-      fill.style.width = (r.n / s.pulled * 100) + '%'; fill.style.background = r.color;
-      make('b', '', row, r.n + ' · ' + Math.round(r.n / s.pulled * 100) + '%');
+      fill.style.width = (r.n / all * 100) + '%'; fill.style.background = r.color;
+      make('b', '', row, r.n + ' · ' + Math.round(r.n / all * 100) + '%');
     });
-    if (s.best) {
+    if (s.best && !DESK) {
       make('h2', '', panelEl, L.best);
       var best = make('div', 'best', panelEl), img = picture(s.best);
       best.style.setProperty('--c', s.best.color || '#c9a84c');
@@ -305,16 +376,259 @@
     }
   }
 
+  // ---------- how the overlay looks: kept by the browser source itself ----------
+  var DESIGN = 'grimoire-overlay-design';
+  var MATS = { wine: '#2a1014', felt: '#12352a', navy: '#14213b', black: '#0b0a0d' };
+  var HOME = { wbox: [16, 16], wshow: [420, 16], wpiles: [16, 662], wspares: [1304, 662], panel: [1304, 16] };
+  var WINDOWS = [['wbox', 'Box'], ['wshow', 'Showcase'], ['wpiles', 'Rarity piles'], ['panel', 'Notes'], ['wspares', 'Spares']];
+  var design = {};
+  try { design = JSON.parse(localStorage.getItem(DESIGN)) || {}; } catch (e) {}
+  design.pos = design.pos || {}; design.hide = design.hide || {};
+  var DESK = false, live = false, current = null, deskDrawn = false;
+  function store(){ try { localStorage.setItem(DESIGN, JSON.stringify(design)); } catch (e) {} }
+  function setLive(){ document.body.classList.toggle('live', live || document.body.classList.contains('arrange')); }
+
+  function applyDesign(){
+    DESK = (design.view || q.get('view')) === 'desk';
+    document.body.classList.toggle('desk', DESK);
+    var mat = design.mat || (DESK ? 'wine' : 'none');
+    $('mat').classList.toggle('on', mat !== 'none');
+    $('mat').style.setProperty('--mat', MATS[mat] || MATS.wine);
+    var logo = $('logo');
+    logo.classList.toggle('on', !!design.logo);
+    if (design.logo && logo.getAttribute('src') !== design.logo) logo.src = design.logo;
+    var size = design.logoSize || 260;
+    logo.style.width = size + 'px';
+    logo.style.setProperty('--logo-alpha', (design.logoAlpha || 35) / 100);
+    var lp = design.pos.logo || [800 - size / 2, 450 - size / 4];
+    logo.style.left = lp[0] + 'px'; logo.style.top = lp[1] + 'px';
+    WINDOWS.forEach(function(w){
+      var el = $(w[0]), p = design.pos[w[0]] || HOME[w[0]];
+      el.classList.toggle('gone', !!design.hide[w[0]]);
+      if (DESK) { el.style.left = p[0] + 'px'; el.style.top = p[1] + 'px'; }
+      else if (w[0] === 'panel') { el.style.top = ''; el.style.left = (SIDE === 'left' ? 1600 - EDGE - BOX : EDGE) + 'px'; }
+    });
+    deskDrawn = false;
+    if (current) drawAll(current);
+    else if (DESK) drawAll({ labels: {}, session: blank() });
+    else { panelEl.classList.remove('on'); listEl.classList.remove('on'); }
+  }
+
+  // ---------- the windows on the desk ----------
+  function blank(){ return { set: '', pulled: 0, fresh: 0, packs: 0, perBox: 0, boxes: 0, value: 0, dupeValue: 0, chance: -1, rates: [], rows: [], showcase: [], spares: { n: 0, value: 0, top: [] } }; }
+  function cashFor(m){
+    var s = m.session, money = s.currency ? new Intl.NumberFormat(m.locale || 'en-US', { style: 'currency', currency: s.currency }) : null;
+    return function(v, est){ return money ? (est ? '≈ ' : '') + money.format(v) : '—'; };
+  }
+  function tilt(i){ return [-4, 3, -1, 5, -3, 2][i % 6]; }
+  function slotAt(parent, x, y, w, cards){
+    var slot = make('div', 'cardslot', parent);
+    slot.style.left = x + 'px'; slot.style.top = y + 'px'; slot.style.width = w + 'px'; slot.style.height = (w * 7 / 5) + 'px';
+    (cards || []).forEach(function(c, i){
+      var img = picture(c);
+      img.style.transform = 'rotate(' + tilt(i) + 'deg)';
+      slot.appendChild(img);
+    });
+    return slot;
+  }
+  function label(parent, x, y, w, text, color){
+    var el = make('div', 'label', parent);
+    el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.width = w + 'px';
+    if (color) make('b', '', el).style.background = color;
+    el.appendChild(document.createTextNode(text));
+    return el;
+  }
+  function renderBox(m){
+    var s = m.session, L = m.labels || {}, el = $('wbox');
+    el.textContent = '';
+    make('h2', '', el, s.set || L.box || 'Box');
+    var left = s.perBox ? s.perBox - s.packs : 0, shown = s.perBox ? Math.min(left, 15) : 8;
+    var stack = make('div', 'stack', el);
+    stack.style.width = '130px'; stack.style.height = '290px';
+    for (var i = shown - 1; i >= 0; i--) {
+      var p = make('i', '', stack);
+      p.style.width = '100px'; p.style.height = '140px';
+      p.style.left = (15 + (i % 2) * 3) + 'px'; p.style.top = (10 + i * 9) + 'px';
+    }
+    var big = make('div', 'big', el, s.perBox ? left : s.packs);
+    if (s.perBox) make('small', '', big, ' / ' + s.perBox);
+    make('div', 'sub', el, s.perBox ? (L.left || 'left') + (s.boxes ? ' · ' + (L.boxes || 'boxes') + ' ' + s.boxes : '') : (L.packs || 'packs'));
+  }
+  function renderShowcase(m){
+    var s = m.session, L = m.labels || {}, el = $('wshow'), cash = cashFor(m);
+    el.textContent = '';
+    make('h2', '', el, L.showcase || 'Best pulls');
+    // the best one stands in the middle and a little taller
+    var list = s.showcase || [], order = [[0, 327, 106, 34], [1, 130, 92, 42], [2, 538, 92, 42]];
+    order.forEach(function(o){
+      var c = list[o[0]], x = o[1], w = o[2], y = o[3];
+      var slot = slotAt(el, x, y, w);
+      if (!c) return;
+      var img = picture(c);
+      if (c.leader) img.style.transform = 'rotate(-90deg)';
+      else slot.style.borderStyle = 'solid';
+      img.style.boxShadow = '0 0 0 2px ' + (c.color || '#c9a84c') + ',0 4px 14px rgba(0,0,0,.6)';
+      slot.appendChild(img);
+      label(el, x - 50, y + w * 7 / 5 + 6, w + 100, c.rarity + ' · ' + cash(c.value, c.est), c.color);
+    });
+  }
+  // one slot for every rarity of the set; new cards pile up there
+  function pileGeometry(n){
+    var each = Math.floor(1240 / Math.max(n, 1)), w = Math.min(96, each - 14);
+    return { each: each, w: w, x: function(i){ return 14 + i * each + (each - w) / 2; }, y: 40 };
+  }
+  function renderPiles(m){
+    var s = m.session, el = $('wpiles'), L = m.labels || {};
+    el.textContent = '';
+    make('h2', '', el, L.piles || 'New cards by rarity');
+    var rates = s.rates || [], g = pileGeometry(rates.length);
+    rates.forEach(function(r, i){
+      slotAt(el, g.x(i), g.y, g.w, r.top).dataset.rarity = r.abbr;
+      label(el, g.x(i) - 10, g.y + g.w * 7 / 5 + 8, g.w + 20, r.abbr + ' ×' + (r.fresh || 0), r.color);
+    });
+  }
+  function renderSpares(m){
+    var s = m.session, el = $('wspares'), L = m.labels || {}, sp = s.spares || { n: 0, top: [] };
+    el.textContent = '';
+    make('h2', '', el, L.spares || 'Spares');
+    slotAt(el, 92, 40, 96, sp.top).id = 'spareslot';
+    label(el, 10, 182, 260, '×' + sp.n + ' · ' + cashFor(m)(sp.value || 0, sp.est));
+  }
+  function drawDesk(m){ renderBox(m); renderShowcase(m); renderPiles(m); renderSpares(m); renderPanel(m); deskDrawn = true; }
+  function drawAll(m){
+    if (DESK) { drawDesk(m); return; }
+    $('list').querySelector('.head').textContent = (m.labels && m.labels.list) || 'Pulled';
+    renderList(m.session.rows || []); renderPanel(m);
+  }
+  // an element's place on the 1600x900 stage, whatever the stage is scaled to
+  function stagePos(el){
+    var x = 0, y = 0;
+    for (; el && el !== stage; el = el.offsetParent) { x += el.offsetLeft + el.clientLeft; y += el.offsetTop + el.clientTop; }
+    return { x: x, y: y };
+  }
+
   // the last session is remembered, so a reloaded source is not empty
   var SAVED = 'grimoire-overlay-state';
   function remember(m){
     try { localStorage.setItem(SAVED, JSON.stringify({ at: Date.now(), locale: m.locale, labels: m.labels, session: m.session })); } catch (e) {}
   }
-  function show(m){
-    if (!m || !m.session) return;
-    $('list').querySelector('.head').textContent = (m.labels && m.labels.list) || 'Pulled';
-    renderList(m.session.rows || []); renderPanel(m); remember(m);
+  // the desk sets itself up when the box page first gets in touch
+  function goLive(){
+    if (live) return Promise.resolve();
+    live = true;
+    WINDOWS.forEach(function(w, i){ $(w[0]).style.transitionDelay = (i * 0.14) + 's'; });
+    setLive();
+    return wait(DESK ? 1100 : 0).then(function(){ WINDOWS.forEach(function(w){ $(w[0]).style.transitionDelay = ''; }); });
   }
+  function leave(){
+    live = false; current = null;
+    try { localStorage.removeItem(SAVED); } catch (e) {}
+    setLive();
+    if (!DESK) { panelEl.classList.remove('on'); listEl.classList.remove('on'); }
+  }
+  function show(m){
+    if (!m) return;
+    if (m.t === 'bye') { leave(); return; }
+    if (!m.session) return;
+    current = m; drawAll(m); goLive(); remember(m);
+  }
+
+  // ---------- settings ----------
+  function useLogo(data){ design.logo = data; store(); applyDesign(); }
+  // a picture from a file, scaled down so it can be stored
+  function readLogo(file){
+    var img = new Image(), url = URL.createObjectURL(file);
+    img.onload = function(){
+      var k = Math.min(1, 600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(img.width * k)); c.height = Math.max(1, Math.round(img.height * k));
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      useLogo(c.toDataURL('image/png'));
+      buildSettings();
+    };
+    img.src = url;
+  }
+  function buildSettings(){
+    var box = $('settings');
+    box.textContent = '';
+    var head = make('div', 'top', box); make('h1', '', head, 'Desk settings');
+    var button = function(parent, text, on, click){
+      var b = make('button', on ? 'sel' : '', parent, text);
+      b.type = 'button'; b.onclick = function(){ click(); buildSettings(); };
+      return b;
+    };
+    var change = function(fn){ return function(){ fn(); store(); applyDesign(); }; };
+    button(head, '✕', false, closeSettings);
+
+    make('h2', '', box, 'View');
+    var views = make('div', 'opts', box);
+    button(views, 'Desk', DESK, change(function(){ design.view = 'desk'; }));
+    button(views, 'Side panels', !DESK, change(function(){ design.view = 'panels'; }));
+
+    make('h2', '', box, 'Surface');
+    var mats = make('div', 'opts', box), chosen = design.mat || (DESK ? 'wine' : 'none');
+    Object.keys(MATS).forEach(function(k){
+      var b = button(mats, '', chosen === k, change(function(){ design.mat = k; }));
+      b.classList.add('swatch'); b.style.background = MATS[k]; b.title = k;
+    });
+    button(mats, 'See-through', chosen === 'none', change(function(){ design.mat = 'none'; }));
+
+    make('h2', '', box, 'Logo');
+    var pick = make('label', 'file', make('div', 'opts', box), 'Choose image');
+    var input = make('input', '', pick); input.type = 'file'; input.accept = 'image/*'; input.style.display = 'none';
+    input.onchange = function(){ if (input.files[0]) readLogo(input.files[0]); };
+    var addr = make('div', 'opts', box); addr.style.marginTop = '8px';
+    var field = make('input', '', addr); field.type = 'text'; field.placeholder = 'or an image address';
+    button(addr, 'Use', false, function(){ var v = field.value.trim(); if (/^(https?:|data:image\/)/i.test(v)) useLogo(v); });
+    var range = function(text, key, min, max, fallback){
+      var row = make('div', 'range', box); make('span', '', row, text);
+      var r = make('input', '', row); r.type = 'range'; r.min = min; r.max = max; r.value = design[key] || fallback;
+      r.oninput = function(){ design[key] = +r.value; store(); applyDesign(); };
+    };
+    range('Size', 'logoSize', 80, 700, 260); range('Strength', 'logoAlpha', 5, 100, 35);
+    if (design.logo) button(make('div', 'opts', box), 'Remove logo', false, change(function(){ delete design.logo; $('logo').removeAttribute('src'); }));
+
+    make('h2', '', box, 'Desk windows');
+    var shows = make('div', 'opts', box);
+    WINDOWS.forEach(function(w){
+      var l = make('label', 'check', shows), c = make('input', '', l);
+      c.type = 'checkbox'; c.checked = !design.hide[w[0]];
+      l.appendChild(document.createTextNode(w[1]));
+      c.onchange = change(function(){ design.hide[w[0]] = !c.checked; });
+    });
+    var last = make('div', 'opts', box); last.style.marginTop = '14px';
+    button(last, 'Reset layout', false, change(function(){ design.pos = {}; }));
+    make('p', '', box, 'Drag the windows and the logo while this is open. It closes by itself, and it is visible on stream while open. If "Choose image" does nothing in OBS, send the logo from the box opening page.');
+  }
+  var idle = 0;
+  function stayOpen(ms){ clearTimeout(idle); idle = setTimeout(closeSettings, ms || 25000); }
+  function openSettings(){ document.body.classList.add('arrange'); buildSettings(); $('settings').classList.add('on'); setLive(); stayOpen(); }
+  function closeSettings(){ clearTimeout(idle); document.body.classList.remove('arrange'); $('settings').classList.remove('on'); setLive(); }
+  $('cog').onclick = function(){ if ($('settings').classList.contains('on')) closeSettings(); else openSettings(); };
+  ['pointermove', 'pointerdown', 'keydown', 'input'].forEach(function(type){
+    addEventListener(type, function(){ if (document.body.classList.contains('arrange')) stayOpen(); });
+  });
+  document.documentElement.addEventListener('mouseleave', function(){ if (document.body.classList.contains('arrange')) stayOpen(6000); });
+
+  // dragging while the settings are open
+  var drag = null;
+  stage.addEventListener('pointerdown', function(e){
+    if (!document.body.classList.contains('arrange')) return;
+    var el = e.target.closest(DESK ? '.win, #panel, #logo' : '#logo');
+    if (!el) return;
+    e.preventDefault();
+    drag = { el: el, sx: e.clientX, sy: e.clientY, x: el.offsetLeft, y: el.offsetTop };
+  });
+  addEventListener('pointermove', function(e){
+    if (!drag) return;
+    drag.nx = Math.round(Math.max(0, Math.min(1600 - drag.el.offsetWidth, drag.x + (e.clientX - drag.sx) / scale)));
+    drag.ny = Math.round(Math.max(0, Math.min(900 - drag.el.offsetHeight, drag.y + (e.clientY - drag.sy) / scale)));
+    drag.el.style.left = drag.nx + 'px'; drag.el.style.top = drag.ny + 'px';
+  });
+  addEventListener('pointerup', function(){
+    if (drag && drag.nx != null) { design.pos[drag.el.id] = [drag.nx, drag.ny]; store(); }
+    drag = null;
+  });
 
   function loadImage(card){
     return new Promise(function(done){
@@ -432,19 +746,32 @@
       .sort(function(a, b){ return byStrength(a.c, b.c); });
     // room is kept at both sides for the list and the panel
     var room = 1600 - 2 * (BOX + EDGE + 24);
-    var n = order.length, gap = 22, w = Math.min(250, (room - (n - 1) * gap) / n), h = w * 7 / 5;
+    var n = order.length, gap = 22, w = Math.min(DESK ? 220 : 250, (room - (n - 1) * gap) / n), h = w * 7 / 5;
+    var desk = DESK && !!p.session;
+    if (desk) {
+      // an empty desk first, so nothing is given away; the box hands out its pack at once
+      if (!deskDrawn || !current) drawDesk({ labels: p.labels, locale: p.locale, session: Object.assign(blank(), { set: p.set, perBox: p.session.perBox, packs: Math.max(0, p.session.packs - 1), boxes: p.session.boxes,
+        rates: p.session.rates.map(function(r){ return { abbr: r.abbr, color: r.color, n: 0, fresh: 0 }; }) }) });
+      await goLive();
+      renderBox(p);
+    }
     // the panel keeps the earlier numbers until this pack has been shown
     var rows = (p.session && p.session.rows) || [];
     var earlier = rows.filter(function(r){ return r.pack !== p.pack; });
     $('list').querySelector('.head').textContent = (p.labels && p.labels.list) || 'Pulled';
-    renderList(earlier);
+    if (!DESK) renderList(earlier);
     var left = 800 - (n * w + (n - 1) * gap) / 2, top = 450 - h / 2;
 
     var pack = make('div', 'pack', stage);
     make('i', 'body', pack); var cut = make('i', 'top', pack); make('i', 'sheen', pack);
     make('b', 'name', pack, p.set); make('b', 'sub', pack, 'Pack ' + p.pack);
-    await move(pack, [{ transform: 'translateY(720px) rotate(-8deg)' }, { transform: 'translateY(0px) rotate(0deg)' }], 650,
-      'cubic-bezier(.2,1.25,.4,1)');
+    var from = 'translate(0px,720px) scale(1) rotate(-8deg)';
+    if (desk && !design.hide.wbox) {
+      var at = stagePos($('wbox'));
+      from = 'translate(' + (at.x + 115 - 800) + 'px,' + (at.y + 130 - 450) + 'px) scale(.32) rotate(-8deg)';
+    }
+    await move(pack, [{ transform: from }, { transform: 'translate(0px,0px) scale(1) rotate(0deg)' }], 750,
+      'cubic-bezier(.2,1.1,.4,1)');
     var shake = [];
     for (var i = 0; i <= 12; i++) shake.push({ transform: 'translateY(0px) rotate(' + (i === 12 ? 0 : (i % 2 ? 3 : -3)) + 'deg)' });
     await move(pack, shake, 520, 'linear');
@@ -498,7 +825,22 @@
     while (Date.now() < until && !(queue.length && Date.now() > until - HOLD + 1500)) await wait(100);
 
     $('total').style.opacity = 0;
-    if (LIST && p.session) {
+    if (desk) {
+      // new cards go to their rarity's pile, spare ones to the spares
+      var piles = $('wpiles');
+      await Promise.all(cards.map(function(c, i){
+        var slot = null;
+        if (!c.data.fresh && !design.hide.wspares) slot = $('spareslot');
+        else if (!design.hide.wpiles) slot = Array.prototype.filter.call(piles.querySelectorAll('.cardslot'), function(s){ return s.dataset.rarity === c.data.rarity; })[0];
+        c.el.classList.add('filed');
+        return wait(i * 130).then(function(){
+          if (!slot) return move(c.el, [{ transform: slots[i].home, opacity: 1 }, { transform: place(left + i * (w + gap), top + 620, 1), opacity: 0 }], 450, 'ease-in');
+          var at = stagePos(slot), x = at.x + slot.offsetWidth / 2 - w / 2, y = at.y + slot.offsetHeight / 2 - h / 2;
+          SOUNDS.flip();
+          return move(c.el, [{ transform: c.el.style.transform + ' rotate(0deg)' }, { transform: place(x, y, slot.offsetWidth / w, ' rotate(' + tilt(i) + 'deg)') }], 650, 'cubic-bezier(.45,0,.2,1)');
+        });
+      }));
+    } else if (LIST && p.session) {
       // into the list: the earlier rows move down, the pack takes the first place
       var t = thumb(cards.length);
       shiftRows(cards.length);
@@ -539,10 +881,12 @@
     if (!m || seen[m.id]) return;
     seen[m.id] = true;
     // "state" only refreshes the numbers and the list, and waits for a running animation
-    if (m.t === 'state') { if (busy) pending = m; else show(m); return; }
+    if (m.t === 'state' || m.t === 'bye') { if (busy) pending = m; else show(m); return; }
+    if (m.t === 'logo') { if (/^data:image\//.test(m.data || '')) useLogo(m.data); return; }
     if (m.t !== 'pack' || !m.cards || !m.cards.length) return;
     pending = null; queue.push(m); run();
   }
+  applyDesign();
   try {
     var last = JSON.parse(localStorage.getItem(SAVED));
     if (last && Date.now() - last.at < 12 * 3600 * 1000) show(last);
