@@ -165,6 +165,7 @@
   #cog:hover span, body.pointer #cog span{ opacity:1; }
   #settings{ position:fixed; right:12px; top:12px; bottom:12px; width:300px; box-sizing:border-box; overflow-y:auto; z-index:101; padding:16px; border-radius:16px; background:rgba(14,8,10,.96); border:1px solid rgba(255,255,255,.2); font-size:14px; display:none; }
   #settings.on{ display:block; }
+  #settings.left{ right:auto; left:12px; }          /* moved out of the way of the windows on the right */
   #settings h1{ margin:0; font-size:18px; }
   #settings h2{ margin:16px 0 8px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; opacity:.65; }
   #settings .opts{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
@@ -423,6 +424,7 @@
   function scaleFor(id){
     if (id === 'wpiles' || id === 'wspares') return Math.min(S, 1);
     if (id === 'wshow') return Math.min(S, Math.max(0.92, (1544 - 560 * S) / 760));
+    if (id === 'wbox') return Math.min(S, 1.36);            // with more boxes underneath it must end above the piles
     return S;
   }
   // where a window stands until it is dragged: on its edge, whatever its scale
@@ -526,7 +528,6 @@
     grid.style.width = (cols * (w + 3) - 3) + 'px'; grid.style.height = (lines * (h + 3) - 3) + 'px';
     for (var k = 0; k < count; k++) {
       var i = first + k, cell = make('i', i < s.opened ? 'done' : i === s.opened ? 'next' : '', grid);
-      cell.dataset.pack = i;
       cell.style.left = (k % cols) * (w + 3) + 'px'; cell.style.top = Math.floor(k / cols) * (h + 3) + 'px';
       cell.style.width = w + 'px'; cell.style.height = h + 'px';
     }
@@ -549,17 +550,10 @@
     setArt(el, s);
     var b = s.plan ? boxNow(s, taking) : 0, name = s.set || L.box || 'Box';
     make('h2', '', el, name + (s.plan > 1 && s.perBox ? ' · ' + (b + 1) + '/' + s.plan : ''));
-    if (s.plan) {
-      var total = s.perBox || s.plan, waiting = Math.max(0, total - (s.opened - b * (s.perBox || 0)));
-      var holder = make('div', '', el); holder.style.marginTop = '12px';
-      packGrid(holder, s, 222, 210, b);
-      var count = make('div', 'big', el, waiting);
-      make('small', '', count, ' / ' + total);
-      make('div', 'sub', el, L.left || 'packs left');
-      boxesLeft(el, s, b);
-      return;
-    }
-    var left = s.perBox ? s.perBox - s.packs : 0, shown = s.perBox ? Math.min(left, 15) : 8;
+    // the box in front of you as a pile; with a plan, the pile and the numbers follow the current box
+    var total = s.plan ? s.perBox || s.plan : s.perBox || 0;
+    var left = s.plan ? Math.max(0, total - (s.opened - b * (s.perBox || 0))) : total ? total - s.packs : 0;
+    var shown = total ? Math.min(left, 15) : 8;
     var stack = make('div', 'stack', el);
     stack.style.width = '130px'; stack.style.height = '290px';
     for (var i = shown - 1; i >= 0; i--) {
@@ -567,9 +561,11 @@
       p.style.width = '100px'; p.style.height = '140px';
       p.style.left = (15 + (i % 2) * 3) + 'px'; p.style.top = (10 + i * 9) + 'px';
     }
-    var big = make('div', 'big', el, s.perBox ? left : s.packs);
-    if (s.perBox) make('small', '', big, ' / ' + s.perBox);
-    make('div', 'sub', el, s.perBox ? (L.left || 'left') + (s.boxes ? ' · ' + (L.boxes || 'boxes') + ' ' + s.boxes : '') : (L.packs || 'packs'));
+    var big = make('div', 'big', el, total ? left : s.packs);
+    if (total) make('small', '', big, ' / ' + total);
+    make('div', 'sub', el, s.plan ? L.left || 'packs left'
+      : s.perBox ? (L.left || 'left') + (s.boxes ? ' · ' + (L.boxes || 'boxes') + ' ' + s.boxes : '') : (L.packs || 'packs'));
+    if (s.plan) boxesLeft(el, s, b);
   }
   function renderShowcase(m){
     var s = m.session, L = m.labels || {}, el = $('wshow'), cash = cashFor(m);
@@ -714,7 +710,9 @@
       return b;
     };
     var change = function(fn){ return function(){ fn(); store(); applyDesign(); }; };
-    button(head, '✕', false, closeSettings);
+    var tools = make('div', 'opts', head);
+    button(tools, '⇆', false, function(){ box.classList.toggle('left'); }).title = 'Move this panel to the other side';
+    button(tools, '✕', false, closeSettings);
 
     make('h2', '', box, 'View');
     var views = make('div', 'opts', box);
@@ -780,7 +778,7 @@
     check(audioRow, 'Sound', SOUND, function(on){ design.sound = on ? '1' : '0'; });
     var last = make('div', 'opts', box); last.style.marginTop = '14px';
     button(last, 'Reset layout', false, change(function(){ design.pos = {}; }));
-    make('p', '', box, 'Drag the windows and the logo while this is open. It closes by itself, and it is visible on stream while open. If "Choose image" does nothing in OBS, use an image address instead.');
+    make('p', '', box, 'Drag the windows and the logo while this is open; ⇆ moves this panel aside. It closes by itself, and it is visible on stream while open. If "Choose image" does nothing in OBS, use an image address instead.');
   }
   var idle = 0;
   function stayOpen(ms){ clearTimeout(idle); idle = setTimeout(closeSettings, ms || 25000); }
@@ -1031,7 +1029,7 @@
     var wrapper = buildPack(p, art), pack = wrapper.el;
     var from = 'translate(0px,720px)' + size + ' rotate(-8deg)';
     if (desk && !design.hide.wbox) {
-      var cell = $('wbox').querySelector('.waiting i[data-pack="' + (p.session.opened - 1) + '"]');
+      var cell = $('wbox').querySelector('.stack i:last-child');     // the top of the pile
       var at = stagePos(cell || $('wbox'));
       from = 'translate(' + (at.x + (cell ? cell.offsetWidth / 2 : 125) * at.k - 800) + 'px,' + (at.y + (cell ? cell.offsetHeight / 2 : 130) * at.k - 450) + 'px) scale(' +
         (cell ? cell.offsetWidth / 320 : 0.32) * at.k + ') rotate(-8deg)';
